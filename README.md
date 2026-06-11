@@ -1,2 +1,2 @@
 # charm-cui
-CHARM-FUI - Coherence + HARMony Core components
+CHARM-CUI - Coherence + HARMony Core components
