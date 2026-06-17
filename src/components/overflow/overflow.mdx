@@ -1,0 +1,368 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-overflow>
+  <cui-button id="1">Item 1</cui-button>
+  <cui-button id="2">Item 2</cui-button>
+  <cui-button id="3">Item 3</cui-button>
+  <cui-button id="4">Item 4</cui-button>
+  <cui-button id="5">Item 5</cui-button>
+  <cui-button id="6">Item 6</cui-button>
+  <cui-button id="7">Item 7</cui-button>
+</cui-overflow>
+```
+
+```jsx
+import { CuiButton, CuiOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiOverflow>
+      <CuiButton id="1">Item 1</CuiButton>
+      <CuiButton id="2">Item 2</CuiButton>
+      <CuiButton id="3">Item 3</CuiButton>
+      <CuiButton id="4">Item 4</CuiButton>
+      <CuiButton id="5">Item 5</CuiButton>
+      <CuiButton id="6">Item 6</CuiButton>
+      <CuiButton id="7">Item 7</CuiButton>
+    </CuiOverflow>
+  );
+};
+```
+
+</code-bubble>
+
+### Reverse DOM Order
+
+To reverse the order of elements within an overflow container, set the `overflow-direction` attribute to `start` in the `overflow` tag.
+
+<code-bubble>
+
+```html
+<cui-overflow overflow-direction="start" menu-position="start">
+  <cui-button id="1">Item 1</cui-button>
+  <cui-button id="2">Item 2</cui-button>
+  <cui-button id="3">Item 3</cui-button>
+  <cui-button id="4">Item 4</cui-button>
+  <cui-button id="5">Item 5</cui-button>
+  <cui-button id="6">Item 6</cui-button>
+  <cui-button id="7">Item 7</cui-button>
+</cui-overflow>
+```
+
+```jsx
+import { CuiButton, CuiOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiOverflow overflowDirection="start" menuPosition="start">
+      <CuiButton id="1">Item 1</CuiButton>
+      <CuiButton id="2">Item 2</CuiButton>
+      <CuiButton id="3">Item 3</CuiButton>
+      <CuiButton id="4">Item 4</CuiButton>
+      <CuiButton id="5">Item 5</CuiButton>
+      <CuiButton id="6">Item 6</CuiButton>
+      <CuiButton id="7">Item 7</CuiButton>
+    </CuiOverflow>
+  );
+};
+```
+
+</code-bubble>
+
+### Minimum Visible
+
+To ensure a minimum number of visible items before the Overflow component starts hiding additional items, use the `min` attribute. Setting this attribute will define how many items must remain visible before overflowing begins. For example, setting `min="3"` will ensure that at least 4 items are always visible.
+
+<code-bubble>
+
+```html
+<cui-overflow min="3">
+  <cui-button id="1">Item 1</cui-button>
+  <cui-button id="2">Item 2</cui-button>
+  <cui-button id="3">Item 3</cui-button>
+  <cui-button id="4">Item 4</cui-button>
+  <cui-button id="5">Item 5</cui-button>
+  <cui-button id="6">Item 6</cui-button>
+  <cui-button id="7">Item 7</cui-button>
+</cui-overflow>
+```
+
+```jsx
+import { CuiButton, CuiOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiOverflow min="3">
+      <CuiButton id="1">Item 1</CuiButton>
+      <CuiButton id="2">Item 2</CuiButton>
+      <CuiButton id="3">Item 3</CuiButton>
+      <CuiButton id="4">Item 4</CuiButton>
+      <CuiButton id="5">Item 5</CuiButton>
+      <CuiButton id="6">Item 6</CuiButton>
+      <CuiButton id="7">Item 7</CuiButton>
+    </CuiOverflow>
+  );
+};
+```
+
+</code-bubble>
+
+### With Icon Button
+
+The icon-only button example shows how to use the `icon-only` attribute with buttons in the `cui-overflow` component. A visually hidden `span` provides accessible text, which will be displayed in the dropdown menu when the button is hidden, ensuring accessibility while displaying only icons in the overflow container.
+
+<code-bubble>
+
+```html
+<cui-overflow>
+  <cui-button id="1" icon-only>
+    <cui-icon name="circle"></cui-icon>
+    <span class="visually-hidden">Item 1</span>
+  </cui-button>
+  <cui-button id="2" icon-only>
+    <cui-icon name="person"></cui-icon>
+    <span class="visually-hidden">Item 2</span>
+  </cui-button>
+  <cui-button id="3" icon-only>
+    <cui-icon name="checkmark"></cui-icon>
+    <span class="visually-hidden">Item 3</span>
+  </cui-button>
+  <cui-button id="4" icon-only>
+    <cui-icon name="question"></cui-icon>
+    <span class="visually-hidden">Item 4</span>
+  </cui-button>
+  <cui-button id="5" icon-only>
+    <cui-icon name="warning-shield"></cui-icon>
+    <span class="visually-hidden">Item 5</span>
+  </cui-button>
+  <cui-button id="6" icon-only>
+    <cui-icon name="checkmark-circle"></cui-icon>
+    <span class="visually-hidden">Item 6</span>
+  </cui-button>
+  <cui-button id="7" icon-only>
+    <cui-icon name="error-circle"></cui-icon>
+    <span class="visually-hidden">Item 7</span>
+  </cui-button>
+</cui-overflow>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiOverflow>
+      <CuiButton id="1" iconOnly>
+        <CuiIcon name="circle" />
+        <span className="visually-hidden">Item 1</span>
+      </CuiButton>
+      <CuiButton id="2" iconOnly>
+        <CuiIcon name="person" />
+        <span className="visually-hidden">Item 2</span>
+      </CuiButton>
+      <CuiButton id="3" iconOnly>
+        <CuiIcon name="checkmark" />
+        <span className="visually-hidden">Item 3</span>
+      </CuiButton>
+      <CuiButton id="4" iconOnly>
+        <CuiIcon name="question" />
+        <span className="visually-hidden">Item 4</span>
+      </CuiButton>
+      <CuiButton id="5" iconOnly>
+        <CuiIcon name="warning-shield" />
+        <span className="visually-hidden">Item 5</span>
+      </CuiButton>
+      <CuiButton id="6" iconOnly>
+        <CuiIcon name="checkmark-circle" />
+        <span className="visually-hidden">Item 6</span>
+      </CuiButton>
+      <CuiButton id="7" iconOnly>
+        <CuiIcon name="error-circle" />
+        <span className="visually-hidden">Item 7</span>
+      </CuiButton>
+    </CuiOverflow>
+  );
+};
+```
+
+</code-bubble>
+
+### Start And End Slot
+
+The `overflow` component allows you to position buttons or content at the start and end of the overflow container using the `slot="start"` and `slot="end"` attributes. In this example, a search button is placed at the `start` of the overflow using the start slot, and a profile button with an icon is positioned at the end using the `end` slot. This is useful for adding actions or icons that need to remain visible at the edges of the container, regardless of other content.
+
+<code-bubble>
+
+```html
+<cui-overflow>
+  <cui-button slot="start">
+    <cui-icon name="search" label="search"></cui-icon>
+  </cui-button>
+  <cui-button id="1">Item 1</cui-button>
+  <cui-button id="2">Item 2</cui-button>
+  <cui-button id="3">Item 3</cui-button>
+  <cui-button id="4">Item 4</cui-button>
+  <cui-button id="5">Item 5</cui-button>
+  <cui-button id="6">Item 6</cui-button>
+  <cui-button id="7">Item 7</cui-button>
+  <cui-button slot="end" appearance="primary">
+    <cui-icon name="person"></cui-icon>
+    Profile
+  </cui-button>
+</cui-overflow>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiOverflow>
+      <CuiButton slot="start">
+        <CuiIcon name="search" />
+      </CuiButton>
+      <CuiButton id="1">Item 1</CuiButton>
+      <CuiButton id="2">Item 2</CuiButton>
+      <CuiButton id="3">Item 3</CuiButton>
+      <CuiButton id="4">Item 4</CuiButton>
+      <CuiButton id="5">Item 5</CuiButton>
+      <CuiButton id="6">Item 6</CuiButton>
+      <CuiButton id="7">Item 7</CuiButton>
+      <CuiButton slot="end" appearance="primary">
+        <CuiIcon name="person" />
+        Profile
+      </CuiButton>
+    </CuiOverflow>
+  );
+};
+```
+
+</code-bubble>
+
+### Menu Slot
+
+To customize the overflow menu, use the `menu` slot to override the default menu behavior. In this example, a custom trigger button and menu items are provided using the `cui-menu` and `cui-menu-item` components. This allows for full customization of the overflow dropdown content.
+
+<code-bubble>
+
+```html
+<cui-overflow>
+  <cui-button id="1">Item 1</cui-button>
+  <cui-button id="2">Item 2</cui-button>
+  <cui-button id="3">Item 3</cui-button>
+  <cui-button id="4">Item 4</cui-button>
+  <cui-button id="5">Item 5</cui-button>
+  <cui-button id="6">Item 6</cui-button>
+  <cui-button id="7">Item 7</cui-button>
+
+  <!-- Custom menu using menu slot -->
+  <cui-menu slot="menu">
+    <button slot="trigger">Custom Menu</button>
+    <cui-menu-item id="custom-1">Custom Item 1</cui-menu-item>
+    <cui-menu-item id="custom-2">Custom Item 2</cui-menu-item>
+    <cui-menu-item id="custom-3">Custom Item 3</cui-menu-item>
+  </cui-menu>
+</cui-overflow>
+```
+
+```jsx
+import { CuiButton, CuiMenu, CuiMenuItem, CuiOverflow } from '@charm-ux/cui/react';
+
+export default function CustomMenuExample() {
+  return (
+    <CuiOverflow>
+      <CuiButton id="1">Item 1</CuiButton>
+      <CuiButton id="2">Item 2</CuiButton>
+      <CuiButton id="3">Item 3</CuiButton>
+      <CuiButton id="4">Item 4</CuiButton>
+      <CuiButton id="5">Item 5</CuiButton>
+      <CuiButton id="6">Item 6</CuiButton>
+      <CuiButton id="7">Item 7</CuiButton>
+
+      {/* Custom menu using menu slot */}
+      <CuiMenu slot="menu">
+        <button slot="trigger">Custom Menu</button>
+        <CuiMenuItem id="custom-1">Custom Item 1</CuiMenuItem>
+        <CuiMenuItem id="custom-2">Custom Item 2</CuiMenuItem>
+        <CuiMenuItem id="custom-3">Custom Item 3</CuiMenuItem>
+      </CuiMenu>
+    </CuiOverflow>
+  );
+}
+```
+
+</code-bubble>
+
+### Custom Trigger Content
+
+To customize the trigger content in the `overflow` component, use the `slot="trigger-content"` attribute. The example below demonstrates how to dynamically update the trigger content based on the number of overflowed items. In this case, the `span` inside the `trigger-content` slot is updated to show the number of items that overflow.
+
+<code-bubble>
+
+```html
+<cui-overflow id="custom-trigger">
+  <cui-button id="1">Item 1</cui-button>
+  <cui-button id="2">Item 2</cui-button>
+  <cui-button id="3">Item 3</cui-button>
+  <cui-button id="4">Item 4</cui-button>
+  <cui-button id="5">Item 5</cui-button>
+  <cui-button id="6">Item 6</cui-button>
+  <cui-button id="7">Item 7</cui-button>
+  <span
+    slot="trigger-content"
+    class="d-flex align-center justify-center font-base300"
+    style="white-space: nowrap"
+  >
+    + 0 items
+  </span>
+</cui-overflow>
+<script>
+  const customTriggerOverflow = document.querySelector('#custom-trigger');
+  const triggerText = customTriggerOverflow.querySelector('[slot="trigger-content"]');
+
+  customTriggerOverflow.addEventListener('overflow', event => {
+    const overflowingItems = event.detail.overflowedElements;
+    if (triggerText) {
+      triggerText.innerText = '+ ' + overflowingItems.length + ' items';
+    }
+  });
+</script>
+```
+
+```jsx
+import { useState } from 'react';
+import { CuiButton, CuiOverflow } from '@charm-ux/cui/react';
+
+const itemIds = new Array(8).fill(0).map((_, i) => i.toString());
+
+export default function CustomTriggerContent() {
+  const [triggerText, setTriggerText] = useState('');
+
+  return (
+    <CuiOverflow
+      onOverflow={event => {
+        const overflowingItems = event.detail.overflowedElements;
+        setTriggerText('+ ' + overflowingItems.length + ' items');
+      }}
+    >
+      {itemIds.map(i => (
+        <CuiButton key={i} id={i}>
+          Item {i}
+        </CuiButton>
+      ))}
+      <span
+        slot="trigger-content"
+        className="d-flex align-center font-base300"
+        style={{ whiteSpace: 'nowrap' }}
+      >
+        {triggerText}
+      </span>
+    </CuiOverflow>
+  );
+}
+```
+
+</code-bubble>

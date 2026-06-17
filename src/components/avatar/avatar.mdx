@@ -1,0 +1,724 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-avatar>
+  <cui-icon name="person" label="user"></cui-icon>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar>
+      <CuiIcon name="person" label="user" />
+    </CuiAvatar>
+  );
+};
+```
+
+</code-bubble>
+
+### Name
+
+The name is used to determine the initials displayed by the Avatar component. It is also read by screen readers.
+
+<code-bubble>
+
+```html
+<cui-avatar name="Ashley McCarthy" label="Ashley McCarthy"></cui-avatar>
+```
+
+```jsx
+import { CuiAvatar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiAvatar name="Ashley McCarthy" label="Ashley McCarthy" />;
+};
+```
+
+</code-bubble>
+
+### Image
+
+An avatar can display an image.
+
+<code-bubble>
+
+```html
+<cui-avatar label="Katri Athokas">
+  <img
+    slot="image"
+    crossorigin="anonymous"
+    src="https://fabricweb.azureedge.net/fabric-website/assets/images/avatar/KatriAthokas.jpg"
+    alt="Kevin Sturgis"
+  />
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar
+      label="Katri Athokas"
+      image="https://fabricweb.azureedge.net/fabric-website/assets/images/avatar/KatriAthokas.jpg"
+    />
+  );
+};
+```
+
+</code-bubble>
+
+### Icon
+
+An avatar can display an icon. The icon will only be shown when there is no image or initials available.
+
+<code-bubble>
+
+```html
+<cui-avatar>
+  <cui-icon name="person" label="user"></cui-icon>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar>
+      <CuiIcon name="person" label="user" />
+    </CuiAvatar>
+  );
+};
+```
+
+</code-bubble>
+
+### Badge
+
+An avatar can have a badge to indicate its presence status. See the Badge component for more info.
+
+<code-bubble>
+
+```html
+<cui-avatar name="Lydia Bauer" label="Lydia Bauer">
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Amanda Bullock" label="Amanda Bullock">
+  <cui-badge slot="status-indicator" status="busy"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Henry Borden" label="Henry Borden">
+  <cui-badge slot="status-indicator" status="out-of-office"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Robin Caruso" label="Robin Caruso">
+  <cui-badge slot="status-indicator" status="away"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Tim Duncan">
+  label="Tim Duncan">
+  <cui-badge slot="status-indicator" status="offline"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Cameron Everheart" label="Cameron Everheart">
+  <cui-badge slot="status-indicator" status="do-not-disturb"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Wanda Howard" label="Wanda Howard">
+  <cui-badge slot="status-indicator" status="blocked"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Mona Knight" label="Mona Knight">
+  <cui-badge slot="status-indicator" out-of-office status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Allan Munger" label="Allan Munger">
+  <cui-badge slot="status-indicator" out-of-office status="busy"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Erik Nash" label="Erik Nash">
+  <cui-badge slot="status-indicator" out-of-office status="out-of-office"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Daisy Patterson" label="Daisy Patterson">
+  <cui-badge slot="status-indicator" out-of-office status="away"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Kevin Smith" label="Kevin Smith">
+  <cui-badge slot="status-indicator" out-of-office status="offline"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Elliot Williams" label="Elliot Williams">
+  <cui-badge slot="status-indicator" out-of-office status="do-not-disturb"></cui-badge>
+</cui-avatar>
+<cui-avatar name="Wanda Howard" label="Wanda Howard">
+  <cui-badge slot="status-indicator" out-of-office status="blocked"></cui-badge>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAvatar name="Lydia Bauer" label="Lydia Bauer">
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar name="Amanda Bullock" label="Amanda Bullock">
+        <CuiBadge slot="status-indicator" status="busy" />
+      </CuiAvatar>
+      <CuiAvatar name="Henry Borden" label="Henry Borden">
+        <CuiBadge slot="status-indicator" status="out-of-office" />
+      </CuiAvatar>
+      <CuiAvatar name="Robin Caruso" label="Robin Caruso">
+        <CuiBadge slot="status-indicator" status="away" />
+      </CuiAvatar>
+      <CuiAvatar name="Tim Duncan" label="Tim Duncan">
+        <CuiBadge slot="status-indicator" status="offline" />
+      </CuiAvatar>
+      <CuiAvatar name="Cameron Everheart" label="Cameron Everheart">
+        <CuiBadge slot="status-indicator" status="do-not-disturb" />
+      </CuiAvatar>
+      <CuiAvatar name="Wanda Howard" label="Wanda Howard">
+        <CuiBadge slot="status-indicator" status="blocked" />
+      </CuiAvatar>
+      <CuiAvatar name="Mona Knight" label="Mona Knight">
+        <CuiBadge slot="status-indicator" outOfOffice status="available" />
+      </CuiAvatar>
+      <CuiAvatar name="Allan Munger" label="Allan Munger">
+        <CuiBadge slot="status-indicator" outOfOffice status="busy" />
+      </CuiAvatar>
+      <CuiAvatar name="Erik Nash" label="Erik Nash">
+        <CuiBadge slot="status-indicator" outOfOffice status="out-of-office" />
+      </CuiAvatar>
+      <CuiAvatar name="Daisy Patterson" label="Daisy Patterson">
+        <CuiBadge slot="status-indicator" outOfOffice status="away" />
+      </CuiAvatar>
+      <CuiAvatar name="Kevin Smith" label="Kevin Smith">
+        <CuiBadge slot="status-indicator" outOfOffice status="offline" />
+      </CuiAvatar>
+      <CuiAvatar name="Elliot Williams" label="Elliot Williams">
+        <CuiBadge slot="status-indicator" outOfOffice status="do-not-disturb" />
+      </CuiAvatar>
+      <CuiAvatar name="Wanda Howard" label="Wanda Howard">
+        <CuiBadge slot="status-indicator" outOfOffice status="blocked" />
+      </CuiAvatar>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Badge Icon
+
+An avatar can have a custom icon inside the badge.
+
+<code-bubble>
+
+```html
+<cui-avatar name="John Doe" label="John Doe">
+  <cui-badge slot="status-indicator">
+    <cui-icon name="warning"></cui-icon>
+  </cui-badge>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar name="John Doe" label="John Doe">
+      <CuiBadge slot="status-indicator">
+        <CuiIcon name="warning" />
+      </CuiBadge>
+    </CuiAvatar>
+  );
+};
+```
+
+</code-bubble>
+
+### Shape: square
+
+An avatar can have a square shape.
+
+<code-bubble>
+
+```html
+<cui-avatar shape="square">
+  <cui-icon name="person" label="user"></cui-icon>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar shape="square">
+      <CuiIcon name="person" label="user" />
+    </CuiAvatar>
+  );
+};
+```
+
+</code-bubble>
+
+### Color: brand
+
+An avatar can use the brand color from the theme's palette.
+
+<code-bubble>
+
+```html
+<cui-avatar color="brand">
+  <cui-icon name="person" label="user"></cui-icon>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar color="brand">
+      <CuiIcon name="person" label="user" />
+    </CuiAvatar>
+  );
+};
+```
+
+</code-bubble>
+
+### Color: colorful
+
+An avatar can have the color be automatically picked based on the name prop.
+
+<code-bubble>
+
+```html
+<div class="d-flex gap-md">
+  <cui-avatar color="colorful" name="Kate Anderson" label="Kate Anderson"></cui-avatar>
+  <cui-avatar color="colorful" name="Evan Albright" label="Evan Albright"></cui-avatar>
+  <cui-avatar color="colorful" name="Charles Edsel" label="Charles Edsel"></cui-avatar>
+  <cui-avatar color="colorful" name="Will Helm" label="Will Helm"></cui-avatar>
+  <cui-avatar color="colorful" name="Matthew Knight" label="Matthew Knight"></cui-avatar>
+  <cui-avatar color="colorful" name="Amber Miller" label="Amber Miller"></cui-avatar>
+  <cui-avatar color="colorful" name="Dylan Phipps" label="Dylan Phipps"></cui-avatar>
+  <cui-avatar color="colorful" name="Robert Tyler" label="Robert Tyler"></cui-avatar>
+  <cui-avatar color="colorful" name="Kim Stark" label="Kim Stark"></cui-avatar>
+  <cui-avatar color="colorful" name="Eli Whitney" label="Eli Whitney"></cui-avatar>
+  <cui-avatar color="colorful" id-for-color="98">
+    <cui-icon name="person" label="user"></cui-icon>
+  </cui-avatar>
+  <cui-avatar color="colorful" id-for-color="Guest">
+    <cui-icon name="person" label="user"></cui-icon>
+  </cui-avatar>
+</div>
+```
+
+```jsx
+import { CuiAvatar, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAvatar color="colorful" name="Kate Anderson" label="Kate Anderson" />
+      <CuiAvatar color="colorful" name="Evan Albright" label="Evan Albright" />
+      <CuiAvatar color="colorful" name="Charles Edsel" label="Charles Edsel" />
+      <CuiAvatar color="colorful" name="Will Helm" label="Will Helm" />
+      <CuiAvatar color="colorful" name="Matthew Knight" label="Matthew Knight" />
+      <CuiAvatar color="colorful" name="Amber Miller" label="Amber Miller" />
+      <CuiAvatar color="colorful" name="Dylan Phipps" label="Dylan Phipps" />
+      <CuiAvatar color="colorful" name="Robert Tyler" label="Robert Tyler" />
+      <CuiAvatar color="colorful" name="Kim Stark" label="Kim Stark" />
+      <CuiAvatar color="colorful" name="Eli Whitney" label="Eli Whitney" />
+      <CuiAvatar color="colorful" id-for-color="98">
+        <CuiIcon name="person" label="user" />
+      </CuiAvatar>
+      <CuiAvatar color="colorful" id-for-color="Guest">
+        <CuiIcon name="person" label="user" />
+      </CuiAvatar>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Color: named color
+
+An avatar can have a specific named color from the theme's color palette (e.g. `seafoam`, `grape`, or `pumpkin`).
+
+<code-bubble>
+
+```html
+<cui-avatar initials="DR" color="dark-red" label="user" name="darkRed avatar"></cui-avatar>
+<cui-avatar initials="CR" color="cranberry" label="user" name="cranberry avatar"></cui-avatar>
+<cui-avatar initials="RE" color="red" label="user" name="red avatar"></cui-avatar>
+<cui-avatar initials="PU" color="pumpkin" label="user" name="pumpkin avatar"></cui-avatar>
+<cui-avatar initials="PE" color="peach" label="user" name="peach avatar"></cui-avatar>
+<cui-avatar initials="MA" color="marigold" label="user" name="marigold avatar"></cui-avatar>
+<cui-avatar initials="GO" color="gold" label="user" name="gold avatar"></cui-avatar>
+<cui-avatar initials="BS" color="brass" label="user" name="brass avatar"></cui-avatar>
+<cui-avatar initials="BR" color="brown" label="user" name="brown avatar"></cui-avatar>
+<cui-avatar initials="FO" color="forest" label="user" name="forest avatar"></cui-avatar>
+<cui-avatar initials="SE" color="seafoam" label="user" name="seafoam avatar"></cui-avatar>
+<cui-avatar initials="DG" color="dark-green" label="user" name="darkGreen avatar"></cui-avatar>
+<cui-avatar initials="LT" color="light-teal" label="user" name="lightTeal avatar"></cui-avatar>
+<cui-avatar initials="TE" color="teal" label="user" name="teal avatar"></cui-avatar>
+<cui-avatar initials="ST" color="steel" label="user" name="steel avatar"></cui-avatar>
+<cui-avatar initials="BL" color="blue" label="user" name="blue avatar"></cui-avatar>
+<cui-avatar initials="RB" color="royal-blue" label="user" name="royalBlue avatar"></cui-avatar>
+<cui-avatar initials="CO" color="cornflower" label="user" name="cornflower avatar"></cui-avatar>
+<cui-avatar initials="NA" color="navy" label="user" name="navy avatar"></cui-avatar>
+<cui-avatar initials="LA" color="lavender" label="user" name="lavender avatar"></cui-avatar>
+<cui-avatar initials="PU" color="purple" label="user" name="purple avatar"></cui-avatar>
+<cui-avatar initials="GR" color="grape" label="user" name="grape avatar"></cui-avatar>
+<cui-avatar initials="LI" color="lilac" label="user" name="lilac avatar"></cui-avatar>
+<cui-avatar initials="PI" color="pink" label="user" name="pink avatar"></cui-avatar>
+<cui-avatar initials="MA" color="magenta" label="user" name="magenta avatar"></cui-avatar>
+<cui-avatar initials="PL" color="plum" label="user" name="plum avatar"></cui-avatar>
+<cui-avatar initials="BE" color="beige" label="user" name="beige avatar"></cui-avatar>
+<cui-avatar initials="MI" color="mink" label="user" name="mink avatar"></cui-avatar>
+<cui-avatar initials="PL" color="platinum" label="user" name="platinum avatar"></cui-avatar>
+<cui-avatar initials="AN" color="anchor" label="user" name="anchor avatar"></cui-avatar>
+```
+
+```jsx
+import { CuiAvatar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAvatar initials="DR" label="user" color="dark-red" name="darkRed avatar" />
+      <CuiAvatar initials="CR" label="user" color="cranberry" name="cranberry avatar" />
+      <CuiAvatar initials="RE" label="user" color="red" name="red avatar" />
+      <CuiAvatar initials="PU" label="user" color="pumpkin" name="pumpkin avatar" />
+      <CuiAvatar initials="PE" label="user" color="peach" name="peach avatar" />
+      <CuiAvatar initials="MA" label="user" color="marigold" name="marigold avatar" />
+      <CuiAvatar initials="GO" label="user" color="gold" name="gold avatar" />
+      <CuiAvatar initials="BS" label="user" color="brass" name="brass avatar" />
+      <CuiAvatar initials="BR" label="user" color="brown" name="brown avatar" />
+      <CuiAvatar initials="FO" label="user" color="forest" name="forest avatar" />
+      <CuiAvatar initials="SE" label="user" color="seafoam" name="seafoam avatar" />
+      <CuiAvatar initials="DG" label="user" color="dark-green" name="darkGreen avatar" />
+      <CuiAvatar initials="LT" label="user" color="light-teal" name="lightTeal avatar" />
+      <CuiAvatar initials="TE" label="user" color="teal" name="teal avatar" />
+      <CuiAvatar initials="ST" label="user" color="steel" name="steel avatar" />
+      <CuiAvatar initials="BL" label="user" color="blue" name="blue avatar" />
+      <CuiAvatar initials="RB" label="user" color="royal-blue" name="royalBlue avatar" />
+      <CuiAvatar initials="CO" label="user" color="cornflower" name="cornflower avatar" />
+      <CuiAvatar initials="NA" label="user" color="navy" name="navy avatar" />
+      <CuiAvatar initials="LA" label="user" color="lavender" name="lavender avatar" />
+      <CuiAvatar initials="PU" label="user" color="purple" name="purple avatar" />
+      <CuiAvatar initials="GR" label="user" color="grape" name="grape avatar" />
+      <CuiAvatar initials="LI" label="user" color="lilac" name="lilac avatar" />
+      <CuiAvatar initials="PI" label="user" color="pink" name="pink avatar" />
+      <CuiAvatar initials="MA" label="user" color="magenta" name="magenta avatar" />
+      <CuiAvatar initials="PL" label="user" color="plum" name="plum avatar" />
+      <CuiAvatar initials="BE" label="user" color="beige" name="beige avatar" />
+      <CuiAvatar initials="MI" label="user" color="mink" name="mink avatar" />
+      <CuiAvatar initials="PL" label="user" color="platinum" name="platinum avatar" />
+      <CuiAvatar initials="AN" label="user" color="anchor" name="anchor avatar" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Active
+
+An avatar can communicate whether a user is currently active (for example, speaking or typing). Avatar supports `active`, `inactive`, and `unset`. The default is `unset`.
+
+<code-bubble>
+
+```html
+<cui-avatar active="active" active-appearance="ring" name="Anna Mercury">
+  <cui-badge slot="status-indicator" status="away"></cui-badge>
+</cui-avatar>
+<cui-avatar active="inactive" name="Isaac Feldman" label="Isaac Feldman">
+  <cui-badge slot="status-indicator" status="away"></cui-badge>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAvatar active="active" active-appearance="ring" name="Anna Mercury">
+      <CuiBadge  status="away" slot="status-indicator" />
+    </CuiAvatar>
+    <CuiAvatar  active="inactive" name="Isaac Feldman" label="Isaac Feldman">
+      <CuiBadge  status="away" slot="status-indicator" />
+    </CuiAvatar>
+  );
+};
+```
+
+</code-bubble>
+
+### Active Appearance
+
+An avatar can have different appearances when `active="active"`. Avatar supports `ring`, `shadow`, and `ring-shadow`. The default is `ring`.
+
+<code-bubble>
+
+```html
+<cui-avatar active="active" active-appearance="ring" name="Ring" label="user"></cui-avatar>
+<cui-avatar active="active" active-appearance="shadow" name="Shadow" label="user"></cui-avatar>
+<cui-avatar
+  active="active"
+  active-appearance="ring-shadow"
+  name="Ring Shadow"
+  label="user"
+></cui-avatar>
+```
+
+```jsx
+import { CuiAvatar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAvatar active="active" activeAppearance="ring" name="Ring" label="user" />
+      <CuiAvatar active="active" activeAppearance="shadow" name="Shadow" label="user" />
+      <CuiAvatar active="active" activeAppearance="ring-shadow" name="Ring Shadow" label="user" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Initials: Custom Initials
+
+An avatar can display custom initials by setting the `initials` prop. It is generally recommended to use the `name` prop instead, as that will automatically determine the initials and display them.
+
+<code-bubble>
+
+```html
+<cui-avatar initials="CRF" label="user"></cui-avatar>
+```
+
+```jsx
+import { CuiAvatar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiAvatar initials="CRF" label="user" />;
+};
+```
+
+</code-bubble>
+
+### Size
+
+Avatar supports a range of sizes from 16 to 128. The default is 32.
+
+<code-bubble>
+
+```html
+<cui-avatar size="16" label="user">16</cui-avatar>
+<cui-avatar size="20" label="user">20</cui-avatar>
+<cui-avatar size="24" label="user">24</cui-avatar>
+<cui-avatar size="28" label="user">28</cui-avatar>
+<cui-avatar size="32" label="user">32</cui-avatar>
+<cui-avatar size="36" label="user">36</cui-avatar>
+<cui-avatar size="40" label="user">40</cui-avatar>
+<cui-avatar size="48" label="user">48</cui-avatar>
+<cui-avatar size="56" label="user">56</cui-avatar>
+<cui-avatar size="64" label="user">64</cui-avatar>
+<cui-avatar size="72" label="user">72</cui-avatar>
+<cui-avatar size="96" label="user">96</cui-avatar>
+<cui-avatar size="120" label="user">120</cui-avatar>
+<cui-avatar size="128" label="user">128</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAvatar size="16" label="user">
+        16
+      </CuiAvatar>
+      <CuiAvatar size="20" label="user">
+        20
+      </CuiAvatar>
+      <CuiAvatar size="24" label="user">
+        24
+      </CuiAvatar>
+      <CuiAvatar size="28" label="user">
+        28
+      </CuiAvatar>
+      <CuiAvatar size="32" label="user">
+        32
+      </CuiAvatar>
+      <CuiAvatar size="36" label="user">
+        36
+      </CuiAvatar>
+      <CuiAvatar size="40" label="user">
+        40
+      </CuiAvatar>
+      <CuiAvatar size="48" label="user">
+        48
+      </CuiAvatar>
+      <CuiAvatar size="56" label="user">
+        56
+      </CuiAvatar>
+      <CuiAvatar size="64" label="user">
+        64
+      </CuiAvatar>
+      <CuiAvatar size="72" label="user">
+        72
+      </CuiAvatar>
+      <CuiAvatar size="96" label="user">
+        96
+      </CuiAvatar>
+      <CuiAvatar size="120" label="user">
+        120
+      </CuiAvatar>
+      <CuiAvatar size="128" label="user">
+        128
+      </CuiAvatar>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Badge size
+
+Avatar will automatically size a badge based on the avatar size
+<code-bubble>
+
+```html
+<cui-avatar size="16" label="user">
+  16
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="20" label="user">
+  20
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="24" label="user">
+  24
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="28" label="user">
+  28
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="32" label="user">
+  32
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="36" label="user">
+  36
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="40" label="user">
+  40
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="48" label="user">
+  48
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="56" label="user">
+  56
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="64" label="user">
+  64
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="72" label="user">
+  72
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="96" label="user">
+  96
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="120" label="user">
+  120
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+<cui-avatar size="128" label="user">
+  128
+  <cui-badge slot="status-indicator" status="available"></cui-badge>
+</cui-avatar>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAvatar size="16" label="user">
+        16
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="20" label="user">
+        20
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="24" label="user">
+        24
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="28" label="user">
+        28
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="32" label="user">
+        32
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="36" label="user">
+        36
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="40" label="user">
+        40
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="48" label="user">
+        48
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="56" label="user">
+        56
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="64" label="user">
+        64
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="72" label="user">
+        72
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="96" label="user">
+        96
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="120" label="user">
+        120
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+      <CuiAvatar size="128" label="user">
+        128
+        <CuiBadge slot="status-indicator" status="available" />
+      </CuiAvatar>
+    </>
+  );
+};
+```
+
+</code-bubble>

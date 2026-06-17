@@ -1,0 +1,141 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-divider></cui-divider>
+```
+
+```jsx
+import { CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiDivider />;
+};
+```
+
+</code-bubble>
+
+### Text
+
+A divider can have text content within it.
+
+<code-bubble>
+
+```html
+<cui-divider>Text</cui-divider>
+```
+
+```jsx
+import { CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiDivider>Text</CuiDivider>;
+};
+```
+
+</code-bubble>
+
+### Vertical
+
+A divider can vertically separate two pieces of content.
+
+<code-bubble>
+
+```html
+<cui-divider orientation="vertical">Vertical Text</cui-divider>
+```
+
+```jsx
+import { CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiDivider orientation="vertical">Vertical Text</CuiDivider>;
+};
+```
+
+</code-bubble>
+
+### Inset
+
+A divider can have its line inset from the edges of the container.
+
+<code-bubble>
+
+```html
+<cui-divider inset>Text</cui-divider>
+```
+
+```jsx
+import { CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiDivider inset>Text</CuiDivider>;
+};
+```
+
+</code-bubble>
+
+### Align Content
+
+The label associated with the divider can be aligned at the `start`, `center`, or `end` of the divider line. Default is `center`.
+
+<code-bubble>
+
+```html
+<cui-divider align-content="start">Text at start</cui-divider>
+<br />
+<cui-divider align-content="end">Text at end</cui-divider>
+```
+
+```jsx
+import { CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiDivider align-content="start">Text at start</CuiDivider>
+      <br />
+      <CuiDivider align-content="end">Text at end</CuiDivider>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+A divider has four options for appearance, `default`, `subtle`, `brand`, `strong`.
+
+<code-bubble>
+    
+```html
+<cui-divider>Default</cui-divider>
+<br/>
+<cui-divider appearance="subtle">Subtle</cui-divider>
+<br/>
+<cui-divider appearance="brand">Brand</cui-divider>
+<br/>
+<cui-divider appearance="strong">Strong</cui-divider>
+```
+
+```jsx
+import { CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiDivider>Default</CuiDivider>
+      <br />
+      <CuiDivider appearance="subtle">Subtle</CuiDivider>
+      <br />
+      <CuiDivider appearance="brand">Brand</CuiDivider>
+      <br />
+      <CuiDivider appearance="strong">Strong</CuiDivider>
+    </>
+  );
+};
+```
+
+</code-bubble>

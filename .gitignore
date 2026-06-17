@@ -1,0 +1,21 @@
+.DS_Store
+.cache
+.eslintcache
+# Never commit .npmrc — it may contain registry credentials.
+# Once @charm-ux/fui is published to the public npm registry, a public-registry
+# .npmrc can be added back and committed if needed.
+.npmrc
+# We don't use yarn and want to ensure no one commits this if they happen to use it
+
+cdn
+dist
+node_modules
+results
+settings.json
+storybook-static*
+kitchen-sink.ts
+public
+.idea
+# Git hooks (husky) are not committed — the Microsoft org push-protection ruleset
+# restricts executable hook paths. Lint/format/analyze run in CI instead.
+.husky/

@@ -1,0 +1,247 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-badge></cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiBadge />;
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+A badge can have a `ghost`, `filled`, `outline`, or `tint` appearance. The default is `filled`.
+<code-bubble>
+
+```html
+<cui-badge color="brand">filled</cui-badge>
+<cui-badge appearance="ghost" color="brand">ghost</cui-badge>
+<cui-badge appearance="outline" color="brand">outline</cui-badge>
+<cui-badge appearance="tint" color="brand">tint</cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiBadge color="brand">filled</CuiBadge>
+      <CuiBadge appearance="ghost" color="brand">
+        ghost
+      </CuiBadge>
+      <CuiBadge appearance="outline" color="brand">
+        outline
+      </CuiBadge>
+      <CuiBadge appearance="tint" color="brand">
+        tint
+      </CuiBadge>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Sizes
+
+A badge supports `tiny`, `extra-small`, `small`, `medium`, `large`, and `extra-large` sizes. The default is `medium`.
+
+<code-bubble>
+
+```html
+<cui-badge size="tiny"></cui-badge>
+<cui-badge size="extra-small"></cui-badge>
+<cui-badge size="small"></cui-badge>
+<cui-badge size="medium"></cui-badge>
+<cui-badge size="large"></cui-badge>
+<cui-badge size="extra-large"></cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiBadge size="tiny" />
+      <CuiBadge size="extra-small" />
+      <CuiBadge size="small" />
+      <CuiBadge size="medium" />
+      <CuiBadge size="large" />
+      <CuiBadge size="extra-large" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Shapes
+
+A badge can have `square`, `rounded` or `circular` shape. The default is `circular`.
+
+<code-bubble>
+
+```html
+<cui-badge shape="circular"></cui-badge>
+<cui-badge shape="square"></cui-badge>
+<cui-badge shape="rounded"></cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+export default () => {
+  return (
+    <>
+      <CuiBadge shape="circular" />
+      <CuiBadge shape="square" />
+      <CuiBadge shape="rounded" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Color
+
+A badge can have different colors. The available colors are `brand`, `danger`, `important`, `informative`, `severe`, `subtle`, `success` or `warning`. The default is `brand`.
+
+<code-bubble>
+```html
+<cui-badge color="brand">brand</cui-badge>
+<cui-badge color="danger">danger</cui-badge>
+<cui-badge color="important">important</cui-badge>
+<cui-badge color="informative">informative</cui-badge>
+<cui-badge color="severe">severe</cui-badge>
+<cui-badge color="subtle">subtle</cui-badge>
+<cui-badge color="success">success</cui-badge>
+<cui-badge color="warning">warning</cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+export default () => {
+  return (
+    <>
+      <CuiBadge color="brand">brand</CuiBadge>
+      <CuiBadge color="danger">danger</CuiBadge>
+      <CuiBadge color="important">important</CuiBadge>
+      <CuiBadge color="informative">informative</CuiBadge>
+      <CuiBadge color="severe">severe</CuiBadge>
+      <CuiBadge color="subtle">subtle</CuiBadge>
+      <CuiBadge color="success">success</CuiBadge>
+      <CuiBadge color="warning">warning</CuiBadge>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Icon
+
+A badge can display an icon. If the icon is meaningful, then either the icon must have a label or the parent control's label must include the information conveyed by the icon.
+
+<code-bubble>
+
+```html
+<cui-badge size="large">
+  <cui-icon name="user" label="user"></cui-icon>
+</cui-badge>
+```
+
+```jsx
+import { CuiBadge, CuiIcon } from '@charm-ux/cui/react';
+export default () => {
+  return (
+    <CuiBadge size="large">
+      <CuiIcon name="user" label="user" />
+    </CuiBadge>
+  );
+};
+```
+
+</code-bubble>
+
+### Presence In Office
+
+The status attribute supports `available`, `away`, `busy`, `do-not-disturb`, `offline`, `out-of-office`, `blocked` and `unknown` status. The default is `available`. `In-office` location availability is implied by the absence of the `out-of-office` property.
+
+<code-bubble>
+```html
+<cui-badge status="available"></cui-badge>
+<cui-badge status="away"></cui-badge>
+<cui-badge status="busy"></cui-badge>
+<cui-badge status="do-not-disturb"></cui-badge>
+<cui-badge status="offline"></cui-badge>
+<cui-badge status="out-of-office"></cui-badge>
+<cui-badge status="blocked"></cui-badge>
+<cui-badge status="unknown"></cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+export default () => {
+  return (
+    <>
+      <CuiBadge status="available" />
+      <CuiBadge status="away" />
+      <CuiBadge status="busy" />
+      <CuiBadge status="do-not-disturb" />
+      <CuiBadge status="offline" />
+      <CuiBadge status="out-of-office" />
+      <CuiBadge status="blocked" />
+      <CuiBadge status="unknown" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Presence Out Of Office
+
+The status attribute supports `available`, `away`, `busy`, `do-not-disturb`, `offline`, `out-of-office`, `blocked` and `unknown` status. The default is `available`. `Out-of-office` status is determined by simply adding `out-of-office`.
+
+<code-bubble>
+
+```html
+<cui-badge status="available" out-of-office></cui-badge>
+<cui-badge status="away" out-of-office></cui-badge>
+<cui-badge status="busy" out-of-office></cui-badge>
+<cui-badge status="do-not-disturb" out-of-office></cui-badge>
+<cui-badge status="offline" out-of-office></cui-badge>
+<cui-badge status="out-of-office" out-of-office></cui-badge>
+<cui-badge status="blocked" out-of-office></cui-badge>
+<cui-badge status="unknown" out-of-office></cui-badge>
+```
+
+```jsx
+import { CuiBadge } from '@charm-ux/cui/react';
+export default () => {
+  return (
+    <>
+      <CuiBadge status="available" outOfOffice />
+      <CuiBadge status="away" outOfOffice />
+      <CuiBadge status="busy" outOfOffice />
+      <CuiBadge status="do-not-disturb" outOfOffice />
+      <CuiBadge status="offline" outOfOffice />
+      <CuiBadge status="out-of-office" outOfOffice />
+      <CuiBadge status="blocked" outOfOffice />
+      <CuiBadge status="unknown" outOfOffice />
+    </>
+  );
+};
+```
+
+</code-bubble>

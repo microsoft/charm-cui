@@ -1,0 +1,44 @@
+import { FluentSpinnerTests } from '@charm-ux/fui/dist/components/spinner/spinner.test-harness.js';
+import type { CuiSpinner } from './index.js';
+
+export class CuiSpinnerTests<T extends CuiSpinner> extends FluentSpinnerTests<T> {
+  public constructor() {
+    super();
+    this.updateTests({
+      spinner: {
+        description: 'spinner',
+        tests: {
+          // attribute and property tests
+          properties: {
+            description: 'properties',
+            tests: {},
+          },
+
+          // method tests
+          methods: {
+            description: 'methods',
+            tests: {},
+          },
+
+          // slot tests
+          slots: {
+            description: 'slots',
+            tests: {},
+          },
+
+          // event tests
+          events: {
+            description: 'events',
+            tests: {},
+          },
+
+          // interaction tests
+          interactions: {
+            description: 'interactions',
+            tests: {},
+          },
+        },
+      },
+    });
+  }
+}

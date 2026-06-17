@@ -1,0 +1,187 @@
+### Rich Text Editor
+
+The Rich Text Editor (RTE) is a multi-line input component that supports both plain text and formatted text entry. It allows users to create, edit, and format content within a constrained surface, such as forms, drawers, or full-page authoring experiences.
+
+<code-bubble>
+
+```html
+<cui-rich-text-editor label="Default Rich Text Editor"></cui-rich-text-editor>
+```
+
+```jsx
+import { CuiRichTextEditor } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRichTextEditor label="Default Rich Text Editor" />;
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+The Rich Text Editor component can be disabled, preventing user interaction.
+
+<code-bubble>
+
+```html
+<cui-rich-text-editor label="Disabled Rich Text Editor" disabled></cui-rich-text-editor>
+```
+
+```jsx
+import { CuiRichTextEditor } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRichTextEditor label="Disabled Rich Text Editor" disabled />;
+};
+```
+
+</code-bubble>
+
+### Placeholder
+
+The Rich Text Editor component displays a placeholder text, guiding the user to type into the field.
+
+<code-bubble>
+
+```html
+<cui-rich-text-editor
+  label="RTE with placeholder"
+  placeholder="Type here..."
+></cui-rich-text-editor>
+```
+
+```jsx
+import { CuiRichTextEditor } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRichTextEditor label="RTE with placeholder" placeholder="Type here..." />;
+};
+```
+
+</code-bubble>
+
+### Resize
+
+The Rich Text Editor component demonstrates different resize options, including `none`, `vertical`, `horizontal`, and `both` directions.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-md">
+  <cui-rich-text-editor label='RTE with resize set to "none"' resize="none"></cui-rich-text-editor>
+  <cui-rich-text-editor
+    label='RTE with resize set to "vertical"'
+    resize="vertical"
+  ></cui-rich-text-editor>
+  <cui-rich-text-editor
+    label='RTE with resize set to "horizontal"'
+    resize="horizontal"
+  ></cui-rich-text-editor>
+  <cui-rich-text-editor label='RTE with resize set to "both"' resize="both"></cui-rich-text-editor>
+</div>
+```
+
+```jsx
+import { CuiRichTextEditor } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-md">
+      <CuiRichTextEditor label='RTE with resize set to "none"' resize="none" />;
+      <CuiRichTextEditor label='RTE with resize set to "vertical"' resize="vertical" />;
+      <CuiRichTextEditor label='RTE with resize set to "horizontal"' resize="horizontal" />;
+      <CuiRichTextEditor label='RTE with resize set to "both"' resize="both" />;
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Character Counter
+
+A character counter feature may be displayed by adding the (soft) character limit to `character-counter-limit`.
+
+<code-bubble>
+
+```html
+<cui-rich-text-editor
+  label="RTE with character counter"
+  character-counter-limit="500"
+></cui-rich-text-editor>
+```
+
+```jsx
+import { CuiRichTextEditor } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRichTextEditor label="RTE with character counter" characterCounterLimit={10} />;
+};
+```
+
+</code-bubble>
+
+### Custom Tool
+
+Tools may be disabled with `exclude-built-in-{tool}` and the `custom-toolbar-buttons` slot may be used to add your own.
+
+<code-bubble>
+
+```html
+<cui-rich-text-editor
+  label="RTE with custom tool"
+  exclude-built-in-code
+  exclude-built-in-link
+  exclude-built-in-quote
+  exclude-built-in-redo
+  exclude-built-in-undo
+>
+  <cui-tooltip
+    arrow
+    content="Example Custom Tool"
+    fixed-placement
+    placement="top"
+    slot="custom-toolbar-buttons"
+  >
+    <cui-button appearance="subtle" icon-only>
+      <span class="visually-hidden">Example Custom Tool</span>
+      <cui-icon
+        url="https://harmony.azureedge.net/npm/@harmony/enablers/6.3.1/icons/info.svg"
+      ></cui-icon>
+    </cui-button>
+  </cui-tooltip>
+</cui-rich-text-editor>
+```
+
+```jsx
+import { CuiRichTextEditor, CuiTooltip, CuiButton, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRichTextEditor
+      label="RTE with custom tool"
+      excludeBuiltInCode
+      excludeBuiltInLink
+      excludeBuiltInQuote
+      excludeBuiltInRedo
+      excludeBuiltInUndo
+    >
+      <CuiTooltip
+        arrow
+        content="Example Custom Tool"
+        fixedPlacement
+        placement="top"
+        slot="custom-toolbar-buttons"
+      >
+        <CuiButton appearance="subtle" icon-only>
+          <span class="visually-hidden">Example Custom Tool</span>
+          <CuiIcon url="https://harmony.azureedge.net/npm/@harmony/enablers/6.3.1/icons/info.svg" />
+        </CuiButton>
+      </CuiTooltip>
+    </CuiRichTextEditor>
+  );
+};
+```
+
+</code-bubble>

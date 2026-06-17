@@ -1,0 +1,590 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-card>
+  <cui-persona slot="media-start">
+    <span slot="primary">
+      <b>Kevin Sturgis</b>
+      mentioned you
+    </span>
+    <span slot="secondary">5h ago · About us - Overview</span>
+    <cui-avatar name="Lydia Bauer">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+    </cui-avatar>
+  </cui-persona>
+  <img
+    slot="media"
+    style="margin: 0 -12px; max-width: unset"
+    src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/doc_template.png"
+    alt="About Us Chapter 01"
+  />
+  <div slot="footer" class="d-flex align-center gap-md">
+    <cui-button>
+      <cui-icon name="arrow-reply" slot="start"></cui-icon>
+      Reply
+    </cui-button>
+    <cui-button>
+      <cui-icon name="share" slot="start"></cui-icon>
+      Share
+    </cui-button>
+  </div>
+</cui-card>
+```
+
+```jsx
+import { CuiAvatar, CuiButton, CuiCard, CuiPersona, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCard>
+      <CuiPersona slot="media-start">
+        <span slot="primary">
+          <b>Kevin Sturgis</b> mentioned you
+        </span>
+        <span slot="secondary">5h ago · About us - Overview</span>
+        <CuiAvatar name="Lydia Bauer">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+      </CuiPersona>
+      <img
+        slot="media"
+        style={{ margin: '0 -12px', maxWidth: 'unset' }}
+        src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/doc_template.png"
+        alt="About Us Chapter 01"
+      />
+      <div slot="footer" className="d-flex align-center gap-md">
+        <CuiButton>
+          <CuiIcon name="arrow-reply" slot="start" />
+          Reply
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="share" slot="start" />
+          Share
+        </CuiButton>
+      </div>
+    </CuiCard>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+The `Card` component offers three size options: `small`, `medium`, and `large`. The primary difference between these sizes is the spacing of the content within the card. Each size adjusts the internal padding and layout to accommodate different amounts of content while maintaining a consistent design across various card dimensions.
+
+<code-bubble>
+
+```html
+<cui-card size="small" style="max-width: 300px;">
+  <div slot="media">
+    <img
+      class="br-md"
+      width="32px"
+      height="32px"
+      src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo.svg"
+      alt="image1 alt text"
+    />
+    <img
+      class="br-md"
+      width="32px"
+      height="32px"
+      src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo2.svg"
+      alt="image2 alt text"
+    />
+  </div>
+  <div slot="heading">Alert in Teams when a new document is uploaded in channel</div>
+  <div slot="subheading">By Microsoft</div>
+  <div slot="footer" class="d-flex align-center space-between">
+    <span class="font-base300">Automated</span>
+    <span class="font-base300">3290</span>
+  </div>
+</cui-card>
+<br />
+<br />
+<cui-card size="small" style="max-width: 300px;">
+  <div slot="media">
+    <img
+      class="br-md"
+      width="32px"
+      height="32px"
+      src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo.svg"
+      alt="image1 alt text"
+    />
+    <img
+      class="br-md"
+      width="32px"
+      height="32px"
+      src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo2.svg"
+      alt="image2 alt text"
+    />
+  </div>
+  <div slot="heading">Alert in Teams when a new document is uploaded in channel</div>
+  <div slot="subheading">By Microsoft</div>
+  <div slot="footer" class="d-flex align-center space-between">
+    <span class="font-base300">Automated</span>
+    <span class="font-base300">3290</span>
+  </div>
+</cui-card>
+<br />
+<br />
+<cui-card size="small" style="max-width: 300px;">
+  <div slot="media">
+    <img
+      class="br-md"
+      width="32px"
+      height="32px"
+      src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo.svg"
+      alt="image1 alt text"
+    />
+    <img
+      class="br-md"
+      width="32px"
+      height="32px"
+      src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo2.svg"
+      alt="image2 alt text"
+    />
+  </div>
+  <div slot="heading">Alert in Teams when a new document is uploaded in channel</div>
+  <div slot="subheading">By Microsoft</div>
+  <div slot="footer" class="d-flex align-center space-between">
+    <span class="font-base300">Automated</span>
+    <span class="font-base300">3290</span>
+  </div>
+</cui-card>
+```
+
+```jsx
+import { CuiCard } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiCard size="small" style={{ maxWidth: '300px' }}>
+        <div slot="media">
+          <img
+            className="br-md"
+            width="32px"
+            height="32px"
+            src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo.svg"
+            alt="image1 alt text"
+          />
+          <img
+            className="br-md"
+            width="32px"
+            height="32px"
+            src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo2.svg"
+            alt="image2 alt text"
+          />
+        </div>
+        <div slot="heading">Alert in Teams when a new document is uploaded in channel</div>
+        <div slot="subheading">By Microsoft</div>
+        <div slot="footer" className="d-flex align-center space-between">
+          <span className="font-base300">Automated</span>
+          <span className="font-base300">3290</span>
+        </div>
+      </CuiCard>
+      <br />
+      <br />
+      <CuiCard size="medium" style={{ maxWidth: '300px' }}>
+        <div slot="media">
+          <img
+            className="br-md"
+            width="32px"
+            height="32px"
+            src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo.svg"
+            alt="image1 alt text"
+          />
+          <img
+            className="br-md"
+            width="32px"
+            height="32px"
+            src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo2.svg"
+            alt="image2 alt text"
+          />
+        </div>
+        <div slot="heading">Alert in Teams when a new document is uploaded in channel</div>
+        <div slot="subheading">By Microsoft</div>
+        <div slot="footer" className="d-flex align-center space-between">
+          <span className="font-base300">Automated</span>
+          <span className="font-base300">3290</span>
+        </div>
+      </CuiCard>
+      <br />
+      <br />
+      <CuiCard size="large" style={{ maxWidth: '300px' }}>
+        <div slot="media">
+          <img
+            className="br-md"
+            width="32px"
+            height="32px"
+            src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo.svg"
+            alt="image1 alt text"
+          />
+          <img
+            className="br-md"
+            width="32px"
+            height="32px"
+            src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/logo2.svg"
+            alt="image2 alt text"
+          />
+        </div>
+        <div slot="heading">Alert in Teams when a new document is uploaded in channel</div>
+        <div slot="subheading">By Microsoft</div>
+        <div slot="footer" className="d-flex align-center space-between">
+          <span className="font-base300">Automated</span>
+          <span className="font-base300">3290</span>
+        </div>
+      </CuiCard>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+The Card component offers four appearances: `filled`, `filled-alternative`, `outline` and `subtle`.
+
+<code-bubble>
+
+```html
+<cui-card appearance="filled" style="width: 360px;">
+  <div slot="media-start">
+    <div class="d-flex align-center">
+      <img
+        class="me-md br-md"
+        width="44px"
+        height="44px"
+        src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+        alt="image alt text"
+      />
+      <div>
+        <div class="font-base300 font-semi-bold">App Name</div>
+        <div class="font-base200 fg-neutral-38">Developer</div>
+      </div>
+      <cui-button appearance="transparent" icon-only class="ml-auto">
+        <cui-icon name="more-horizontal" label="more"></cui-icon>
+      </cui-button>
+    </div>
+  </div>
+  <div class="font-base300">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus neque
+    ut eaque.
+  </div>
+</cui-card>
+<br />
+<br />
+<cui-card appearance="filled-alternative" style="width: 360px;">
+  <div slot="media-start">
+    <div class="d-flex align-center">
+      <img
+        class="me-md br-md"
+        width="44px"
+        height="44px"
+        src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+        alt="image alt text"
+      />
+      <div>
+        <div class="font-base300 font-semi-bold">App Name</div>
+        <div class="font-base200 fg-neutral-38">Developer</div>
+      </div>
+      <cui-button appearance="transparent" icon-only class="ml-auto">
+        <cui-icon name="more-horizontal" label="more"></cui-icon>
+      </cui-button>
+    </div>
+  </div>
+  <div class="font-base300">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus neque
+    ut eaque.
+  </div>
+</cui-card>
+<br />
+<br />
+<cui-card appearance="outline" style="width: 360px;">
+  <div slot="media-start">
+    <div class="d-flex align-center">
+      <img
+        class="me-md br-md"
+        width="44px"
+        height="44px"
+        src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+        alt="image alt text"
+      />
+      <div>
+        <div class="font-base300 font-semi-bold">App Name</div>
+        <div class="font-base200 fg-neutral-38">Developer</div>
+      </div>
+      <cui-button appearance="transparent" icon-only class="ml-auto">
+        <cui-icon name="more-horizontal" label="more"></cui-icon>
+      </cui-button>
+    </div>
+  </div>
+  <div class="font-base300">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus neque
+    ut eaque.
+  </div>
+</cui-card>
+<br />
+<br />
+<cui-card appearance="subtle" style="width: 360px;">
+  <div slot="media-start">
+    <div class="d-flex align-center">
+      <img
+        class="me-md br-md"
+        width="44px"
+        height="44px"
+        src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+        alt="image alt text"
+      />
+      <div>
+        <div class="font-base300 font-semi-bold">App Name</div>
+        <div class="font-base200 fg-neutral-38">Developer</div>
+      </div>
+      <cui-button appearance="transparent" icon-only class="ml-auto">
+        <cui-icon name="more-horizontal" label="more"></cui-icon>
+      </cui-button>
+    </div>
+  </div>
+  <div class="font-base300">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus neque
+    ut eaque.
+  </div>
+</cui-card>
+```
+
+```jsx
+import { CuiButton, CuiCard, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiCard appearance="filled" style={{ width: '360px' }}>
+        <div slot="media-start">
+          <div className="d-flex align-center">
+            <img
+              className="me-md br-md"
+              width="44px"
+              height="44px"
+              src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+              alt="image alt text"
+            />
+            <div>
+              <div className="font-base300 font-semi-bold">App Name</div>
+              <div className="font-base200 fg-neutral-38">Developer</div>
+            </div>
+            <CuiButton appearance="transparent" icon-only className="ml-auto">
+              <CuiIcon name="more-horizontal" label="more" />
+            </CuiButton>
+          </div>
+        </div>
+        <div className="font-base300">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus
+          neque ut eaque.
+        </div>
+      </CuiCard>
+      <br />
+      <br />
+      <CuiCard appearance="filled-alternative" style={{ width: '360px' }}>
+        <div slot="media-start">
+          <div className="d-flex align-center">
+            <img
+              className="me-md br-md"
+              width="44px"
+              height="44px"
+              src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+              alt="image alt text"
+            />
+            <div>
+              <div className="font-base300 font-semi-bold">App Name</div>
+              <div className="font-base200 fg-neutral-38">Developer</div>
+            </div>
+            <CuiButton appearance="transparent" icon-only className="ml-auto">
+              <CuiIcon name="more-horizontal" label="more" />
+            </CuiButton>
+          </div>
+        </div>
+        <div className="font-base300">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus
+          neque ut eaque.
+        </div>
+      </CuiCard>
+      <br />
+      <br />
+      <CuiCard appearance="outline" style={{ width: '360px' }}>
+        <div slot="media-start">
+          <div className="d-flex align-center">
+            <img
+              className="me-md br-md"
+              width="44px"
+              height="44px"
+              src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+              alt="image alt text"
+            />
+            <div>
+              <div className="font-base300 font-semi-bold">App Name</div>
+              <div className="font-base200 fg-neutral-38">Developer</div>
+            </div>
+            <CuiButton appearance="transparent" icon-only className="ml-auto">
+              <CuiIcon name="more-horizontal" label="more" />
+            </CuiButton>
+          </div>
+        </div>
+        <div className="font-base300">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus
+          neque ut eaque.
+        </div>
+      </CuiCard>
+      <br />
+      <br />
+      <CuiCard appearance="subtle" style={{ width: '360px' }}>
+        <div slot="media-start">
+          <div className="d-flex align-center">
+            <img
+              className="me-md br-md"
+              width="44px"
+              height="44px"
+              src="https://raw.githubusercontent.com/microsoft/fluentui/master/packages/react-components/react-card/stories/src/assets/app_logo.svg"
+              alt="image alt text"
+            />
+            <div>
+              <div className="font-base300 font-semi-bold">App Name</div>
+              <div className="font-base200 fg-neutral-38">Developer</div>
+            </div>
+            <CuiButton appearance="transparent" icon-only className="ml-auto">
+              <CuiIcon name="more-horizontal" label="more" />
+            </CuiButton>
+          </div>
+        </div>
+        <div className="font-base300">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis animi quis, accusamus
+          neque ut eaque.
+        </div>
+      </CuiCard>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Template
+
+Cards can be combined with other components to create rich, dynamic elements that enhance the content of a page.
+
+<code-bubble>
+
+```html
+<cui-card style="width: 280px;">
+  <div slot="media">
+    <cui-badge shape="rounded" appearance="tint" color="danger" style="--badge-border-radius: 4px;">
+      Red
+    </cui-badge>
+    <cui-badge
+      shape="rounded"
+      appearance="tint"
+      color="success"
+      style="--badge-border-radius: 4px;"
+    >
+      Green
+    </cui-badge>
+    <cui-badge shape="rounded" appearance="tint" color="brand" style="--badge-border-radius: 4px;">
+      Blue
+    </cui-badge>
+  </div>
+  <div>
+    <cui-checkbox>
+      <div class="mb-xs font-base300 font-semi-bold">Task title</div>
+      <div class="font-base200">
+        Donut chocolate bar oat cake. Dragée tiramisu lollipop bear claw. Marshmallow pastry jujubes
+        toffee sugar plum.
+      </div>
+    </cui-checkbox>
+    <cui-checkbox>
+      <div class="mb-xs font-base300 font-semi-bold">Task title</div>
+      <div class="font-base200">
+        Donut chocolate bar oat cake. Dragée tiramisu lollipop bear claw. Marshmallow pastry jujubes
+        toffee sugar plum.
+      </div>
+    </cui-checkbox>
+  </div>
+  <div slot="footer" class="d-flex align-center gap-md">
+    <cui-icon name="attach"></cui-icon>
+    <cui-icon name="checkmark-circle"></cui-icon>
+    <cui-icon name="comment"></cui-icon>
+  </div>
+</cui-card>
+```
+
+```jsx
+import { CuiBadge, CuiCard, CuiCheckbox, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCard style={{ width: '280px' }}>
+      <div slot="media">
+        <CuiBadge
+          shape="rounded"
+          appearance="tint"
+          color="danger"
+          style={{ '--badge-border-radius': '4px' }}
+        >
+          Red
+        </CuiBadge>
+        <CuiBadge
+          shape="rounded"
+          appearance="tint"
+          color="success"
+          style={{ '--badge-border-radius': '4px' }}
+        >
+          Green
+        </CuiBadge>
+        <CuiBadge
+          shape="rounded"
+          appearance="tint"
+          color="brand"
+          style={{ '--badge-border-radius': '4px' }}
+        >
+          Blue
+        </CuiBadge>
+      </div>
+      <div>
+        <CuiCheckbox>
+          <div className="fg-neutral-0 mb-xs font-base300 font-semi-bold">Task title</div>
+          <div className="font-base200 fg-neutral-2">
+            Donut chocolate bar oat cake. Dragée tiramisu lollipop bear claw. Marshmallow pastry
+            jujubes toffee sugar plum.
+          </div>
+        </CuiCheckbox>
+        <CuiCheckbox>
+          <div className="fg-neutral-0 mb-xs font-base300 font-semi-bold">Task title</div>
+          <div className="font-base200 fg-neutral-2">
+            Donut chocolate bar oat cake. Dragée tiramisu lollipop bear claw. Marshmallow pastry
+            jujubes toffee sugar plum.
+          </div>
+        </CuiCheckbox>
+      </div>
+      <div slot="footer" className="d-flex align-center gap-md">
+        <CuiIcon name="attach" />
+        <CuiIcon name="checkmark-circle" />
+        <CuiIcon name="comment" />
+      </div>
+    </CuiCard>
+  );
+};
+```
+
+</code-bubble>

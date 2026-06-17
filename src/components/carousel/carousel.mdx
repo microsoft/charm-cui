@@ -1,0 +1,349 @@
+### Carousel
+
+A carousel is a container that displays a series of items in a rotating sequence, allowing users to navigate through content via controls or keyboard interaction. It's ideal for showcasing multiple items, images, or related content.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel heading="Carousel Example">
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel heading="Carousel Example">
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Chevron Positioning
+
+The carousel offers flexible chevron positioning with options: `grouped` (together at bottom), `edges` (left & right), `center` (centered), and `center-overlay` (overlaid on content).
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel heading="Grouped Chevrons" chevrons="grouped">
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+<br />
+<br />
+<cui-carousel heading="Edge Chevrons" chevrons="edges">
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+<br />
+<br />
+<cui-carousel heading="Centered Chevrons Overlay" chevrons="center-overlay">
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel heading="Grouped Chevrons" chevrons="grouped">
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+      <br />
+      <br />
+      <CuiCarousel heading="Edge Chevrons" chevrons="edges">
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+      <br />
+      <br />
+      <CuiCarousel heading="Centered Chevrons Overlay" chevrons="center-overlay">
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Autoplay
+
+Enable automatic rotation through carousel items with the `autoplay` attribute, specifying the interval in milliseconds. Use `loop` to continuously cycle through items.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel heading="Autoplay Carousel" autoplay="3000" loop>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel heading="Autoplay Carousel" autoplay={3000} loop>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Navigation Overlay
+
+Position navigation elements as an overlay on the carousel content using the `nav-overlay` attribute.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel heading="Navigation Overlay" nav-overlay chevrons="center">
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel heading="Navigation Overlay" navOverlay chevrons="center">
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Peek
+
+The `peek` attribute allows users to see a preview of the next item in the carousel, creating a visual cue for available content.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel heading="Peek Carousel" peek>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-nav slot="nav"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel heading="Peek Carousel" peek>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>

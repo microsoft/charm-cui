@@ -1,0 +1,297 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-input label="Sample input"></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiInput label="Sample input" />;
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+An input can have different appearance set to `outline`, `underline`, `filled-lighter`, or `filled-darker`. The default is `outline`.
+
+<code-bubble>
+
+```html
+<cui-input label="Outline appearance" appearance="outline"></cui-input>
+<br />
+<cui-input label="Underline appearance" appearance="underline"></cui-input>
+<br />
+<div class="p-md" style="background-color: var(--neutral-background-inverted);">
+  <cui-input label="Filled lighter appearance" appearance="filled-lighter"></cui-input>
+</div>
+<br />
+<div class="p-md" style="background-color: var(--neutral-background-inverted);">
+  <cui-input label="Filled darker appearance" appearance="filled-darker"></cui-input>
+</div>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiInput label="Outline appearance" appearance="outline" />
+      <br />
+      <CuiInput label="Underline appearance" appearance="underline" />
+      <br />
+      <CuiInput label="Filled lighter appearance" appearance="filledLighter" />
+      <br />
+      <CuiInput label="Filled darker appearance" appearance="filledDarker" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+An input can have different sizes.
+
+<code-bubble>
+
+```html
+<cui-input size="small" label="Small input"></cui-input>
+<br />
+<cui-input size="medium" label="Medium input"></cui-input>
+<br />
+<cui-input size="large" label="Large input"></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiInput size="small" label="Small input" />
+      <br />
+      <CuiInput size="medium" label="Medium input" />
+      <br />
+      <CuiInput size="large" label="Large input" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Content before or after
+
+An input can have elements such as an icon or a button before or after the entered text. These elements are displayed inside the input border.
+
+<code-bubble>
+
+```html
+<cui-input label="Content Before">
+  <cui-icon slot="start" name="person"></cui-icon>
+</cui-input>
+<br />
+<cui-input label="Content After">
+  <cui-icon slot="end" name="person"></cui-icon>
+</cui-input>
+<br />
+<cui-input label="Content before and after">
+  <cui-icon slot="start" name="person"></cui-icon>
+  <cui-icon slot="end" name="person"></cui-icon>
+</cui-input>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiInput label="Content before">
+        <CuiIcon slot="start" name="person" />
+      </CuiInput>
+      <br />
+      <CuiInput label="Content after">
+        <CuiIcon slot="end" name="person" />
+      </CuiInput>
+      <br />
+      <CuiInput label="Content before and after">
+        <CuiIcon slot="start" name="person" />
+        <CuiIcon slot="end" name="person" />
+      </CuiInput>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+An input can be disabled.
+
+<code-bubble>
+
+```html
+<cui-input label="Disabled input" disabled></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiInput label="Disabled input" disabled />;
+};
+```
+
+</code-bubble>
+
+### Placeholder
+
+An input can have placeholder text. If using the placeholder as a label (which is not recommended for usability), be sure to provide an aria-label for screen reader users.
+
+<code-bubble>
+
+```html
+<cui-input label="Sample input" placeholder="This is a placeholder"></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiInput label="Sample input" placeholder="This is a placeholder" />;
+};
+```
+
+</code-bubble>
+
+### Inline
+
+An input can be rendered inline with text.
+
+<code-bubble>
+
+```html
+<p>
+  This paragraph has
+  <cui-input
+    hide-label
+    label="Test"
+    aria-label="inline"
+    style="display: inline-block; width: auto;"
+  ></cui-input>
+  sentences.
+</p>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <p>
+      This paragraph has{' '}
+      <CuiInput
+        hide-label
+        label="Test"
+        aria-label="inline"
+        style="display: inline-block; width: auto;"
+      />{' '}
+      sentences.
+    </p>
+  );
+};
+```
+
+</code-bubble>
+
+### Type
+
+An input can have a custom text-based type such as `email`, `url`, or `password` based on the type of value the user should enter.
+
+<code-bubble>
+
+```html
+<cui-input label="Email input" type="email"></cui-input>
+<br />
+<cui-input label="URL input" type="url"></cui-input>
+<br />
+<cui-input label="Password input" type="password"></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiInput label="Email input" type="email" />
+    <br />
+    <CuiInput label="URL input" type="url" />
+    <br />
+    <CuiInput label="Password input" type="password" />
+  );
+};
+```
+
+</code-bubble>
+
+### Date/Time Picker
+
+An input will act as a date/time picker when type is set to `date` or `time`.
+
+<code-bubble>
+
+```html
+<cui-input label="Date" type="date"></cui-input>
+<br />
+<cui-input label="Time" type="time"></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiInput label="Date" type="date" />
+      <br />
+      <CuiInput label="Time" type="time" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Character Counter
+
+A character counter feature may be displayed by adding the (soft) character limit to `character-counter-limit`.
+
+<code-bubble>
+
+```html
+<cui-input label="Character Counter" character-counter-limit="10"></cui-input>
+```
+
+```jsx
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiInput label="Character Counter" characterCounterLimit={10} />
+    </>
+  );
+};
+```
+
+</code-bubble>

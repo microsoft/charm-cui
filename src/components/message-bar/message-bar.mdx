@@ -1,0 +1,356 @@
+### Message Bar
+
+Communicates important information about the state of the entire application or surface. For example, the status of a page, panel, dialog or card. The information shouldn't require someone to take immediate action, but should persist until the user performs one of the required actions.
+
+<code-bubble>
+
+```html
+<cui-message-bar heading="Descriptive title" dismissible open>
+  Message providing information to the user with actionable insights.
+  <cui-button appearance="link" href="#">Link</cui-button>
+  <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  <cui-button slot="action">Action</cui-button>
+  <cui-button slot="action">Action</cui-button>
+</cui-message-bar>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiMessageBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiMessageBar heading="Descriptive title" dismissible open>
+      Message providing information to the user with actionable insights.
+      <CuiButton appearance="link" href="#">
+        Link
+      </CuiButton>
+      <CuiIcon slot="icon" name="info-filled" label="info" />
+      <CuiButton slot="action">Action</CuiButton>
+      <CuiButton slot="action">Action</CuiButton>
+    </CuiMessageBar>
+  );
+};
+```
+
+</code-bubble>
+
+### Intent
+
+The "Intent" example shows how the Message Bar component uses the intent property to convey different message types like info, warning, error, and success through distinct icons and styles. This helps users quickly understand the tone and purpose of the message. Message Bar components come built-in with preset intents that determine the design and aria live announcement, While it is recommended to use the preset intents, it's possible to configure the aria live politeness with the politeness prop.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-lg">
+  <cui-message-bar heading="Intent info" intent="info" open>
+    <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+    Message providing information to the user with actionable insights.
+  </cui-message-bar>
+  <cui-message-bar heading="Intent warning" intent="warning" open>
+    <cui-icon slot="icon" name="warning-filled" label="warning"></cui-icon>
+    Message providing information to the user with actionable insights.
+  </cui-message-bar>
+  <cui-message-bar heading="Intent error" intent="error" open>
+    <cui-icon slot="icon" name="dismiss-circle-filled" label="error"></cui-icon>
+    Message providing information to the user with actionable insights.
+  </cui-message-bar>
+  <cui-message-bar heading="Intent success" intent="success" open>
+    <cui-icon slot="icon" name="checkmark-circle-filled" label="success"></cui-icon>
+    Message providing information to the user with actionable insights.
+  </cui-message-bar>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiMessageBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-lg">
+      <CuiMessageBar heading="Intent info" intent="info" open>
+        <CuiIcon slot="icon" name="info-filled" label="info" />
+        Message providing information to the user with actionable insights.
+      </CuiMessageBar>
+      <CuiMessageBar heading="Intent warning" intent="warning" open>
+        <CuiIcon slot="icon" name="warning-filled" label="warning" />
+        Message providing information to the user with actionable insights.
+      </CuiMessageBar>
+      <CuiMessageBar heading="Intent error" intent="error" open>
+        <CuiIcon slot="icon" name="dismiss-circle-filled" label="error" />
+        Message providing information to the user with actionable insights.
+      </CuiMessageBar>
+      <CuiMessageBar heading="Intent success" intent="success" open>
+        <CuiIcon slot="icon" name="checkmark-circle-filled" label="success" />
+        Message providing information to the user with actionable insights.
+      </CuiMessageBar>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Shape
+
+The "Shape" example showcases how the Message Bar component can be styled with either rounded or square corners using the shape property, with rounded being the default. Rounded corners are typically suited for component-level message bars, while square corners are ideal for page or app-level message bars.
+
+<code-bubble>
+
+```html
+</style>
+<div class="d-flex flex-column gap-lg">
+  <cui-message-bar heading="Rounded shape" open>
+    This message has rounded shape.
+    <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  </cui-message-bar>
+  <cui-message-bar heading="Square shape" open shape="square">
+    This message has square shape.
+    <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  </cui-message-bar>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiMessageBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-lg">
+      <CuiMessageBar heading="Descriptive title" open>
+        This message has rounded shape.
+        <CuiIcon slot="icon" name="info-filled" label="info" />
+      </CuiMessageBar>
+      <CuiMessageBar heading="Descriptive title" open shape="square">
+        This message has square shape.
+        <CuiIcon slot="icon" name="info-filled" label="info" />
+      </CuiMessageBar>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Action
+
+The "Action" example demonstrates how the Message Bar component can include multiple actionable buttons using the `action` slot property. These actions provide users with interactive options directly related to the message content.
+
+<code-bubble>
+
+```html
+<cui-message-bar heading="Descriptive title" open>
+  Message providing information to the user with actionable insights.
+  <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  <cui-button slot="action">Action</cui-button>
+  <cui-button slot="action">Action</cui-button>
+</cui-message-bar>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiMessageBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiMessageBar heading="Descriptive title" open>
+      Message providing information to the user with actionable insights.
+      <CuiIcon slot="icon" name="info-filled" label="info" />
+      <CuiButton slot="action">Action</CuiButton>
+      <CuiButton slot="action">Action</CuiButton>
+    </CuiMessageBar>
+  );
+};
+```
+
+</code-bubble>
+
+### Dismiss
+
+The "Dismiss" example shows how the Message Bar component can be made dismissible, allowing users to close the message with a close button. This feature provides a smooth transition effect when the message is dismissed.
+
+<code-bubble>
+
+```html
+<style>
+  #messageBar {
+    --message-bar-transition: opacity 0.4s ease;
+  }
+</style>
+<cui-button appearance="primary" class="mb-md" shows="messageBar">Add message</cui-button>
+<cui-message-bar id="messageBar" heading="Descriptive title" dismissible open>
+  Message providing information to the user with actionable insights.
+  <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  <cui-button slot="action">Action</cui-button>
+  <cui-button slot="action">Action</cui-button>
+</cui-message-bar>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiMessageBar } from '@charm-ux/cui/react';
+
+export default () => {
+  const styles = `
+    cui-message-bar {
+      --message-bar-transition: opacity 0.4s ease;
+    }
+  `;
+  return (
+    <>
+      <div>
+        <CuiButton appearance="primary" className="mb-md" shows="messageBar">
+          Add message
+        </CuiButton>
+        <CuiMessageBar id="messageBar" heading="Descriptive title" dismissible open>
+          Message providing information to the user with actionable insights.
+          <CuiIcon slot="icon" name="info-filled" label="info" />
+          <CuiButton slot="action">Action</CuiButton>
+          <CuiButton slot="action">Action</CuiButton>
+        </CuiMessageBar>
+      </div>
+      <style>{styles}</style>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Animation
+
+The "Animation" example demonstrates how the Message Bar component can be animated using CSS transitions and transforms. The example applies a fade-in and slide-down effect when the message appears. The `--message-bar-transition` CSS variable controls the opacity and transform animations, while `--message-bar-translate-y-start` and `--message-bar-translate-y-end` define the vertical movement. This ensures a smooth visual effect, enhancing the user experience by making the appearance and dismissal of messages feel more natural.
+
+<code-bubble>
+
+```html
+<style>
+  #mBar {
+    --message-bar-transition: opacity 0.4s ease, transform 0.3s ease;
+    --message-bar-translate-y-start: translateY(-20px);
+    --message-bar-translate-y-end: translateY(0);
+  }
+</style>
+<cui-button appearance="primary" class="mb-md" shows="mBar">Add message</cui-button>
+<cui-message-bar id="mBar" heading="Descriptive title" dismissible>
+  Message providing information to the user with actionable insights.
+  <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  <cui-button slot="action">Action</cui-button>
+  <cui-button slot="action">Action</cui-button>
+</cui-message-bar>
+```
+
+```jsx
+import { CuiButton, CuiIcon, CuiMessageBar } from '@charm-ux/cui/react';
+
+export default () => {
+  const styles = `
+    cui-message-bar {
+      --message-bar-transition: opacity 0.4s ease, transform 0.3s ease;
+      --message-bar-translate-y-start: translateY(-20px);
+      --message-bar-translate-y-end: translateY(0);
+    }
+  `;
+  return (
+    <>
+      <div>
+        <CuiButton appearance="primary" className="mb-md" shows="message-bar">
+          Add message
+        </CuiButton>
+        <CuiMessageBar id="message-bar" heading="Descriptive title" dismissible>
+          Message providing information to the user with actionable insights.
+          <CuiIcon slot="icon" name="info-filled" label="info" />
+          <CuiButton slot="action">Action</CuiButton>
+          <CuiButton slot="action">Action</CuiButton>
+        </CuiMessageBar>
+      </div>
+      <style>{styles}</style>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Manual Layout
+
+The "Manual Layout" example shows how the layout of the Message Bar can be controlled using the `layout` prop, allowing you to choose between single-line or multi-line layouts. This gives you flexibility to manage the layout without relying on automatic reflow, which is helpful for applications with their own responsive design mechanisms.
+
+<code-bubble>
+
+```html
+<cui-switch label-position="end" id="switch" class="mb-md">
+  <div slot="label">Single line layout</div>
+</cui-switch>
+<cui-message-bar id="mb" heading="Descriptive title" open dismissible layout="single">
+  Message providing information to the user with actionable insights.
+  <cui-icon slot="icon" name="info-filled" label="info"></cui-icon>
+  <cui-button slot="action">Action</cui-button>
+  <cui-button slot="action">Action</cui-button>
+</cui-message-bar>
+<script type="module">
+  const messageBar = document.querySelector('#mb');
+  const switchComponent = document.querySelector('#switch');
+  const labelSlot = switchComponent.querySelector('div[slot="label"]');
+
+  switchComponent.addEventListener('change', event => {
+    if (switchComponent.checked) {
+      messageBar.setAttribute('layout', 'multi');
+      labelSlot.textContent = 'Multi line layout';
+    } else {
+      messageBar.setAttribute('layout', 'single');
+      labelSlot.textContent = 'Single line layout';
+    }
+  });
+</script>
+```
+
+```jsx
+import { useState } from 'react';
+import {
+  CuiButton,
+  CuiIcon,
+  CuiMessageBar,
+  CuiSwitch,
+} from '@charm-ux/cui/react';
+
+export default () => {
+  const [layout, setLayout] = useState<'single' | 'multi'>('single');
+
+  const handleSwitchChange = (event: Event) => {
+    const target = event.target as HTMLInputElement;
+    const isChecked = target.checked;
+    setLayout(isChecked ? 'multi' : 'single');
+  };
+
+  return (
+    <>
+      <CuiSwitch
+        label-position="end"
+        className="mb-md"
+        checked={layout === 'multi'}
+        onChange={handleSwitchChange}
+      >
+        <div slot="label">
+          {layout === 'single' ? 'Single line layout' : 'Multi line layout'}
+        </div>
+      </CuiSwitch>
+      <CuiMessageBar
+        heading="Descriptive title"
+        dismissible
+        open
+        layout={layout}
+      >
+        Message providing information to the user with actionable insights.
+        <CuiIcon slot="icon" name="info-filled" label="info" />
+        <CuiButton slot="action">
+          Action
+        </CuiButton>
+        <CuiButton slot="action">
+          Action
+        </CuiButton>
+      </CuiMessageBar>
+    </>
+  );
+};
+
+```
+
+</code-bubble>

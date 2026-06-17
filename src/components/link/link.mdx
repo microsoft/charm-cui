@@ -1,0 +1,75 @@
+### Default
+
+A button can be rendered to appear as a standard HTML link, with default appearance being similar to default &lt;a&gt; appearance.
+
+<code-bubble>
+
+```html
+<cui-button href="https://www.microsoft.com" appearance="link">Link</cui-button>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButton href="https://www.microsoft.com" appearance="link">
+      Link
+    </CuiButton>
+  );
+};
+```
+
+</code-bubble>
+
+### Subtle Link
+
+A button can be rendered to appear as a link, but with subtle styling applied.
+
+<code-bubble>
+
+```html
+<cui-button href="https://www.microsoft.com" appearance="subtle">Subtle Link</cui-button>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButton href="https://www.microsoft.com" appearance="subtle">
+      Link
+    </CuiButton>
+  );
+};
+```
+
+</code-bubble>
+
+### Link in Context
+
+If you include Button in an inline element, it respects the natural flow of text.
+
+<code-bubble>
+
+```html
+<p>
+  This is an
+  <cui-button href="https://bing.com">inline button link</cui-button>
+  used alongside other text.
+</p>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <p>
+        This is an <CuiButton  href="https://bing.com">inline button link</CuiButton> used alongside other text.
+    <p/>
+  );
+};
+```
+
+</code-bubble>

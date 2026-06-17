@@ -1,0 +1,1282 @@
+### Default
+
+The default app frame represents the most basic layout structure by using two required slots: header and main. While any element can be slotted into the header slot, using the cui-header component is recommended for consistent styling and built-in functionality like navigation controls and search. The main slot contains your primary content area and accepts any HTML content.
+
+<code-bubble>
+
+```html
+<cui-app-frame>
+  <cui-header slot="header" hide-navigation>
+    <div slot="title" class="font-base400 ps-lg">App Title</div>
+  </cui-header>
+  <div slot="main" class="d-flex align-center justify-center bg-neutral-96" style="height: 400px">
+    Main content
+  </div>
+</cui-app-frame>
+```
+
+```jsx
+import { CuiAppFrame, CuiHeader } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAppFrame>
+      <CuiHeader slot="header" hideNavigation>
+        <div slot="title" className="font-base400 ps-lg">
+          App Title
+        </div>
+      </CuiHeader>
+      <div
+        slot="main"
+        className="d-flex align-center justify-center bg-neutral-96"
+        style={{ height: '400px' }}
+      >
+        Main content
+      </div>
+    </CuiAppFrame>
+  );
+};
+```
+
+</code-bubble>
+
+### Navigation Slot
+
+The navigation slot example demonstrates how to incorporate a navigation panel into the app frame alongside the header and main content. While any content can be placed in the navigation slot, it is recommended to use the CUI Navigation component which is specifically designed to work seamlessly with the app frame's layout and interaction patterns.
+
+<code-bubble>
+
+```html
+<cui-app-frame>
+  <cui-header slot="header" hide-navigation>
+    <div slot="title" class="font-base400 ps-lg">App Title</div>
+  </cui-header>
+  <div slot="main" class="d-flex align-center justify-center bg-neutral-96" style="height: 400px">
+    Main content
+  </div>
+  <div
+    slot="navigation"
+    class="d-flex align-center justify-center"
+    style="height: 400px; width: 200px"
+  >
+    Navigation
+  </div>
+</cui-app-frame>
+```
+
+```jsx
+import { CuiAppFrame, CuiHeader } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAppFrame>
+      <CuiHeader slot="header" hideNavigation>
+        <div slot="title" className="font-base400 ps-lg">
+          App Title
+        </div>
+      </CuiHeader>
+      <div
+        slot="main"
+        className="d-flex align-center justify-center bg-neutral-96"
+        style={{ height: '400px' }}
+      >
+        Main content
+      </div>
+      <div
+        slot="navigation"
+        className="d-flex align-center justify-center"
+        style={{ height: '400px', width: '200px' }}
+      >
+        Navigation
+      </div>
+    </CuiAppFrame>
+  );
+};
+```
+
+</code-bubble>
+
+### SideNav Example in Navigation Slot
+
+This example shows how to use the `SideNav` component with a `Drawer` in the navigation slot. The `SideNav` organizes application menus, while the `Drawer` provides the ability to toggle the menu for better responsiveness. This pattern is particularly useful in applications that require structured, collapsible navigation.
+
+<code-bubble>
+
+```html
+<cui-app-frame>
+  <cui-header slot="header">
+    <div slot="title" class="font-base400 ps-lg">App Title</div>
+  </cui-header>
+  <div slot="main" class="d-flex align-center justify-center bg-neutral-96" style="height: 400px;">
+    Main content
+  </div>
+  <cui-drawer style="height: 400px;" slot="navigation" inline open>
+    <cui-side-nav>
+      <div class="d-flex align-center justify-center" style="padding-top: 50%">
+        Side Nav Component
+      </div>
+    </cui-side-nav>
+  </cui-drawer>
+</cui-app-frame>
+```
+
+```jsx
+import { CuiAppFrame, CuiDrawer, CuiHeader, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAppFrame>
+      <CuiHeader slot="header">
+        <div slot="title" className="font-base400 ps-lg">
+          App Title
+        </div>
+      </CuiHeader>
+      <div
+        slot="main"
+        className="d-flex align-center justify-center bg-neutral-96"
+        style={{ height: '400px' }}
+      >
+        Main content
+      </div>
+      <CuiDrawer
+        style={{ height: '400px' }}
+        slot="navigation" // Position in navigation slot
+        inline // Drawer behaves as part of the layout
+        open // Keep open by default
+      >
+        <CuiSideNav>
+          <div className="d-flex align-center justify-center" style={{ paddingTop: '50%' }}>
+            Side Nav Component
+          </div>
+        </CuiSideNav>
+      </CuiDrawer>
+    </CuiAppFrame>
+  );
+};
+```
+
+</code-bubble>
+
+### Aside Slot
+
+The aside slot provides a designated area for additional content on the right side of the app frame. This space can be used for additional context, details, or complementary information that supports the main content area. While any content can be placed in the aside slot, it's commonly used with the CUI Drawer component for a consistent user experience.
+
+<code-bubble>
+
+```html
+<cui-app-frame>
+  <cui-header slot="header" hide-navigation>
+    <div slot="title" class="font-base400 ps-lg">App Title</div>
+  </cui-header>
+  <div slot="main" class="d-flex align-center justify-center bg-neutral-96" style="height: 400px">
+    Main content
+  </div>
+  <div slot="aside" class="d-flex align-center justify-center" style="height: 400px; width: 200px">
+    Aside
+  </div>
+</cui-app-frame>
+```
+
+```jsx
+import { CuiAppFrame, CuiHeader } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAppFrame>
+      <CuiHeader slot="header" hideNavigation>
+        <div slot="title" className="font-base400 ps-lg">
+          App Title
+        </div>
+      </CuiHeader>
+      <div
+        slot="main"
+        className="d-flex align-center justify-center bg-neutral-96"
+        style={{ height: '400px' }}
+      >
+        Main content
+      </div>
+      <div
+        slot="aside"
+        className="d-flex align-center justify-center"
+        style={{ height: '400px', width: '200px' }}
+      >
+        Aside
+      </div>
+    </CuiAppFrame>
+  );
+};
+```
+
+</code-bubble>
+
+### Inline and Dialog Drawer Example in Aside Slot
+
+This example highlights the flexibility of the `CUI Drawer` in the `aside` slot. By toggling the `inline` attribute, the drawer can be configured as part of the layout (inline) or as a modal overlay (dialog). This adaptability allows you to choose a style that best fits your application's design and user interaction requirements.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-lg">
+  <style>
+    cui-app-frame::part(aside) {
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+  <cui-app-frame>
+    <cui-header slot="header" hide-navigation>
+      <div slot="title" class="font-base400 ps-lg">App Title</div>
+      <cui-button
+        slot="overflow-actions"
+        appearance="subtle"
+        shape="rounded"
+        size="large"
+        icon-only
+        toggles="inline-drawer"
+      >
+        <cui-icon
+          url="https://api.iconify.design/fluent:board-24-regular.svg"
+          label="toggle drawer"
+        ></cui-icon>
+      </cui-button>
+    </cui-header>
+    <div slot="main" class="d-flex align-center justify-center bg-neutral-96" style="height: 400px">
+      Main content
+    </div>
+    <cui-drawer slot="aside" id="inline-drawer" style="height: 400px" inline>
+      <div class="d-flex align-center justify-center" style="height: 100%">Inline Drawer</div>
+    </cui-drawer>
+  </cui-app-frame>
+
+  <cui-app-frame>
+    <cui-header slot="header" hide-navigation>
+      <div slot="title" class="font-base400 ps-lg">App Title</div>
+      <cui-button
+        slot="overflow-actions"
+        appearance="subtle"
+        shape="rounded"
+        size="large"
+        icon-only
+        toggles="dialog-drawer"
+      >
+        <cui-icon
+          url="https://api.iconify.design/fluent:board-24-regular.svg"
+          label="toggle drawer"
+        ></cui-icon>
+      </cui-button>
+    </cui-header>
+    <div slot="main" class="d-flex align-center justify-center bg-neutral-96" style="height: 400px">
+      Main content
+    </div>
+    <cui-drawer slot="aside" id="dialog-drawer" style="height: 400px" position="end">
+      <div class="d-flex align-center justify-center" style="height: 100%">Dialog Drawer</div>
+    </cui-drawer>
+  </cui-app-frame>
+</div>
+```
+
+```jsx
+import { CuiAppFrame, CuiButton, CuiDrawer, CuiHeader, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-lg">
+      <CuiAppFrame>
+        <CuiHeader slot="header" hideNavigation>
+          <div slot="title" className="font-base400 ps-lg">
+            App Title
+          </div>
+          <CuiButton
+            slot="overflow-actions"
+            appearance="subtle"
+            shape="rounded"
+            size="large"
+            iconOnly
+            toggles="inline-drawer"
+          >
+            <CuiIcon url="https://api.iconify.design/fluent:board-24-regular.svg" />
+          </CuiButton>
+        </CuiHeader>
+        <div
+          slot="main"
+          className="d-flex align-center justify-center bg-neutral-96"
+          style={{ height: '400px' }}
+        >
+          Main content
+        </div>
+        <CuiDrawer slot="aside" id="inline-drawer" style={{ height: '400%' }} inline>
+          <div>Inline Drawer</div>
+        </CuiDrawer>
+      </CuiAppFrame>
+
+      <CuiAppFrame>
+        <CuiHeader slot="header" hideNavigation>
+          <div slot="title" className="font-base400 ps-lg">
+            App Title
+          </div>
+          <CuiButton
+            slot="overflow-actions"
+            appearance="subtle"
+            shape="rounded"
+            size="large"
+            iconOnly
+            toggles="dialog-drawer"
+          >
+            <CuiIcon url="https://api.iconify.design/fluent:board-24-regular.svg" />
+          </CuiButton>
+        </CuiHeader>
+        <div
+          slot="main"
+          className="d-flex align-center justify-center bg-neutral-96"
+          style={{ height: '400px' }}
+        >
+          Main content
+        </div>
+        <CuiDrawer slot="aside" id="dialog-drawer" style={{ height: '400%' }} position="end">
+          <div>Dialog Drawer</div>
+        </CuiDrawer>
+      </CuiAppFrame>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Skip To Navigating
+
+The app frame supports keyboard accessibility through skip navigation links. These links allow users to bypass repetitive content and navigate directly to key sections of the application, such as the main content, navigation, or aside panels. By default, a "Skip to main content" link is included, but additional skip links can be easily added through the `links` slot to accommodate other sections. These links remain visually hidden until focused, ensuring a seamless experience for all users, including those relying on keyboards or screen readers for navigation.
+
+<code-bubble>
+
+```html
+<cui-app-frame skip-to-main-text="Skip to main content">
+  <cui-header slot="header" hide-navigation>
+    <div slot="title" class="font-base400 ps-lg">App Title</div>
+  </cui-header>
+  <div
+    slot="navigation"
+    id="sideNav"
+    tabindex="-1"
+    class="d-flex align-center justify-center"
+    style="height: 400px; width: 200px"
+  >
+    Navigation
+  </div>
+  <div
+    slot="main"
+    id="mainContent"
+    tabindex="-1"
+    class="d-flex align-center justify-center bg-neutral-96"
+    style="height: 400px"
+  >
+    Main content
+  </div>
+  <div
+    slot="aside"
+    id="asideContent"
+    tabindex="-1"
+    class="d-flex align-center justify-center"
+    style="height: 400px; width: 200px"
+  >
+    Aside content
+  </div>
+  <a slot="links" href="#sideNav">Skip to side navigation</a>
+  <a slot="links" href="#asideContent">Skip to aside content</a>
+</cui-app-frame>
+```
+
+```jsx
+import { CuiAppFrame, CuiHeader } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiAppFrame skip-to-main-text="Skip to main content">
+      <CuiHeader slot="header" hideNavigation>
+        <div slot="title" className="font-base400 ps-lg">
+          App Title
+        </div>
+      </CuiHeader>
+      <div
+        slot="navigation"
+        id="sideNav"
+        tabIndex={-1}
+        className="d-flex align-center justify-center"
+        style={{ height: '400px', width: '200px' }}
+      >
+        Navigation
+      </div>
+      <div
+        slot="main"
+        className="d-flex align-center justify-center bg-neutral-96"
+        style={{ height: '400px' }}
+      >
+        Main content
+      </div>
+      <div
+        slot="aside"
+        id="asideContent"
+        tabIndex={-1}
+        className="d-flex align-center justify-center"
+        style={{ height: '400px', width: '200px' }}
+      >
+        Aside content
+      </div>
+      <a slot="links" href="#sideNav">
+        Skip to side navigation
+      </a>
+      <a slot="links" href="#asideContent">
+        Skip to aside content
+      </a>
+    </CuiAppFrame>
+  );
+};
+```
+
+</code-bubble>
+
+### Complete App Frame
+
+The Complete App Frame example demonstrates a fully implemented application layout integrating all available slots and components. It features a header with search and user controls, navigation with nested menu items, main content area, and utility drawers for AI assistance and settings. This implementation showcases how the app frame can support complex application structures while maintaining a clean, organized layout.
+
+<code-bubble>
+
+```html
+<cui-app-frame skip-to-main-text="Skip to main content">
+  <cui-header slot="header" navigation-icon-label="toggle navigation">
+    <cui-button slot="title" appearance="transparent" id="titleControl">
+      <span class="font-base400">C+E Design System</span>
+    </cui-button>
+    <cui-search-box slot="search" hide-label placeholder="Search input"></cui-search-box>
+    <cui-button
+      id="aichat-toggle"
+      slot="overflow-actions"
+      appearance="subtle"
+      shape="rounded"
+      size="large"
+      icon-only
+      toggle
+      toggles="aichat-drawer"
+      hides="navigation-drawer"
+    >
+      <cui-icon
+        url="https://api.iconify.design/fluent:sparkle-24-regular.svg"
+        selected-url="https://api.iconify.design/fluent:sparkle-24-filled.svg"
+        label="toggle AI assistant drawer"
+      ></cui-icon>
+      <span class="visually-hidden">AI Assistant</span>
+    </cui-button>
+    <cui-button
+      id="settings-toggle"
+      slot="overflow-actions"
+      appearance="subtle"
+      shape="rounded"
+      size="large"
+      icon-only
+      toggle
+      toggles="settings-drawer"
+      hides="navigation-drawer"
+    >
+      <cui-icon
+        url="https://api.iconify.design/fluent:settings-24-regular.svg"
+        selected-url="https://api.iconify.design/fluent:settings-24-filled.svg"
+        label="toggle settings drawer"
+      ></cui-icon>
+      <span class="visually-hidden">Settings</span>
+    </cui-button>
+    <cui-button
+      id="help-toggle"
+      slot="overflow-actions"
+      appearance="subtle"
+      shape="rounded"
+      size="large"
+      icon-only
+      toggle
+      toggles="help-drawer"
+      hides="navigation-drawer"
+    >
+      <cui-icon
+        url="https://api.iconify.design/fluent:question-24-regular.svg"
+        selected-url="https://api.iconify.design/fluent:question-24-filled.svg"
+        label="toggle help drawer"
+      ></cui-icon>
+      <span class="visually-hidden">Help</span>
+    </cui-button>
+    <cui-pop-over slot="actions-end" fixed-placement>
+      <cui-button
+        slot="anchor"
+        id="profile-toggle"
+        appearance="subtle"
+        shape="rounded"
+        size="large"
+        icon-only
+      >
+        <cui-avatar size="24" name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossorigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </cui-avatar>
+      </cui-button>
+      <cui-persona>
+        <cui-avatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossorigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </cui-avatar>
+        <div slot="primary">Kevin Sturgis</div>
+        <div slot="secondary">Available</div>
+      </cui-persona>
+      <cui-divider class="my-xl"></cui-divider>
+      <div class="d-flex flex-column align-start">
+        <cui-button href="javascript:;" appearance="link">Your profile</cui-button>
+        <cui-button href="javascript:;" appearance="link">View account</cui-button>
+        <cui-button href="javascript:;" appearance="link">Sign Out</cui-button>
+      </div>
+    </cui-pop-over>
+  </cui-header>
+  <cui-drawer
+    id="navigation-drawer"
+    slot="navigation"
+    inline
+    position="start"
+    breakpoint="686px"
+    size="small"
+    open
+  >
+    <cui-side-nav>
+      <cui-nav-item label="Dashboard" href="javascript:;" selected>
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:board-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:board-24-filled.svg"
+        ></cui-icon>
+      </cui-nav-item>
+      <cui-nav-item label="Announcements" href="javascript:;">
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:megaphone-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:megaphone-24-filled.svg"
+        ></cui-icon>
+      </cui-nav-item>
+      <cui-nav-item label="Employee Spotlight" href="javascript:;">
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:person-lightbulb-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:person-lightbulb-24-filled.svg"
+        ></cui-icon>
+      </cui-nav-item>
+      <cui-nav-item label="Profile Search" href="javascript:;">
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:person-search-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:person-search-24-filled.svg"
+        ></cui-icon>
+      </cui-nav-item>
+      <cui-nav-item label="Performance Reviews" href="javascript:;">
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:preview-link-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:preview-link-24-filled.svg"
+        ></cui-icon>
+      </cui-nav-item>
+      <cui-nav-heading>Employment Management</cui-nav-heading>
+      <cui-nav-item label="Job Postings">
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:note-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:note-24-filled.svg"
+        ></cui-icon>
+        <cui-nav-item label="Openings" href="javascript:;"></cui-nav-item>
+        <cui-nav-item label="Submissions" href="javascript:;"></cui-nav-item>
+      </cui-nav-item>
+      <cui-nav-item label="Interviews" href="javascript:;">
+        <cui-icon
+          slot="icon"
+          url="https://api.iconify.design/fluent:people-24-regular.svg"
+          selected-url="https://api.iconify.design/fluent:people-24-filled.svg"
+        ></cui-icon>
+      </cui-nav-item>
+    </cui-side-nav>
+  </cui-drawer>
+  <div slot="main">
+    <h1 class="mb-xxl font-base600 font-semi-bold">Design System Demo</h1>
+    <div class="d-flex flex-column gap-xxl">
+      <p class="text-lg text-gray-700">
+        Explore our comprehensive collection of UI components and utilities using the left
+        navigation menu. Test components in real-time with our interactive playground, and access
+        detailed technical documentation.
+      </p>
+      <div class="d-flex gap-xxl flex-wrap">
+        <cui-card style="max-width: 636px">
+          <h2>Additional Resources</h2>
+          <div class="d-flex flex-column gap-md align-start mt-md">
+            <cui-button appearance="link" href="#">Browse all UI packages on npm</cui-button>
+            <cui-button appearance="link" href="#">Visit our GitHub repository</cui-button>
+            <cui-button appearance="link" href="#">Read the full documentation</cui-button>
+            <cui-button appearance="link" href="#">Get started with our CLI tool</cui-button>
+          </div>
+        </cui-card>
+      </div>
+    </div>
+  </div>
+  <cui-drawer id="aichat-drawer" slot="aside" inline position="end" breakpoint="686px" size="small">
+    <span slot="heading">
+      <cui-icon name="sparkle" label="AI Assistant"></cui-icon>
+      Assistant
+    </span>
+    <cui-ai-chat
+      label="Full example chat window"
+      max-response-count="10"
+      maxlength="25"
+      allow-input-over-maxlength
+      prompt-guide
+    >
+      <div slot="response-1-body">
+        <p style="margin-top: 0">
+          Hi Kat,
+          <br />
+          Ready to explore? Select one of the suggestions below to get started...
+        </p>
+        <div class="prompt-buttons">
+          <cui-button class="prompt">
+            <span class="font-base400 lh-md">Summarize</span>
+            <span slot="subtext">Review key points in file</span>
+            <cui-icon
+              slot="start"
+              url="https://api.iconify.design/fluent:text-align-left-20-regular.svg"
+            ></cui-icon>
+          </cui-button>
+          <cui-button class="prompt">
+            <span class="font-base400 lh-md">Create</span>
+            <span slot="subtext">Write more about...</span>
+            <cui-icon
+              slot="start"
+              url="https://api.iconify.design/fluent:edit-20-regular.svg"
+            ></cui-icon>
+          </cui-button>
+          <cui-button class="prompt">
+            <span class="font-base400 lh-md">Ask</span>
+            <span slot="subtext">Tell me about my day</span>
+            <cui-icon
+              slot="start"
+              url="https://api.iconify.design/fluent:chat-bubbles-question-20-regular.svg"
+            ></cui-icon>
+          </cui-button>
+        </div>
+      </div>
+    </cui-ai-chat>
+  </cui-drawer>
+  <cui-drawer
+    id="settings-drawer"
+    slot="aside"
+    inline
+    position="end"
+    size="small"
+    breakpoint="686px"
+  >
+    <span slot="heading">Settings</span>
+    <div class="d-flex flex-column gap-md p-xs mt-lg">
+      <div>
+        <cui-button appearance="subtle">
+          <cui-icon slot="start" name="mail"></cui-icon>
+          Keyboard shortcuts
+        </cui-button>
+      </div>
+      <div>
+        <cui-button appearance="subtle">
+          <cui-icon slot="start" name="clock"></cui-icon>
+          Notifications
+        </cui-button>
+      </div>
+      <div>
+        <cui-button appearance="subtle">
+          <cui-icon slot="start" name="phone"></cui-icon>
+          Sounds and haptic
+        </cui-button>
+      </div>
+    </div>
+  </cui-drawer>
+  <cui-drawer id="help-drawer" slot="aside" inline position="end" size="small" breakpoint="686px">
+    <span slot="heading">Help</span>
+    <div class="d-flex flex-column gap-md p-xs mt-lg">
+      <span class="font-base500">Resources</span>
+      <cui-button href="#" appearance="link">Get started with designing FAQs</cui-button>
+      <cui-button href="#" appearance="link">Get started with developing FAQs</cui-button>
+      <cui-divider class="my-xxl"></cui-divider>
+      <span class="font-base500">Privacy</span>
+      <cui-button href="#" appearance="link">Privacy Statement</cui-button>
+    </div>
+  </cui-drawer>
+</cui-app-frame>
+<style>
+  body {
+    margin: 0;
+  }
+  cui-card {
+    flex-grow: 1;
+    height: 240px;
+  }
+  cui-ai-chat::part(ai-chat-message-response-heading) {
+    display: none;
+  }
+  cui-ai-chat::part(ai-chat-message-response),
+  cui-ai-chat::part(ai-chat-message) {
+    margin-right: 0;
+  }
+  cui-ai-chat cui-button::part(button-control) {
+    justify-content: flex-start;
+  }
+  .prompt-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  .prompt {
+    flex-grow: 1;
+    --button-icon-size: var(--font-size-base500);
+    --button-subtext-font-size: var(--font-size-base300);
+    --button-padding-y: var(--spacing-sm);
+  }
+  [slot='main'] {
+    min-width: 320px;
+    padding: 30px 12px;
+  }
+  @media (min-width: 768px) {
+    [slot='main'] {
+      padding: 30px 32px;
+    }
+  }
+  @media (min-width: 1024px) {
+    [slot='main'] {
+      padding: 30px 64px;
+    }
+  }
+</style>
+<script type="module">
+  const header = document.querySelector('[header]');
+  const overflow = header?.shadowRoot.querySelector('[overflow]');
+  const overflowActionsButtons = document.querySelectorAll('[slot="overflow-actions"][button]');
+  const actionDrawers = document.querySelectorAll('[slot="aside"]');
+  const dialogDrawers = document.querySelectorAll('cui-drawer[position="end"]:not([slot])');
+
+  const getOpenInlineDrawer = () => document.querySelector('[drawer][slot="aside"][open]');
+
+  const getOpenDialogDrawer = () =>
+    document.querySelector('[drawer][position="end"][open]:not([slot="navigation"])');
+
+  const getDrawerButton = drawerId =>
+    document.querySelector('#' + drawerId.replace('-drawer', '-toggle'));
+
+  let openedFromOverflow = false;
+
+  // Button state management
+  const updateButtonState = (button, isPressed) => {
+    if (!button) return;
+    if (isPressed) {
+      button.setAttribute('pressed', '');
+      button?.querySelector('[icon]')?.setAttribute('selected', '');
+    } else {
+      button.removeAttribute('pressed');
+      button?.querySelector('[icon]')?.removeAttribute('selected');
+    }
+  };
+
+  const closeDrawer = drawer => {
+    if (!drawer) return;
+    drawer.removeAttribute('open');
+    updateButtonState(getDrawerButton(drawer.id), false);
+  };
+
+  const handleDrawerFocus = (button, fromOverflow) => {
+    if (fromOverflow) {
+      header?.shadowRoot.querySelector('[overflow] [button][slot="trigger"]')?.focus();
+    } else {
+      button?.focus();
+    }
+  };
+
+  // Handle inline drawer events
+  const handleInlineDrawerShow = drawer => {
+    const button = getDrawerButton(drawer.id);
+    const isInOverflow = overflow?.overflowSet?.get(button) !== undefined;
+    openedFromOverflow = isInOverflow;
+
+    // Only close other inline drawers
+    const currentOpenDrawer = getOpenInlineDrawer();
+    if (currentOpenDrawer && currentOpenDrawer !== drawer) {
+      closeDrawer(currentOpenDrawer);
+    }
+
+    updateButtonState(button, true);
+    button?.focus();
+  };
+
+  // Handle dialog drawer events
+  const handleDialogDrawerShow = drawer => {
+    const button = getDrawerButton(drawer.id);
+    const isInOverflow = overflow?.overflowSet?.get(button) !== undefined;
+    openedFromOverflow = isInOverflow;
+
+    // Only close other dialog drawers
+    const currentOpenDrawer = getOpenDialogDrawer();
+    if (currentOpenDrawer && currentOpenDrawer !== drawer) {
+      closeDrawer(currentOpenDrawer);
+    }
+
+    updateButtonState(button, true);
+    button?.focus();
+  };
+
+  const handleDrawerHide = button => {
+    updateButtonState(button, false);
+    handleDrawerFocus(button, openedFromOverflow);
+    openedFromOverflow = false;
+  };
+
+  // Setup drawer event listeners
+  actionDrawers.forEach(drawer => {
+    drawer.addEventListener('drawer-show', () => handleInlineDrawerShow(drawer));
+    drawer.addEventListener('drawer-hide', () => handleDrawerHide(getDrawerButton(drawer.id)));
+  });
+
+  dialogDrawers.forEach(drawer => {
+    drawer.addEventListener('drawer-show', () => handleDialogDrawerShow(drawer));
+    drawer.addEventListener('drawer-hide', () => handleDrawerHide(getDrawerButton(drawer.id)));
+  });
+
+  // AI Chat drawer setup
+  const aiChatDrawer = document.querySelector('#aichat-drawer');
+  if (aiChatDrawer) {
+    let isSetup = false;
+
+    const setupInitialChat = chat => {
+      const buttons = chat.querySelectorAll('.prompt');
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          const subtext = button.querySelector('[slot="subtext"]').innerText;
+          chat.addText(subtext);
+        });
+      });
+
+      if (chat.transcript.length === 0) {
+        chat.addResponse({
+          hideAiDisclaimer: true,
+          hideFeedback: true,
+          hideHeader: true,
+        });
+      }
+    };
+
+    aiChatDrawer.addEventListener('drawer-show', () => {
+      if (isSetup) return;
+
+      const chat = aiChatDrawer.querySelector('[ai-chat]');
+      if (!chat) return;
+
+      setupInitialChat(chat);
+      isSetup = true;
+    });
+
+    aiChatDrawer.addEventListener('drawer-hide', () => {
+      const chat = aiChatDrawer.querySelector('[ai-chat]');
+      if (!chat) return;
+
+      // Reset chat state
+      chat.resetInput();
+      chat.loading = false;
+      chat.transcript = [];
+      isSetup = false;
+    });
+  }
+</script>
+```
+
+```jsx
+import { useEffect, useState } from 'react';
+import {
+  CuiAiChat,
+  CuiAppFrame,
+  CuiAvatar,
+  CuiButton,
+  CuiCard,
+  CuiDivider,
+  CuiDrawer,
+  CuiHeader,
+  CuiIcon,
+  CuiNavHeading,
+  CuiNavItem,
+  CuiPersona,
+  CuiPopOver,
+  CuiSearchBox,
+  CuiSideNav,
+} from '@charm-ux/cui/react';
+
+export default () => {
+  const [isDrawerOpen, setIsDrawerOpen] = useState(false);
+
+  useEffect(() => {
+    const drawer = document.getElementById('aichat-drawer') as HTMLElement;
+
+    const handleDrawerShow = () => setIsDrawerOpen(true);
+    const handleDrawerHide = () => setIsDrawerOpen(false);
+
+    if (drawer) {
+      drawer.addEventListener('drawer-show', handleDrawerShow);
+      drawer.addEventListener('drawer-hide', handleDrawerHide);
+    }
+
+    return () => {
+      if (drawer) {
+        drawer.removeEventListener('drawer-show', handleDrawerShow);
+        drawer.removeEventListener('drawer-hide', handleDrawerHide);
+      }
+    };
+  }, []);
+
+  const styles = `
+    body {
+      margin: 0;
+    }
+    cui-card {
+      flex-grow: 1;
+      height: 240px;
+    }
+    cui-ai-chat::part(ai-chat-message-response-heading) {
+      display: none;
+    }
+    cui-ai-chat::part(ai-chat-message-response),
+    cui-ai-chat::part(ai-chat-message) {
+      margin-right: 0;
+    }
+    cui-ai-chat cui-button::part(button-control) {
+      justify-content: flex-start;
+    }
+    .prompt-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+    }
+    .prompt {
+      flex-grow: 1;
+      --button-icon-size: var(--font-size-base500);
+      --button-subtext-font-size: var(--font-size-base300);
+      --button-padding-y: var(--spacing-sm);
+    }
+    [slot='main'] {
+      min-width: 320px;
+      padding: 30px 16px;
+    }
+    @media (min-width: 768px) {
+      [slot='main'] {
+        padding: 30px 40px;
+      }
+    }
+    @media (min-width: 1024px) {
+      [slot='main'] {
+        padding: 30px 72px;
+      }
+    }
+  `;
+  return (
+    <>
+      <CuiAppFrame skipToMainText="Skip to main content">
+        <CuiHeader slot="header" navigationIconLabel="toggle navigation">
+          <CuiButton slot="title" appearance="transparent" id="titleControl">
+            <span className="font-base400">C+E Design System</span>
+          </CuiButton>
+          <CuiSearchBox slot="search" hideLabel placeholder="Search input" />
+          <CuiButton
+            slot="overflow-actions"
+            appearance="subtle"
+            shape="rounded"
+            size="large"
+            iconOnly
+            pressed={isDrawerOpen}
+            toggles="aichat-drawer"
+            hides="navigation-drawer"
+          >
+            <CuiIcon
+              url="https://api.iconify.design/fluent:sparkle-24-regular.svg"
+              selectedUrl="https://api.iconify.design/fluent:sparkle-24-filled.svg"
+              selected={isDrawerOpen}
+            />
+            <span className="visually-hidden">AI Assistant</span>
+          </CuiButton>
+          <CuiButton
+            slot="overflow-actions"
+            appearance="subtle"
+            shape="rounded"
+            size="large"
+            iconOnly
+            shows="settings-drawer"
+            hides="navigation-drawer"
+          >
+            <CuiIcon
+              url="https://api.iconify.design/fluent:settings-24-regular.svg"
+              selectedUrl="https://api.iconify.design/fluent:settings-24-filled.svg"
+            />
+            <span className="visually-hidden">Settings</span>
+          </CuiButton>
+          <CuiButton
+            slot="overflow-actions"
+            appearance="subtle"
+            shape="rounded"
+            size="large"
+            iconOnly
+            shows="help-drawer"
+            hides="navigation-drawer"
+          >
+            <CuiIcon
+              url="https://api.iconify.design/fluent:question-24-regular.svg"
+              selectedUrl="https://api.iconify.design/fluent:question-24-filled.svg"
+            />
+            <span className="visually-hidden">Help</span>
+          </CuiButton>
+          <CuiPopOver slot="actions-end" fixed-placement>
+            <CuiButton
+              slot="anchor"
+              id="profile-toggle"
+              appearance="subtle"
+              shape="rounded"
+              size="large"
+              icon-only
+            >
+        <CuiAvatar size="24" name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossorigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+      </CuiButton>
+      <CuiPersona>
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossorigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+        <div slot="primary">Kevin Sturgis</div>
+        <div slot="secondary">Available</div>
+      </CuiPersona>
+      <cui-divider class="my-xl"></cui-divider>
+      <div class="d-flex flex-column align-start">
+        <cui-button href="javascript:;" appearance="link">Your profile</cui-button>
+        <cui-button href="javascript:;" appearance="link">View account</cui-button>
+        <cui-button href="javascript:;" appearance="link">Sign Out</cui-button>
+      </div>
+    </CuiPopOver>
+        </CuiHeader>
+        <CuiDrawer
+          id="navigation-drawer"
+          slot="navigation"
+          inline
+          position="start"
+          breakpoint="686px"
+          open
+        >
+          <CuiSideNav>
+            <CuiNavHeading>Home</CuiNavHeading>
+            <CuiNavItem label="Dashboard" href="javascript:;" selected>
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:board-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:board-24-filled.svg"
+              />
+            </CuiNavItem>
+            <CuiNavItem label="Announcements" href="javascript:;">
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:megaphone-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:megaphone-24-filled.svg"
+              />
+            </CuiNavItem>
+            <CuiNavItem label="Employee Spotlight" href="javascript:;">
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:person-lightbulb-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:person-lightbulb-24-filled.svg"
+              />
+            </CuiNavItem>
+            <CuiNavItem label="Profile Search" href="javascript:;">
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:person-search-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:person-search-24-filled.svg"
+              />
+            </CuiNavItem>
+            <CuiNavItem label="Performance Reviews" href="javascript:;">
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:preview-link-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:preview-link-24-filled.svg"
+              />
+            </CuiNavItem>
+            <CuiNavHeading>Employment Management</CuiNavHeading>
+            <CuiNavItem label="Job Postings">
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:note-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:note-24-filled.svg"
+              />
+              <CuiNavItem label="Openings" href="javascript:;"></CuiNavItem>
+              <CuiNavItem label="Submissions" href="javascript:;"></CuiNavItem>
+            </CuiNavItem>
+            <CuiNavItem label="Interviews" href="javascript:;">
+              <CuiIcon
+                slot="icon"
+                url="https://api.iconify.design/fluent:people-24-regular.svg"
+                selected-url="https://api.iconify.design/fluent:people-24-filled.svg"
+              />
+            </CuiNavItem>
+          </CuiSideNav>
+        </CuiDrawer>
+        <div slot="main">
+          <h1 className="mb-xxl font-base600 font-semi-bold">
+            Design System Demo
+          </h1>
+          <div className="d-flex flex-column gap-xxl">
+            <p className="text-lg text-gray-700">
+              Explore our comprehensive collection of UI components and
+              utilities using the left navigation menu. Test components in
+              real-time with our interactive playground, and access detailed
+              technical documentation.
+            </p>
+            <div className="d-flex gap-xxl flex-wrap">
+              <CuiCard style={{ maxWidth: '636px' }}>
+                <h2>Additional Resources</h2>
+                <div className="d-flex flex-column gap-md align-start mt-md">
+                  <CuiButton appearance="link" href="#">
+                    Browse all UI packages on npm
+                  </CuiButton>
+                  <CuiButton appearance="link" href="#">
+                    Visit our GitHub repository
+                  </CuiButton>
+                  <CuiButton appearance="link" href="#">
+                    Read the full documentation
+                  </CuiButton>
+                  <CuiButton appearance="link" href="#">
+                    Get started with our CLI tool
+                  </CuiButton>
+                </div>
+              </CuiCard>
+            </div>
+          </div>
+        </div>
+        <CuiDrawer
+          id="aichat-drawer"
+          slot="aside"
+          inline
+          position="end"
+          breakpoint="686px"
+        >
+          <div slot="heading" className="d-flex align-center gap-sm">
+            <CuiIcon name="sparkle" />
+            Assistant
+          </div>
+          <CuiAiChat
+            label="Full example chat window"
+            maxResponseCount="10"
+            maxlength="25"
+            allowInputOverMaxlength
+            promptGuide
+          >
+            <div slot="response-1-body">
+              <p>
+                Hi Kat,
+                <br />
+                Ready to explore? Select one of the suggestions below to get
+                started...
+              </p>
+              <div className="prompt-buttons">
+                <CuiButton className="prompt">
+                  Summarize
+                  <span slot="subtext">Review key points in file</span>
+                  <CuiIcon slot="start" name="person" />
+                </CuiButton>
+                <CuiButton className="prompt">
+                  Create
+                  <span slot="subtext">Write more about...</span>
+                  <CuiIcon slot="start" name="person" />
+                </CuiButton>
+                <CuiButton className="prompt">
+                  Ask
+                  <span slot="subtext">Tell me about my day</span>
+                  <CuiIcon slot="start" name="person" />
+                </CuiButton>
+              </div>
+            </div>
+          </CuiAiChat>
+        </CuiDrawer>
+        <CuiDrawer
+          id="settings-drawer"
+          slot="aside"
+          inline
+          position="end"
+          breakpoint="686px"
+        >
+          <>
+            <span slot="heading">Settings</span>
+            <div className="d-flex flex-column gap-md p-xs mt-lg">
+              <div>
+                <CuiButton appearance="subtle">
+                  <CuiIcon slot="start" name="mail" />
+                  Keyboard shortcuts
+                </CuiButton>
+              </div>
+              <div>
+                <CuiButton appearance="subtle">
+                  <CuiIcon slot="start" name="clock" />
+                  Notifications
+                </CuiButton>
+              </div>
+              <div>
+                <CuiButton appearance="subtle">
+                  <CuiIcon slot="start" name="phone" />
+                  Sounds and haptic
+                </CuiButton>
+              </div>
+            </div>
+          </>
+        </CuiDrawer>
+        <CuiDrawer
+          id="help-drawer"
+          slot="aside"
+          inline
+          position="end"
+          breakpoint="686px"
+        >
+          <>
+            <span slot="heading">Help</span>
+            <div className="d-flex flex-column gap-md p-xs mt-lg">
+              <span className="font-base500">Resources</span>
+              <CuiButton href="#" appearance="link">
+                Get started with designing FAQs
+              </CuiButton>
+              <CuiButton href="#" appearance="link">
+                Get started with developing FAQs
+              </CuiButton>
+              <CuiDivider className="my-xxl"></CuiDivider>
+              <span className="font-base500">Privacy</span>
+              <CuiButton href="#" appearance="link">
+                Privacy Statement
+              </CuiButton>
+            </div>
+          </>
+        </CuiDrawer>
+      </CuiAppFrame>
+      <style>{styles}</style>
+    </>
+  );
+};
+```
+
+</code-bubble>

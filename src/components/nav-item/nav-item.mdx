@@ -1,0 +1,77 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-nav-item label="Document">
+  <cui-icon slot="icon" name="rocket" selected-name="rocket"></cui-icon>
+</cui-nav-item>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiNavItem label="Document">
+      <CuiIcon slot="icon" name="rocket" selectedName="rocket" />
+    </CuiNavItem>
+  );
+};
+```
+
+</code-bubble>
+
+### Selected
+
+<code-bubble>
+
+```html
+<cui-nav-item label="Document" selected>
+  <cui-icon slot="icon" name="rocket" selected-name="rocket"></cui-icon>
+</cui-nav-item>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiNavItem label="Document" selected>
+      <CuiIcon slot="icon" name="rocket" selectedName="rocket" />
+    </CuiNavItem>
+  );
+};
+```
+
+</code-bubble>
+
+### With Child Items
+
+Nest `nav-item` elements within a parent `nav-item` to create a hierarchical structure.
+
+<code-bubble>
+
+```html
+<cui-nav-item label="Document" expanded selected>
+  <cui-icon slot="icon" name="rocket" selected-name="rocket"></cui-icon>
+  <cui-nav-item label="Child Item 1"></cui-nav-item>
+  <cui-nav-item label="Child Item 2"></cui-nav-item>
+</cui-nav-item>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiNavItem label="Document" expanded selected>
+      <CuiIcon slot="icon" name="rocket" selectedName="rocket" />
+      <CuiNavItem label="Child Item 1" />
+      <CuiNavItem label="Child Item 2" />
+    </CuiNavItem>
+  );
+};
+```
+
+</code-bubble>

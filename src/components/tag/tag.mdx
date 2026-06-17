@@ -1,0 +1,195 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-tag>Default</cui-tag>
+```
+
+```jsx
+import { CuiTag } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiTag>Default</CuiTag>;
+};
+```
+
+</code-bubble>
+
+### Start slot
+
+A tag can have an icon or avatar in its `start` slot.
+
+<code-bubble>
+
+```html
+<div class="d-flex gap-s-nudge">
+  <cui-tag>
+    Avatar
+    <cui-avatar slot="start" shape="square" name="Lydia Bauer">
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+  </cui-tag>
+  <cui-tag>
+    Icon
+    <cui-icon slot="start" name="person"></cui-icon>
+  </cui-tag>
+</div>
+```
+
+```jsx
+import { CuiTag, CuiAvatar, CuiBadge } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-s-nudge">
+      <CuiTag>
+        Avatar
+        <CuiAvatar slot="start" shape="square" name="Lydia Bauer">
+          <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        </CuiAvatar>
+      </CuiTag>
+      <CuiTag>
+        Icon
+        <CuiIcon slot="start" name="person" />
+      </CuiTag>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+A tag supports `medium` (default), `small` and `extra-small` size.
+
+<code-bubble>
+
+```html
+<cui-tag size="extra-small">Extra Small</cui-tag>
+<cui-tag size="small">Small</cui-tag>
+<cui-tag size="medium">Medium</cui-tag>
+```
+
+```jsx
+import { CuiTag } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiTag size="extra-small">Extra Small</CuiTag>
+      <CuiTag size="small">Small</CuiTag>
+      <CuiTag size="medium">Medium</CuiTag>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Dismissible
+
+A tag can have a dismiss icon and become focusable.
+
+<code-bubble>
+
+```html
+<cui-tag dismissible>Dismissible</cui-tag>
+<cui-tag dismissible>
+  Custom
+  <cui-icon slot="dismiss-icon" name="close"></cui-icon>
+</cui-tag>
+```
+
+```jsx
+import { CuiTag, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiTag dismissible>Dismissible</CuiTag>
+
+      <CuiTag dismissible>
+        Custom <CuiIcon slot="dismiss-icon" name="close" />
+      </CuiTag>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Shape
+
+A tag can be `rounded` or `circular`.
+
+<code-bubble>
+
+```html
+<cui-tag shape="rounded">Rounded</cui-tag>
+<cui-tag shape="circular">Circular</cui-tag>
+```
+
+```jsx
+import { CuiTag, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiTag shape="rounded">Rounded</CuiTag>
+      <CuiTag shape="circular">circular</CuiTag>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+A tag can have a `filled`(default), `outline` or `brand` appearance.
+
+<code-bubble>
+
+```html
+<cui-tag appearance="brand">Brand</cui-tag>
+<cui-tag appearance="outline">Outline</cui-tag>
+<cui-tag appearance="filled">Filled</cui-tag>
+```
+
+```jsx
+import { CuiTag, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiTag appearance="brand">Brand</CuiTag>
+      <CuiTag appearance="outline">Outline</CuiTag>
+      <CuiTag appearance="filled">Filled</CuiTag>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A tag can be disabled by the `disabled` attribute.
+
+<code-bubble>
+
+```html
+<cui-tag disabled>Disabled</cui-tag>
+```
+
+```jsx
+import { CuiTag, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiTag disabled>Disabled</CuiTag>;
+};
+```
+
+</code-bubble>

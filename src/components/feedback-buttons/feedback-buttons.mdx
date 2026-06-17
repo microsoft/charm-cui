@@ -1,0 +1,149 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-feedback-buttons></cui-feedback-buttons>
+```
+
+```jsx
+import { CuiFeedbackButtons } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiFeedbackButtons />;
+};
+```
+
+</code-bubble>
+
+### Initial value
+
+The `value` can be set to `like` or `dislike`.
+
+<code-bubble>
+
+```html
+<cui-feedback-buttons value="like"></cui-feedback-buttons>
+```
+
+```jsx
+import { CuiFeedbackButtons } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiFeedbackButtons value="like" />;
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+The feedback buttons can be `disabled`.
+
+<code-bubble>
+
+```html
+<cui-feedback-buttons disabled value="like"></cui-feedback-buttons>
+```
+
+```jsx
+import { CuiFeedbackButtons } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiFeedbackButtons disabled value="like" />;
+};
+```
+
+</code-bubble>
+
+### Custom tooltip
+
+The content of the tooltip can be changed by using `like-label` and `dislike-label` attribute.
+
+<code-bubble>
+
+```html
+<cui-feedback-buttons
+  like-label="Like, feedback already provided"
+  dislike-label="Dislike, feedback already provided"
+></cui-feedback-buttons>
+```
+
+```jsx
+import { CuiFeedbackButtons } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiFeedbackButtons dislike-label="Dislike, Feedback already provided" />;
+};
+```
+
+</code-bubble>
+
+### With dialog
+
+Listen to the `feedback-buttons-change` event to open dialogs or panels when value is changed.
+
+<code-bubble>
+
+```html
+<div class="feedback-buttons-with-dialog">
+  <cui-feedback-buttons value="like"></cui-feedback-buttons>
+  <cui-dialog class="dialog-positive" heading="Hey thanks for the feedback">
+    You are happy.
+  </cui-dialog>
+  <cui-dialog class="dialog-negative" heading="Hey thanks for the feedback">
+    You are not happy.
+  </cui-dialog>
+</div>
+
+<script type="module">
+  const container = document.querySelector('.feedback-buttons-with-dialog');
+  const positive = container.querySelector('.dialog-positive');
+  const negative = container.querySelector('.dialog-negative');
+  const feedbackButtons = container.querySelector('cui-feedback-buttons');
+  if (feedbackButtons) {
+    feedbackButtons.addEventListener('feedback-buttons-change', ({ target }) => {
+      if (target.value === 'like') {
+        positive.show();
+      } else {
+        negative.show();
+      }
+    });
+  }
+</script>
+```
+
+```jsx
+import { CuiFeedbackButtons, CuiDialog } from '@charm-ux/cui/react';
+import { useState } from 'react';
+
+export default () => {
+  const [positiveOpen, setPositiveOpen] = useState(false);
+  const [negativeOpen, setNegativeOpen] = useState(false);
+
+  const handleChange = e => {
+    if (e.target.value === 'like') {
+      setPositiveOpen(true);
+    } else {
+      setNegativeOpen(true);
+    }
+  };
+
+  return (
+    <>
+      <CuiFeedbackButtons onFeedbackButtonsChange={handleChange} />
+      <CuiDialog open={positiveOpen} onDialogHide={() => setPositiveOpen(false)}>
+        <span slot="heading">Thanks for the feedback</span>
+        You gave positive feedback.
+      </CuiDialog>
+
+      <CuiDialog open={negativeOpen} onDialogHide={() => setNegativeOpen(false)}>
+        <span slot="heading">Thanks for the feedback</span>
+        You gave negative feedback.
+      </CuiDialog>
+    </>
+  );
+};
+```
+
+</code-bubble>

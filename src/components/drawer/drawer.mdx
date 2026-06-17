@@ -1,0 +1,696 @@
+### Default
+
+<code-bubble>
+
+```html
+<div>
+  <cui-drawer id="default-drawer">
+    <span slot="heading">Drawer title</span>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+    repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+    impedit voluptates in natus iure cumque eaque?
+    <cui-button class="closeBtn" slot="footer" hides="default-drawer">Close</cui-button>
+    <cui-button appearance="primary" slot="footer">Do Something</cui-button>
+  </cui-drawer>
+  <cui-button appearance="outline" class="openBtn" shows="default-drawer">Open drawer</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiDrawer id="default-drawer">
+        <span slot="heading">Drawer title</span>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+        repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+        impedit voluptates in natus iure cumque eaque?
+        <CuiButton slot="footer" appearance="outline" hides="default-drawer">
+          Close
+        </CuiButton>
+        <CuiButton slot="footer" appearance="primary">
+          Do Something
+        </CuiButton>
+      </CuiDrawer>
+      <CuiButton appearance="outline" shows="default-drawer">
+        Open Drawer
+      </CuiButton>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Inline
+
+Inline drawer is often used for navigation that is not dismissible. As it is on the same level as the main surface, users can still interact with other UI elements. This could be useful for swapping between different items in the main surface. You can use the `inline` attribute to make a drawer inline.
+
+<code-bubble>
+
+```html
+<div>
+  <cui-drawer id="inline-drawer" inline>
+    <span slot="heading">Drawer title</span>
+    <p>Push pane content</p>
+  </cui-drawer>
+  <div>
+    <cui-button class="btn" toggles="inline-drawer">Toggle pane</cui-button>
+    <p>
+      Integer nec nulla vitae lacus ultricies euismod. Integer libero nulla, ultricies ut rhoncus
+      vestibulum, pulvinar vitae metus. Ut rhoncus felis id condimentum pretium. Curabitur ipsum mi,
+      venenatis a quam ut, auctor dapibus sem. Proin magna sem, malesuada at lacinia eget, ornare ac
+      erat. Pellentesque nec arcu feugiat, luctus justo sit amet, bibendum sem. Ut pellentesque
+      malesuada molestie.
+    </p>
+    <p>
+      Fusce euismod massa at nisi congue, id tempor libero congue. Sed congue elit ac magna
+      efficitur, at placerat libero suscipit. Nunc ullamcorper sed ligula sed rutrum. Lorem ipsum
+      dolor sit amet, consectetur adipiscing elit. Mauris ultricies tempor orci sit amet molestie.
+      In venenatis vitae nibh sed ultricies. Curabitur porttitor justo lectus, et hendrerit tortor
+      egestas quis. Suspendisse vel ante ut nisi porta maximus consectetur vitae urna. Suspendisse
+      id nunc scelerisque, porta nunc ut, pulvinar lorem. Curabitur ac nibh ut ex pellentesque
+      lacinia ut et erat. Proin ultricies, justo id vehicula rhoncus, nibh tortor fermentum mauris,
+      vel hendrerit diam mi pulvinar sem. Sed vitae arcu suscipit, cursus diam cursus, fringilla
+      enim. Integer luctus pellentesque leo non rutrum. Nulla a tortor tincidunt libero tincidunt
+      pulvinar. Integer vitae semper neque. Morbi sit amet orci ante.
+    </p>
+    <p>
+      Sed congue mauris vel dui viverra maximus. Praesent quis aliquam velit, at scelerisque metus.
+      Nam fringilla placerat velit quis egestas. In magna ligula, dictum id lorem eu, auctor
+      faucibus risus. Praesent lacinia tincidunt maximus. Etiam libero tellus, fermentum eget ligula
+      id, vestibulum pharetra nunc. Curabitur imperdiet nisi non leo iaculis, eu consequat lacus
+      ornare. Praesent consequat laoreet turpis a tincidunt. Sed quam neque, scelerisque quis elit
+      a, egestas suscipit enim.
+    </p>
+  </div>
+</div>
+<style>
+  #push-pane {
+    display: grid;
+    grid-template-columns: minmax(0, auto) 1fr;
+  }
+</style>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, auto) 1fr' }}>
+        <CuiDrawer inline id="inline-drawer">
+          <div slot="heading">Heading</div>
+          <p>Push pane content</p>
+        </CuiDrawer>
+
+        <div>
+          <CuiButton appearance="outline" toggles="inline-drawer">
+            Toggle pane
+          </CuiButton>
+          <p>
+            Integer nec nulla vitae lacus ultricies euismod. Integer libero nulla, ultricies ut
+            rhoncus vestibulum, pulvinar vitae metus. Ut rhoncus felis id condimentum pretium.
+            Curabitur ipsum mi, venenatis a quam ut, auctor dapibus sem. Proin magna sem, malesuada
+            at lacinia eget, ornare ac erat. Pellentesque nec arcu feugiat, luctus justo sit amet,
+            bibendum sem. Ut pellentesque malesuada molestie.
+          </p>
+          <p>
+            Fusce euismod massa at nisi congue, id tempor libero congue. Sed congue elit ac magna
+            efficitur, at placerat libero suscipit. Nunc ullamcorper sed ligula sed rutrum. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elit. Mauris ultricies tempor orci sit amet
+            molestie. In venenatis vitae nibh sed ultricies. Curabitur porttitor justo lectus, et
+            hendrerit tortor egestas quis. Suspendisse vel ante ut nisi porta maximus consectetur
+            vitae urna. Suspendisse id nunc scelerisque, porta nunc ut, pulvinar lorem. Curabitur ac
+            nibh ut ex pellentesque lacinia ut et erat. Proin ultricies, justo id vehicula rhoncus,
+            nibh tortor fermentum mauris, vel hendrerit diam mi pulvinar sem. Sed vitae arcu
+            suscipit, cursus diam cursus, fringilla enim. Integer luctus pellentesque leo non
+            rutrum. Nulla a tortor tincidunt libero tincidunt pulvinar. Integer vitae semper neque.
+            Morbi sit amet orci ante.
+          </p>
+          <p>
+            Sed congue mauris vel dui viverra maximus. Praesent quis aliquam velit, at scelerisque
+            metus. Nam fringilla placerat velit quis egestas. In magna ligula, dictum id lorem eu,
+            auctor faucibus risus. Praesent lacinia tincidunt maximus. Etiam libero tellus,
+            fermentum eget ligula id, vestibulum pharetra nunc. Curabitur imperdiet nisi non leo
+            iaculis, eu consequat lacus ornare. Praesent consequat laoreet turpis a tincidunt. Sed
+            quam neque, scelerisque quis elit a, egestas suscipit enim.
+          </p>
+        </div>
+      </div>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Separator
+
+When the drawer is `inline`, you can use the `--push-pane-divider-color` to adjust the styles of the line separator between the drawer and the content.
+
+<code-bubble>
+
+```html
+<div>
+  <cui-drawer id="separator-drawer" inline>
+    <span slot="heading">Drawer title</span>
+    <p>Push pane content</p>
+  </cui-drawer>
+  <div>
+    <cui-button class="togglePane" toggles="separator-drawer">Toggle pane</cui-button>
+    <p>
+      Integer nec nulla vitae lacus ultricies euismod. Integer libero nulla, ultricies ut rhoncus
+      vestibulum, pulvinar vitae metus. Ut rhoncus felis id condimentum pretium. Curabitur ipsum mi,
+      venenatis a quam ut, auctor dapibus sem. Proin magna sem, malesuada at lacinia eget, ornare ac
+      erat. Pellentesque nec arcu feugiat, luctus justo sit amet, bibendum sem. Ut pellentesque
+      malesuada molestie.
+    </p>
+    <p>
+      Fusce euismod massa at nisi congue, id tempor libero congue. Sed congue elit ac magna
+      efficitur, at placerat libero suscipit. Nunc ullamcorper sed ligula sed rutrum. Lorem ipsum
+      dolor sit amet, consectetur adipiscing elit. Mauris ultricies tempor orci sit amet molestie.
+      In venenatis vitae nibh sed ultricies. Curabitur porttitor justo lectus, et hendrerit tortor
+      egestas quis. Suspendisse vel ante ut nisi porta maximus consectetur vitae urna. Suspendisse
+      id nunc scelerisque, porta nunc ut, pulvinar lorem. Curabitur ac nibh ut ex pellentesque
+      lacinia ut et erat. Proin ultricies, justo id vehicula rhoncus, nibh tortor fermentum mauris,
+      vel hendrerit diam mi pulvinar sem. Sed vitae arcu suscipit, cursus diam cursus, fringilla
+      enim. Integer luctus pellentesque leo non rutrum. Nulla a tortor tincidunt libero tincidunt
+      pulvinar. Integer vitae semper neque. Morbi sit amet orci ante.
+    </p>
+    <p>
+      Sed congue mauris vel dui viverra maximus. Praesent quis aliquam velit, at scelerisque metus.
+      Nam fringilla placerat velit quis egestas. In magna ligula, dictum id lorem eu, auctor
+      faucibus risus. Praesent lacinia tincidunt maximus. Etiam libero tellus, fermentum eget ligula
+      id, vestibulum pharetra nunc. Curabitur imperdiet nisi non leo iaculis, eu consequat lacus
+      ornare. Praesent consequat laoreet turpis a tincidunt. Sed quam neque, scelerisque quis elit
+      a, egestas suscipit enim.
+    </p>
+  </div>
+</div>
+<style>
+  #drawer-seperator {
+    display: grid;
+    grid-template-columns: minmax(0, auto) 1fr;
+  }
+
+  #drawer-seperator [drawer]::part(drawer-inline) {
+    --push-pane-divider-color: var(--neutral-background3);
+  }
+</style>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  const styles = `
+    .drawer-seperator{
+      display: grid;
+      grid-template-columns: minmax(0, auto) 1fr;
+    }
+
+    [drawer]::part(drawer-inline){
+        --push-pane-divider-color: var(--neutral-background3);
+    }
+  `;
+
+  return (
+    <>
+      <div className="drawer-seperator">
+        <CuiDrawer inline id="separator-drawer">
+          <div slot="heading">Heading</div>
+
+          <p>Push pane content</p>
+        </CuiDrawer>
+
+        <div>
+          <CuiButton appearance="outline" toggles="separator-drawer">
+            Toggle pane
+          </CuiButton>
+          <p>
+            Integer nec nulla vitae lacus ultricies euismod. Integer libero nulla, ultricies ut
+            rhoncus vestibulum, pulvinar vitae metus. Ut rhoncus felis id condimentum pretium.
+            Curabitur ipsum mi, venenatis a quam ut, auctor dapibus sem. Proin magna sem, malesuada
+            at lacinia eget, ornare ac erat. Pellentesque nec arcu feugiat, luctus justo sit amet,
+            bibendum sem. Ut pellentesque malesuada molestie.
+          </p>
+          <p>
+            Fusce euismod massa at nisi congue, id tempor libero congue. Sed congue elit ac magna
+            efficitur, at placerat libero suscipit. Nunc ullamcorper sed ligula sed rutrum. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elit. Mauris ultricies tempor orci sit amet
+            molestie. In venenatis vitae nibh sed ultricies. Curabitur porttitor justo lectus, et
+            hendrerit tortor egestas quis. Suspendisse vel ante ut nisi porta maximus consectetur
+            vitae urna. Suspendisse id nunc scelerisque, porta nunc ut, pulvinar lorem. Curabitur ac
+            nibh ut ex pellentesque lacinia ut et erat. Proin ultricies, justo id vehicula rhoncus,
+            nibh tortor fermentum mauris, vel hendrerit diam mi pulvinar sem. Sed vitae arcu
+            suscipit, cursus diam cursus, fringilla enim. Integer luctus pellentesque leo non
+            rutrum. Nulla a tortor tincidunt libero tincidunt pulvinar. Integer vitae semper neque.
+            Morbi sit amet orci ante.
+          </p>
+          <p>
+            Sed congue mauris vel dui viverra maximus. Praesent quis aliquam velit, at scelerisque
+            metus. Nam fringilla placerat velit quis egestas. In magna ligula, dictum id lorem eu,
+            auctor faucibus risus. Praesent lacinia tincidunt maximus. Etiam libero tellus,
+            fermentum eget ligula id, vestibulum pharetra nunc. Curabitur imperdiet nisi non leo
+            iaculis, eu consequat lacus ornare. Praesent consequat laoreet turpis a tincidunt. Sed
+            quam neque, scelerisque quis elit a, egestas suscipit enim.
+          </p>
+        </div>
+      </div>
+      <style>{styles}</style>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+The `size` attribute controls the width of the drawer when the `position` is `start` or `end` and controls the height of the drawer when the `position` is `top` or `bottom`. The default is small. Alternatively, you can use the `--drawer-size` css property to customize the size.
+
+<code-bubble>
+
+```html
+<div id="size">
+  <cui-drawer size="small" id="small-drawer">
+    <span slot="heading">Drawer title</span>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+    repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+    impedit voluptates in natus iure cumque eaque?
+
+    <cui-button hides="small-drawer" slot="footer">Close</cui-button>
+    <cui-button appearance="primary" slot="footer">Do Something</cui-button>
+  </cui-drawer>
+  <cui-button appearance="outline" shows="small-drawer">Open drawer</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiDrawer size="small" id="small-drawer">
+        <span slot="heading">Drawer title</span>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+        repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+        impedit voluptates in natus iure cumque eaque?
+        <CuiButton slot="footer" appearance="outline" hides="small-drawer">
+          Close
+        </CuiButton>
+        <CuiButton slot="footer" appearance="primary">
+          Do Something
+        </CuiButton>
+      </CuiDrawer>
+      <CuiButton appearance="outline" shows="small-drawer">
+        Open Drawer
+      </CuiButton>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Hide close button
+
+Use the `hide-close-button` attribute to hide the close button. This button will still appear when being focused.
+
+<code-bubble>
+
+```html
+<div id="push-pane-open">
+  <cui-drawer inline open hide-close-button>
+    <span slot="heading">Drawer title</span>
+    <p>Push pane content</p>
+  </cui-drawer>
+  <div>
+    <p>
+      Integer nec nulla vitae lacus ultricies euismod. Integer libero nulla, ultricies ut rhoncus
+      vestibulum, pulvinar vitae metus. Ut rhoncus felis id condimentum pretium. Curabitur ipsum mi,
+      venenatis a quam ut, auctor dapibus sem. Proin magna sem, malesuada at lacinia eget, ornare ac
+      erat. Pellentesque nec arcu feugiat, luctus justo sit amet, bibendum sem. Ut pellentesque
+      malesuada molestie.
+    </p>
+  </div>
+</div>
+<style>
+  #push-pane-overview {
+    display: grid;
+    grid-template-columns: minmax(0, auto) 1fr;
+  }
+</style>
+```
+
+```jsx
+import { CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, auto) 1fr' }}>
+        <CuiDrawer inline open hide-close-button>
+          <div slot="heading">Heading</div>
+          <p>Push pane content</p>
+        </CuiDrawer>
+
+        <div>
+          <p>
+            Integer nec nulla vitae lacus ultricies euismod. Integer libero nulla, ultricies ut
+            rhoncus vestibulum, pulvinar vitae metus. Ut rhoncus felis id condimentum pretium.
+            Curabitur ipsum mi, venenatis a quam ut, auctor dapibus sem. Proin magna sem, malesuada
+            at lacinia eget, ornare ac erat. Pellentesque nec arcu feugiat, luctus justo sit amet,
+            bibendum sem. Ut pellentesque malesuada molestie.
+          </p>
+        </div>
+      </div>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Position
+
+The position of the drawer can be `start`(default), `end`, `top`, or `bottom`.
+
+<code-bubble>
+
+```html
+<div>
+  <cui-drawer id="position-drawer" position="end">
+    <span slot="heading">Drawer title</span>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+    repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+    impedit voluptates in natus iure cumque eaque?
+
+    <cui-button hides="position-drawer" slot="footer">Close</cui-button>
+    <cui-button appearance="primary" slot="footer">Do Something</cui-button>
+  </cui-drawer>
+  <cui-button appearance="outline" shows="position-drawer">Open drawer</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div>
+      <CuiDrawer position="end" id="position-drawer">
+        <span slot="heading">Drawer title</span>
+        <p>Drawer Content</p>
+      </CuiDrawer>
+      <CuiButton appearance="outline" shows="position-drawer">
+        Open drawer
+      </CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Scroll
+
+By default, the drawer will not scroll its content when it overflows. To enable this behavior, the DrawerBody component can be used to wrap the content of the drawer.
+
+<code-bubble>
+
+```html
+<div id="drawer-scroll">
+  <cui-drawer id="scroll-drawer">
+    <span slot="heading">Drawer title</span>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+      repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+      impedit voluptates in natus iure cumque eaque?
+    </p>
+
+    <cui-button hides="scroll-drawer" slot="footer">Close</cui-button>
+    <cui-button appearance="primary" slot="footer">Do Something</cui-button>
+  </cui-drawer>
+  <cui-button appearance="outline" shows="scroll-drawer">Open drawer</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div>
+      <CuiDrawer id="scroll-drawer">
+        <span slot="heading">Drawer title</span>
+        <div style={{ maxHeight: '300px', height: 'fit-content', marginBlockEnd: '18px' }}>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+            repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut
+            voluptatum impedit voluptates in natus iure cumque eaque?
+          </p>
+        </div>
+
+        <CuiButton slot="footer" appearance="outline" hides="scroll-drawer">
+          Close
+        </CuiButton>
+        <CuiButton slot="footer" appearance="primary">
+          Do Something
+        </CuiButton>
+      </CuiDrawer>
+      <CuiButton appearance="outline" shows="scroll-drawer">
+        Open Drawer
+      </CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Actions
+
+<code-bubble>
+
+```html
+<div id="drawer-actions">
+  <cui-drawer id="actions-drawer">
+    <span slot="heading">Drawer title</span>
+    Drawer content
+    <cui-button slot="actions" appearance="subtle" class="action-button">
+      <cui-icon class="action-icon" name="warning"></cui-icon>
+    </cui-button>
+  </cui-drawer>
+  <cui-button appearance="outline" shows="actions-drawer">Open drawer</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiDrawer, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  const styles = `
+    .action-icon{
+      width: 20px;
+      height: 20px;
+    }
+
+    .action-button{
+      --button-padding-x: 5px;
+    }
+  `;
+
+  return (
+    <>
+      <CuiDrawer id="actions-drawer">
+        <span slot="heading">Drawer title</span>
+        <CuiButton slot="actions" className="action-button" appearance="subtle">
+          <CuiIcon name="warning" className="action-icon"></CuiIcon>
+        </CuiButton>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus nam aut amet
+          similique, iure vel voluptates cum cumque repellendus perferendis maiores officia unde in?
+          Autem neque sequi maiores eum omnis.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus nam aut amet
+          similique, iure vel voluptates cum cumque repellendus perferendis maiores officia unde in?
+          Autem neque sequi maiores eum omnis.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus nam aut amet
+          similique, iure vel voluptates cum cumque repellendus perferendis maiores officia unde in?
+          Autem neque sequi maiores eum omnis.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus nam aut amet
+          similique, iure vel voluptates cum cumque repellendus perferendis maiores officia unde in?
+          Autem neque sequi maiores eum omnis.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus nam aut amet
+          similique, iure vel voluptates cum cumque repellendus perferendis maiores officia unde in?
+          Autem neque sequi maiores eum omnis.
+        </p>
+        <CuiButton slot="footer" hides="actions-drawer">
+          Close
+        </CuiButton>
+        <CuiButton slot="footer" appearance="primary">
+          Do Something
+        </CuiButton>
+      </CuiDrawer>
+      <CuiButton appearance="outline" shows="actions-drawer">
+        Open drawer
+      </CuiButton>
+      <style>{styles}</style>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### No animation
+
+To disable the Drawer transition animation, you can set the `--dialog-transition` css property to `none`.
+
+<code-bubble>
+
+```html
+<div id="no-animation">
+  <cui-drawer id="no-animation-drawer">
+    <span slot="heading">Drawer title</span>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+    repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+    impedit voluptates in natus iure cumque eaque?
+
+    <cui-button hides="no-animation-drawer" slot="footer">Close</cui-button>
+    <cui-button appearance="primary" slot="footer">Do Something</cui-button>
+  </cui-drawer>
+  <cui-button appearance="outline" shows="no-animation-drawer">Open drawer</cui-button>
+</div>
+<style>
+  #no-animation [drawer]::part(drawer-overlay) {
+    --dialog-transition: none;
+  }
+</style>
+```
+
+```jsx
+import { CuiButton, CuiDrawer } from '@charm-ux/cui/react';
+
+export default () => {
+  const styles = `
+    [drawer]::part(drawer-overlay){
+      --dialog-transition: none;
+  `;
+  return (
+    <>
+      <CuiDrawer id="no-animation">
+        <span slot="heading">Drawer title</span>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam exercitationem cumque
+        repellendus eaque est dolor eius expedita nulla ullam? Tenetur reprehenderit aut voluptatum
+        impedit voluptates in natus iure cumque eaque?
+        <CuiButton slot="footer" appearance="outline" hides="no-animation">
+          Close
+        </CuiButton>
+        <CuiButton slot="footer" appearance="primary">
+          Do Something
+        </CuiButton>
+      </CuiDrawer>
+      <CuiButton appearance="outline" shows="no-animation">
+        Open Drawer
+      </CuiButton>
+      <style>{styles}</style>
+    </>
+  );
+};
+```
+
+</code-bubble>

@@ -1,0 +1,236 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-radio-group label="Favorite Fruit">
+  <cui-radio value="apple">Apple</cui-radio>
+  <cui-radio value="pear">Pear</cui-radio>
+  <cui-radio value="banana">Banana</cui-radio>
+  <cui-radio value="orange">Orange</cui-radio>
+</cui-radio-group>
+```
+
+```jsx
+import { CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRadioGroup label="Favorite Fruit">
+      <CuiRadio value="apple">Apple</CuiRadio>
+      <CuiRadio value="pear">Pear</CuiRadio>
+      <CuiRadio value="banana">Banana</CuiRadio>
+      <CuiRadio value="orange">Orange</CuiRadio>
+    </CuiRadioGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Layout: horizontal
+
+The `horizontal` layout places each radio item in a row, with labels after the radio indicator.
+
+<code-bubble>
+
+```html
+<cui-radio-group label="Favorite Fruit" layout="horizontal">
+  <cui-radio value="apple">Apple</cui-radio>
+  <cui-radio value="pear">Pear</cui-radio>
+  <cui-radio value="banana">Banana</cui-radio>
+  <cui-radio value="orange">Orange</cui-radio>
+</cui-radio-group>
+```
+
+```jsx
+import { CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRadioGroup label="Favorite Fruit" layout="horizontal">
+      <CuiRadio value="apple">Apple</CuiRadio>
+      <CuiRadio value="pear">Pear</CuiRadio>
+      <CuiRadio value="banana">Banana</CuiRadio>
+      <CuiRadio value="orange">Orange</CuiRadio>
+    </CuiRadioGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Layout: horizontal-stacked
+
+The `horizontal-stacked` layout places each radio item in a row, with labels underneath the radio indicator.
+
+<code-bubble>
+
+```html
+<cui-radio-group label="Favorite Fruit" layout="horizontal-stacked">
+  <cui-radio value="apple">Apple</cui-radio>
+  <cui-radio value="pear">Pear</cui-radio>
+  <cui-radio value="banana">Banana</cui-radio>
+  <cui-radio value="orange">Orange</cui-radio>
+</cui-radio-group>
+```
+
+```jsx
+import { CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRadioGroup label="Favorite Fruit" layout="horizontal-stacked">
+      <CuiRadio value="apple">Apple</CuiRadio>
+      <CuiRadio value="pear">Pear</CuiRadio>
+      <CuiRadio value="banana">Banana</CuiRadio>
+      <CuiRadio value="orange">Orange</CuiRadio>
+    </CuiRadioGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Setting a default value
+
+To select a default value, set the item's `value` attribute on the radio group.
+
+<code-bubble>
+
+```html
+<cui-radio-group label="Favorite Fruit" value="pear">
+  <cui-radio value="apple">Apple</cui-radio>
+  <cui-radio value="pear">Pear</cui-radio>
+  <cui-radio value="banana">Banana</cui-radio>
+  <cui-radio value="orange">Orange</cui-radio>
+</cui-radio-group>
+```
+
+```jsx
+import { CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRadioGroup label="Favorite Fruit" value="pear">
+      <CuiRadio value="apple">Apple</CuiRadio>
+      <CuiRadio value="pear">Pear</CuiRadio>
+      <CuiRadio value="banana">Banana</CuiRadio>
+      <CuiRadio value="orange">Orange</CuiRadio>
+    </CuiRadioGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Controlled value
+
+The value of the radio group can be updated by setting the `value` attribute.
+
+<code-bubble>
+
+```html
+<div id="value-example">
+  <cui-radio-group label="Favorite Fruit">
+    <cui-radio value="apple">Apple</cui-radio>
+    <cui-radio value="pear">Pear</cui-radio>
+    <cui-radio value="banana">Banana</cui-radio>
+    <cui-radio value="orange">Orange</cui-radio>
+  </cui-radio-group>
+  <cui-button>Clear selection</cui-button>
+</div>
+<script type="module">
+  const container = document.getElementById('value-example');
+  const button = container.querySelector('[button]');
+  const radioGroup = container.querySelector('[radio-group]');
+  button.addEventListener('click', () => (radioGroup.value = ''));
+</script>
+```
+
+```jsx
+import { CuiButton, CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+import { useState } from 'react';
+
+export default () => {
+  const [value, setValue] = useState('');
+
+  return (
+    <>
+      <CuiRadioGroup label="Favorite Fruit" value={value}>
+        <CuiRadio value="apple" label="Apple" />
+        <CuiRadio value="pear" label="Pear" />
+        <CuiRadio value="banana" label="Banana" />
+        <CuiRadio value="orange" label="Orange" />
+      </CuiRadioGroup>
+      <CuiButton onClick={() => setValue('')}>Clear selection</CuiButton>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Required
+
+Use the `required` prop to indicate that one of the radio items must be selected.
+
+<code-bubble>
+
+```html
+<cui-radio-group label="Favorite Fruit" required>
+  <cui-radio value="birds">Birds</cui-radio>
+  <cui-radio value="cats">Cats</cui-radio>
+  <cui-radio value="dogs">Dogs</cui-radio>
+</cui-radio-group>
+```
+
+```jsx
+import { CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRadioGroup label="Favorite Fruit" required>
+      <CuiRadio value="birds">Birds</CuiRadio>
+      <CuiRadio value="cats">Cats</CuiRadio>
+      <CuiRadio value="dogs">Dogs</CuiRadio>
+    </CuiRadioGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled item
+
+Radio items can be disabled individually using the `disabled` prop on a particular item.
+
+<code-bubble>
+
+```html
+<cui-radio-group label="Favorite Fruit">
+  <cui-radio value="apple">Apple</cui-radio>
+  <cui-radio value="pear">Pear</cui-radio>
+  <cui-radio value="banana" disabled>Banana</cui-radio>
+  <cui-radio value="orange">Orange</cui-radio>
+</cui-radio-group>
+```
+
+```jsx
+import { CuiRadio, CuiRadioGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiRadioGroup label="Favorite Fruit">
+      <CuiRadio value="apple">Apple</CuiRadio>
+      <CuiRadio value="pear">Pear</CuiRadio>
+      <CuiRadio value="banana" disabled>
+        Banana
+      </CuiRadio>
+      <CuiRadio value="orange">Orange</CuiRadio>
+    </CuiRadioGroup>
+  );
+};
+```
+
+</code-bubble>

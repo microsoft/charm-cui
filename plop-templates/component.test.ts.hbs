@@ -1,0 +1,5 @@
+import { html } from '@open-wc/testing';
+import './index.js';
+import { Cui{{pascalCase name}}Tests } from './{{kebabCase name}}.test-harness.js';
+
+new Cui{{pascalCase name}}Tests().runTests(config => html`<cui-{{kebabCase name}} ${config}></cui-{{kebabCase name}}>`);

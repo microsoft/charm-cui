@@ -1,0 +1,165 @@
+<div className="sb-unstyled">
+
+### Default
+
+At a minimum, the value for `total-pages` should be provided, though it will default to 5.
+
+<code-bubble>
+
+```html
+<cui-pagination></cui-pagination>
+```
+
+```jsx
+import { CuiPagination } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiPagination></CuiPagination>;
+};
+```
+
+</code-bubble>
+
+### Page Overflow Menu
+
+If the number of pages exceed 5, an overflow trigger will be shown, which brings up a menu of all pages when clicked.
+
+<code-bubble>
+
+```html
+<cui-pagination total-pages="15"></cui-pagination>
+```
+
+```jsx
+import { CuiPagination } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiPagination totalPages={15}></CuiPagination>;
+};
+```
+
+</code-bubble>
+
+### No Overflow Manual Entry
+
+By default, users will be able to manually enter pages when the overflow menu is shown, but this can be overridden with `hide-overflow-combobox`.
+
+<code-bubble>
+
+```html
+<cui-pagination total-pages="15" hide-overflow-combobox></cui-pagination>
+```
+
+```jsx
+import { CuiPagination } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiPagination totalPages={15} hideOverflowCombobox></CuiPagination>;
+};
+```
+
+</code-bubble>
+
+### Hide Items Per Page
+
+By default, an "Items per page" section will be displayed to the right, but this can be overriden with `hide-items-per-page`.
+
+<code-bubble>
+
+```html
+<cui-pagination hide-items-per-page></cui-pagination>
+```
+
+```jsx
+import { CuiPagination } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiPagination hideItemsPerPage></CuiPagination>;
+};
+```
+
+</code-bubble>
+
+### Icon Slotting
+
+You may override the default icons by slotting in your own with `slot="previous-icon"` and `slot="next-icon"`
+
+<code-bubble>
+
+```html
+<cui-pagination>
+  <cui-icon slot="next-icon" label="Next page" name="arrow-right"></cui-icon>
+  <cui-icon slot="previous-icon" label="Previous page" name="arrow-left"></cui-icon>
+</cui-pagination>
+```
+
+```jsx
+import { CuiPagination, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPagination>
+      <CuiIcon name="arrow-left" slot="previous-icon" />
+      <CuiIcon name="arrow-right" slot="next-icon" />
+    </CuiPagination>
+  );
+};
+```
+
+</code-bubble>
+
+### Other Common Attributes & Events
+
+This is an example that uses other common attributes, as well as listening for `page-change` and `items-per-page-change` events.
+
+<code-bubble>
+
+```html
+<cui-pagination
+  total-pages="10"
+  current-page="9"
+  current-items-per-page="20"
+  id="pagination-other-common-attrs-example"
+  previous-button-title="Previous"
+  next-button-title="Next"
+  page-number-title-template="Section {n}"
+  overflow-trigger-button-title="All sections"
+></cui-pagination>
+<pre id="event-log"></pre>
+
+<script type="module">
+  const myPagination = document.getElementById('pagination-other-common-attrs-example');
+  myPagination.itemsPerPageOptions = [15, 20, 25, 30];
+
+  const eventLog = document.getElementById('event-log');
+  myPagination.addEventListener('page-change', event => {
+    eventLog.innerHTML += `Page changed to page ${event.detail}\n`;
+  });
+  myPagination.addEventListener('items-per-page-change', event => {
+    eventLog.innerHTML += `Items per page changed to ${event.detail}\n`;
+  });
+</script>
+```
+
+```jsx
+import { CuiPagination } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPagination
+      totalPages={10}
+      currentPage={9}
+      itemsPerPageOptions={[15, 20, 25, 30]}
+      currentItemsPerPage={20}
+      previousButtonTitle="Previous"
+      nextButtonTitle="Next"
+      pageNumberTitleTemplate="Section {n}"
+      overflowTriggerButtonTitle="All sections"
+    ></CuiPagination>
+  );
+};
+```
+
+</code-bubble>
+
+</div>

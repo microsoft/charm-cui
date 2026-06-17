@@ -1,0 +1,559 @@
+### Default
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Announcements">
+      <cui-icon slot="icon" name="bot" selected-name="bot"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        maxWidth: '260px',
+      }}
+    >
+      <CuiSideNav>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Announcements">
+          <CuiIcon slot="icon" name="bot" selectedName="bot" />
+        </CuiNavItem>
+        <CuiNavItem label="Interviews">
+          <CuiIcon slot="icon" name="filter" selectedName="filter" />
+        </CuiNavItem>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Child Nav Item
+
+To create a child item, nest a `nav-item` element within a parent `nav-item`. This establishes a hierarchical structure where child items are grouped under their parent item.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Job Posting">
+      <cui-icon slot="icon" name="history" selected-name="history"></cui-icon>
+      <cui-nav-item label="Openings"></cui-nav-item>
+      <cui-nav-item label="Submissions"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+    <cui-divider></cui-divider>
+    <cui-nav-item label="Applications"></cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem, CuiSideNav, CuiDivider } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        maxWidth: '260px',
+      }}
+    >
+      <CuiSideNav>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Job Posting">
+          <CuiIcon slot="icon" name="history" selectedName="history" />
+          <CuiNavItem label="Openings" />
+          <CuiNavItem label="Submissions" />
+        </CuiNavItem>
+        <CuiNavItem label="Interviews">
+          <CuiIcon slot="icon" name="filter" selectedName="filter" />
+        </CuiNavItem>
+        <CuiDivider />
+        <CuiNavItem label="Applications" />
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Navigation Item Split Control
+
+The expand control for child items comes in two variations: a single button or a split button. The single button is the default behavior. To use the split button, add the `split` attribute to the parent `nav-item`.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Job Posting" toggle-label="expand" split>
+      <cui-icon slot="icon" name="history" selected-name="history"></cui-icon>
+      <cui-nav-item label="Openings"></cui-nav-item>
+      <cui-nav-item label="Submissions"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style={{ maxWidth: '260px' }}>
+      <CuiSideNav>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Job Posting" toggleLabel="expand" split>
+          <CuiIcon slot="icon" name="history" selectedName="history" />
+          <CuiNavItem label="Openings" />
+          <CuiNavItem label="Submissions" />
+        </CuiNavItem>
+        <CuiNavItem label="Interviews">
+          <CuiIcon slot="icon" name="filter" selectedName="filter" />
+        </CuiNavItem>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Side Nav Expand Mode
+
+There are two types of expand modes: `multiple` and `single`. By default, the expand mode is set to `multiple`. This determines whether multiple nav items can be expanded at the same time or only one. To change the expand mode to `single`, add `expand-mode="single"` within the `side-nav` tag.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <p>Multiple expand mode</p>
+  <cui-side-nav>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Job Posting">
+      <cui-icon slot="icon" name="history" selected-name="history"></cui-icon>
+      <cui-nav-item label="Openings"></cui-nav-item>
+      <cui-nav-item label="Submissions"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Retirement">
+      <cui-icon slot="icon" name="link" selected-name="link"></cui-icon>
+      <cui-nav-item label="Plan Information"></cui-nav-item>
+      <cui-nav-item label="Fund Performance"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+<br />
+<br />
+<div style="max-width: 260px;">
+  <p>Single expand mode</p>
+  <cui-side-nav expand-mode="single">
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Job Posting">
+      <cui-icon slot="icon" name="history" selected-name="history"></cui-icon>
+      <cui-nav-item label="Openings"></cui-nav-item>
+      <cui-nav-item label="Submissions"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Retirement">
+      <cui-icon slot="icon" name="link" selected-name="link"></cui-icon>
+      <cui-nav-item label="Plan Information"></cui-nav-item>
+      <cui-nav-item label="Fund Performance"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  const sharedDivStyle = {
+    maxWidth: '260px',
+  };
+  return (
+    <>
+      <div style={sharedDivStyle}>
+        <p>Multiple expand mode</p>
+        <CuiSideNav>
+          <CuiNavItem label="Dashboard">
+            <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+          </CuiNavItem>
+          <CuiNavItem label="Job Posting">
+            <CuiIcon slot="icon" name="history" selectedName="history" />
+            <CuiNavItem label="Openings" />
+            <CuiNavItem label="Submissions" />
+          </CuiNavItem>
+          <CuiNavItem label="Retirement">
+            <CuiIcon slot="icon" name="link" selectedName="link" />
+            <CuiNavItem label="Plan Information" />
+            <CuiNavItem label="Fund Performance" />
+          </CuiNavItem>
+          <CuiNavItem label="Interviews">
+            <CuiIcon slot="icon" name="filter" selectedName="filter" />
+          </CuiNavItem>
+        </CuiSideNav>
+      </div>
+      <br />
+      <div style={sharedDivStyle}>
+        <p>Single expand mode</p>
+        <CuiSideNav expandMode="single">
+          <CuiNavItem label="Dashboard">
+            <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+          </CuiNavItem>
+          <CuiNavItem label="Job Posting">
+            <CuiIcon slot="icon" name="history" selectedName="history" />
+            <CuiNavItem label="Openings" />
+            <CuiNavItem label="Submissions" />
+          </CuiNavItem>
+          <CuiNavItem label="Retirement">
+            <CuiIcon slot="icon" name="link" selectedName="link" />
+            <CuiNavItem label="Plan Information" />
+            <CuiNavItem label="Fund Performance" />
+          </CuiNavItem>
+          <CuiNavItem label="Interviews">
+            <CuiIcon slot="icon" name="filter" selectedName="filter" />
+          </CuiNavItem>
+        </CuiSideNav>
+      </div>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Nav Item Anchor
+
+By default, the `nav-item` is rendered as a button. However, if an `href` attribute is provided, it will render as an anchor link.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-item label="Dashboard" href="javascript:;">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Announcements" href="javascript:;">
+      <cui-icon slot="icon" name="bot" selected-name="bot"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        maxWidth: '260px',
+      }}
+    >
+      <CuiSideNav>
+        <CuiNavItem label="Dashboard" href="javascript:;">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Announcements" href="javascript:;">
+          <CuiIcon slot="icon" name="bot" selectedName="bot" />
+        </CuiNavItem>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Nav Item Label
+
+The label for a `nav-item` can be set in two ways. Preferred: use the `label` attribute directly within the `nav-item` tag for simple text labels. Use the `label` slot when you need to include more complex HTML content, such as badges or other elements.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+</div>
+<br/>
+<br/>
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-item>
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+      <span slot="label" class="d-flex align-center space-between">
+        Dashboard
+        <cui-badge>New</cui-badge>
+      </span>
+    </cui-nav-item>
+</div>
+```
+
+```jsx
+import { CuiBadge, CuiIcon, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  const sharedDivStyle = {
+    maxWidth: '260px',
+  };
+  return (
+    <>
+      <div style={sharedDivStyle}>
+        <CuiSideNav>
+          <CuiNavItem label="Dashboard">
+            <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+          </CuiNavItem>
+        </CuiSideNav>
+      </div>
+      <br />
+      <div style={sharedDivStyle}>
+        <CuiSideNav>
+          <CuiNavItem>
+            <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+            <span slot="label" className="d-flex align-center space-between">
+              Dashboard <CuiBadge>New</CuiBadge>
+            </span>
+          </CuiNavItem>
+        </CuiSideNav>
+      </div>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Side Nav Heading
+
+Use the `nav-heading` element within the `side-nav` component to add headings and visually group related `nav-item` elements. This helps to organize and structure navigation sections more clearly.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-heading>Home</cui-nav-heading>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Announcements">
+      <cui-icon slot="icon" name="bot" selected-name="bot"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-heading>Benefits</cui-nav-heading>
+    <cui-nav-item label="Work Data">
+      <cui-icon slot="icon" name="person" selected-name="person"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Reports">
+      <cui-icon slot="icon" name="share" selected-name="share"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavHeading, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        maxWidth: '260px',
+      }}
+    >
+      <CuiSideNav>
+        <CuiNavHeading>Home</CuiNavHeading>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Announcements">
+          <CuiIcon slot="icon" name="bot" selectedName="bot" />
+        </CuiNavItem>
+        <CuiNavItem label="Interviews">
+          <CuiIcon slot="icon" name="filter" selectedName="filter" />
+        </CuiNavItem>
+        <CuiNavHeading>Benefits</CuiNavHeading>
+        <CuiNavItem label="Work Data">
+          <CuiIcon slot="icon" name="person" selectedName="person" />
+        </CuiNavItem>
+        <CuiNavItem label="Reports">
+          <CuiIcon slot="icon" name="share" selectedName="share" />
+        </CuiNavItem>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Side Nav Size
+
+Side nav is available in two sizes: `small` and `medium`. The default size for navigation is `medium`.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav size="small">
+    <cui-nav-heading>Home</cui-nav-heading>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Job Posting">
+      <cui-icon slot="icon" name="history" selected-name="history"></cui-icon>
+      <cui-nav-item label="Openings"></cui-nav-item>
+      <cui-nav-item label="Submissions"></cui-nav-item>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavHeading, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        maxWidth: '260px',
+      }}
+    >
+      <CuiSideNav size="small">
+        <CuiNavHeading>Home</CuiNavHeading>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Job Posting">
+          <CuiIcon slot="icon" name="history" selectedName="history" />
+          <CuiNavItem label="Openings" />
+          <CuiNavItem label="Submissions" />
+        </CuiNavItem>
+        <CuiNavItem label="Interviews">
+          <CuiIcon slot="icon" name="filter" selectedName="filter" />
+        </CuiNavItem>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Heading and Footer Slot
+
+The `side-nav` component supports both a heading and a footer slot, allowing you to customize the top and bottom sections of the side nav. `heading` and `footer` slots are not for `nav-item` elements.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <h2 slot="heading" class="m-none font-base500">App name</h2>
+    <cui-nav-heading>Home</cui-nav-heading>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="bookmark" selected-name="bookmark"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Interviews">
+      <cui-icon slot="icon" name="filter" selected-name="filter"></cui-icon>
+    </cui-nav-item>
+    <div slot="footer">
+      <cui-divider></cui-divider>
+      <cui-button appearance="subtle">Footer</cui-button>
+    </div>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import {
+  CuiDivider,
+  CuiIcon,
+  CuiNavHeading,
+  CuiNavItem,
+  CuiSideNav,
+  CuiButton,
+} from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        maxWidth: '260px',
+      }}
+    >
+      <CuiSideNav>
+        <h2 slot="heading" className="m-none font-base500">
+          App name
+        </h2>
+        <CuiNavHeading>Home</CuiNavHeading>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="bookmark" selectedName="bookmark" />
+        </CuiNavItem>
+        <CuiNavItem label="Interviews">
+          <CuiIcon slot="icon" name="filter" selectedName="filter" />
+        </CuiNavItem>
+        <div slot="footer">
+          <CuiDivider />
+          <CuiButton appearance="subtle">Footer</CuiButton>
+        </div>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>

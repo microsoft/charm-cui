@@ -1,0 +1,59 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-nav-heading>Navigation</cui-nav-heading>
+```
+
+```jsx
+import { CuiNavHeading } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiNavHeading>Navigation</CuiNavHeading>;
+};
+```
+
+</code-bubble>
+
+### Inside a Side Nav
+
+`nav-heading` is typically used inside a `cui-side-nav` to group related nav items.
+
+<code-bubble>
+
+```html
+<div style="max-width: 260px;">
+  <cui-side-nav>
+    <cui-nav-heading>Main</cui-nav-heading>
+    <cui-nav-item label="Dashboard">
+      <cui-icon slot="icon" name="home" selected-name="home"></cui-icon>
+    </cui-nav-item>
+    <cui-nav-item label="Settings">
+      <cui-icon slot="icon" name="settings" selected-name="settings"></cui-icon>
+    </cui-nav-item>
+  </cui-side-nav>
+</div>
+```
+
+```jsx
+import { CuiIcon, CuiNavHeading, CuiNavItem, CuiSideNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style={{ maxWidth: '260px' }}>
+      <CuiSideNav>
+        <CuiNavHeading>Main</CuiNavHeading>
+        <CuiNavItem label="Dashboard">
+          <CuiIcon slot="icon" name="home" selectedName="home" />
+        </CuiNavItem>
+        <CuiNavItem label="Settings">
+          <CuiIcon slot="icon" name="settings" selectedName="settings" />
+        </CuiNavItem>
+      </CuiSideNav>
+    </div>
+  );
+};
+```
+
+</code-bubble>

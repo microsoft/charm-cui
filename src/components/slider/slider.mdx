@@ -1,0 +1,188 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-slider label="Default"></cui-slider>
+```
+
+```jsx
+import { CuiSlider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSlider label="Default" />;
+};
+```
+
+</code-bubble>
+
+### Vertical
+
+By default, the slider will render horizontally. To create a vertical slider, set the `orientation` attribute to `vertical`.
+
+<code-bubble>
+
+```html
+<cui-slider label="Vertical" orientation="vertical"></cui-slider>
+```
+
+```jsx
+import { CuiSlider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSlider label="Vertical" orientation="vertical" />;
+};
+```
+
+</code-bubble>
+
+### Size
+
+A slider comes in both medium and small size. Medium is the default.
+
+<code-bubble>
+
+```html
+<cui-slider label="Small" size="small"></cui-slider>
+```
+
+```jsx
+import { CuiSlider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSlider label="Small" size="small/>;
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A disabled slider will not change or fire events on click or keyboard press.
+
+<code-bubble>
+
+```html
+<cui-slider label="Disabled" disabled></cui-slider>
+```
+
+```jsx
+import { CuiSlider } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSlider label="Disabled" disabled />;
+};
+```
+
+</code-bubble>
+
+### Value
+
+The value of the slider can be updated using the `value` attribute.
+
+<code-bubble>
+
+```html
+<div class="controlled-example">
+  <cui-slider label="Controlled" value="5"></cui-slider>
+  <cui-button class="controlled">Update value to "8"</cui-button>
+  <div>
+    <script>
+      let container = document.querySelector('.controlled-example');
+      container.querySelector('.controlled').addEventListener('click', e => {
+        container.querySelector('cui-slider').value = 8;
+      });
+    </script>
+  </div>
+</div>
+```
+
+```jsx
+import { CuiSlider, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+   const [value, setValue] = React.useState(5);
+
+  return (
+    <>
+
+    <CuiSlider label="Controlled" value={value}/>
+    <CuiButton onClick={() => setValue(8)}>
+    </>
+
+
+  )
+};
+```
+
+</code-bubble>
+
+### Range
+
+You can defined the range of the slider by using the `min` and `max` attribute. You can use the `start` and `end` slot to display the min and max values.
+
+<code-bubble>
+
+```html
+<cui-slider label="Range" min="0" max="100">
+  <span slot="start">0</span>
+  <span slot="end">100</span>
+  `
+</cui-slider>
+```
+
+```jsx
+import { CuiSlider } from '@charm-ux/cui/react';
+
+export default () => {
+  return;
+  <CuiSlider label="Range" min="0" max="100">
+    <span slot="start">0</span>
+    <span slot="end">100</span>`
+  </CuiSlider>;
+};
+```
+
+</code-bubble>
+
+### Steps
+
+You can define the `step` attribute of a slider so that the value will always be a mutiple of that step. Alternatively, you can put each step in `option` inside the slider to supply the steps in a datalist.
+
+<code-bubble>
+
+```html
+<cui-slider label="Slider with steps" min="0" max="12" step="3"></cui-slider>
+
+<br />
+
+<cui-slider label="Slider with steps" min="0" max="12">
+  <option value="0"></option>
+  <option value="3"></option>
+  <option value="6"></option>
+  <option value="9"></option>
+  <option value="12"></option>
+</cui-slider>
+```
+
+```jsx
+import { CuiSlider } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSlider label="Slider with steps" min="0" max="12" step="3" />
+
+      <br />
+      <CuiSlider label="Slider with steps" min="0" max="12">
+        <option value="3"></option>
+        <option value="6"></option>
+        <option value="9"></option>
+        <option value="12"></option>
+      </CuiSlider>
+    </>
+  );
+};
+```
+
+</code-bubble>
