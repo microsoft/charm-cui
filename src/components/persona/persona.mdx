@@ -1,0 +1,457 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-persona>
+  <cui-avatar name="Kevin Sturgis">
+    <img
+      slot="image"
+      crossorigin="anonymous"
+      src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+      alt="Kevin Sturgis"
+    />
+    <span slot="status-indicator">
+      <cui-badge size="extra-small" status="available"></cui-badge>
+    </span>
+  </cui-avatar>
+  <span slot="primary">Kevin Sturgis</span>
+  <span slot="secondary">Available</span>
+</cui-persona>
+```
+
+```jsx
+import { CuiAvatar, CuiPersona } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPersona>
+      <CuiAvatar name="Kevin Sturgis">
+        <img
+          slot="image"
+          crossOrigin="anonymous"
+          src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+          alt="Kevin Sturgis"
+        />
+      </CuiAvatar>
+      <span slot="primary">Kevin Sturgis</span>
+      <span slot="secondary">Available</span>
+    </CuiPersona>
+  );
+};
+```
+
+</code-bubble>
+
+### Text alignment
+
+A Persona supports two text alignments, `start` and `center`. The default is `start`.
+
+<code-bubble>
+
+```html
+<div class="d-flex gap-lg">
+  <cui-persona>
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge size="extra-small" status="available" slot="status-indicator"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+    <span slot="tertiary">Software Engineer</span>
+    <span slot="quaternary">Microsoft</span>
+  </cui-persona>
+  <cui-persona text-alignment="center">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge size="extra-small" status="available" slot="status-indicator"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+    <span slot="tertiary">Software Engineer</span>
+    <span slot="quaternary">Microsoft</span>
+  </cui-persona>
+</div>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge, CuiPersona } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-lg">
+      <CuiPersona>
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+        <CuiBadge size="extra-small" status="available" slot="status-indicator" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+        <span slot="tertiary">Software Engineer</span>
+        <span slot="quaternary">Microsoft</span>
+      </CuiPersona>
+      <CuiPersona textAlignment="center">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+        <span slot="tertiary">Software Engineer</span>
+        <span slot="quaternary">Microsoft</span>
+      </CuiPersona>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Text position
+
+Persona supports three text positions, `after`, `before`, and `below`. The default is `after`.
+
+<code-bubble>
+
+```html
+<div class="d-flex gap-lg">
+  <cui-persona>
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+  <cui-persona text-position="below">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+  <cui-persona text-position="before">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+</div>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge, CuiPersona } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-lg">
+      <CuiPersona>
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+        <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona textPosition="below">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+        <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona textPosition="before">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+        </CuiAvatar>
+        <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### status size
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-lg">
+  <cui-persona>
+    <cui-badge size="extra-small" status="available"></cui-badge>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+  <cui-persona>
+    <cui-badge size="small" status="available"></cui-badge>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+  <cui-persona>
+    <cui-badge size="medium" status="available"></cui-badge>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+  <cui-persona>
+    <cui-badge size="large" status="available"></cui-badge>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+  <cui-persona>
+    <cui-badge size="extra-large" status="available"></cui-badge>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+</div>
+```
+
+```jsx
+import { CuiBadge, CuiPersona } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-lg">
+      <CuiPersona>
+        <CuiBadge size="extra-small" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona>
+        <CuiBadge size="small" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona>
+        <CuiBadge size="medium" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona>
+        <CuiBadge size="large" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona>
+        <CuiBadge size="extra-large" status="available" />
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Avatar size
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-lg">
+  <cui-persona size="small">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+
+  <cui-persona size="medium">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+
+  <cui-persona size="large">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="extra-small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+
+  <cui-persona size="extra-large">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="small" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+
+  <cui-persona size="huge">
+    <cui-avatar name="Kevin Sturgis">
+      <img
+        slot="image"
+        crossorigin="anonymous"
+        src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+        alt="Kevin Sturgis"
+      />
+      <cui-badge slot="status-indicator" size="large" status="available"></cui-badge>
+    </cui-avatar>
+    <span slot="primary">Kevin Sturgis</span>
+    <span slot="secondary">Available</span>
+  </cui-persona>
+</div>
+```
+
+```jsx
+import { CuiAvatar, CuiBadge, CuiPersona } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-lg">
+      <CuiPersona size="small">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+          <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        </CuiAvatar>
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona size="medium">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+          <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        </CuiAvatar>
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona size="large">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+          <CuiBadge slot="status-indicator" size="extra-small" status="available" />
+        </CuiAvatar>
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona size="extra-large">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+          <CuiBadge slot="status-indicator" size="small" status="available" />
+        </CuiAvatar>
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+      <CuiPersona size="huge">
+        <CuiAvatar name="Kevin Sturgis">
+          <img
+            slot="image"
+            crossOrigin="anonymous"
+            src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+            alt="Kevin Sturgis"
+          />
+          <CuiBadge slot="status-indicator" size="large" status="available" />
+        </CuiAvatar>
+        <span slot="primary">Kevin Sturgis</span>
+        <span slot="secondary">Available</span>
+      </CuiPersona>
+    </div>
+  );
+};
+```
+
+</code-bubble>

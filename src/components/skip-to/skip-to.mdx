@@ -1,0 +1,23 @@
+### Default
+
+A link accessible to assistive devices that allows skipping the navigation links at the top of the page to go to the main content area. To see the skip to main link, tab into the preview box.
+
+<code-bubble>
+
+```html
+<cui-skip-to><a href="#">Skip to main content</a></cui-skip-to>
+```
+
+```jsx
+import { CuiSkipTo } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiSkipTo>
+      <a href="#">Skip to main content</a>
+    </CuiSkipTo>
+  );
+};
+```
+
+</code-bubble>

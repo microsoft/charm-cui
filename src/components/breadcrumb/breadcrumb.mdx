@@ -1,0 +1,270 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-breadcrumb>
+  <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 2
+    <cui-icon name="warning" slot="start"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 3
+    <cui-icon name="warning" slot="end"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item active>item 4</cui-breadcrumb-item>
+</cui-breadcrumb>
+```
+
+```jsx
+import { CuiBreadcrumb, CuiBreadcrumbItem, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiBreadcrumb>
+      <CuiBreadcrumbItem>item 1</CuiBreadcrumbItem>
+      <CuiBreadcrumbItem>
+        item 2<CuiIcon name="warning" slot="start"></CuiIcon>
+      </CuiBreadcrumbItem>
+      <CuiBreadcrumbItem>
+        item 3
+        <span slot="end">
+          <CuiIcon name="warning" slot="end"></CuiIcon>
+        </span>
+      </CuiBreadcrumbItem>
+    </CuiBreadcrumb>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+Breadcrumb can be rendered in three different sizes: `small`, `medium` and `large`. Default is `medium`.
+
+<code-bubble>
+
+```html
+<cui-breadcrumb size="small">
+  <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 2
+    <cui-icon name="warning" slot="start"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 3
+    <cui-icon name="warning" slot="end"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item active>item 4</cui-breadcrumb-item>
+</cui-breadcrumb>
+<br />
+<cui-breadcrumb size="medium">
+  <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 2
+    <cui-icon name="warning" slot="start"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 3
+    <cui-icon name="warning" slot="end"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item active>item 4</cui-breadcrumb-item>
+</cui-breadcrumb>
+<br />
+<cui-breadcrumb size="large">
+  <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 2
+    <cui-icon name="warning" slot="start"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">
+    item 3
+    <cui-icon name="warning" slot="end"></cui-icon>
+  </cui-breadcrumb-item>
+  <cui-breadcrumb-item active>item 4</cui-breadcrumb-item>
+</cui-breadcrumb>
+```
+
+```jsx
+import { CuiBreadcrumb, CuiBreadcrumbItem, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiBreadcrumb size="small">
+        <CuiBreadcrumbItem>item 1</CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>
+          item 2
+          <CuiIcon name="warning" slot="start" />
+        </CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>
+          item 3
+          <CuiIcon name="warning" slot="end" />
+        </CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>item 4</CuiBreadcrumbItem>
+      </CuiBreadcrumb>
+      <br />
+      <CuiBreadcrumb size="medium">
+        <CuiBreadcrumbItem>item 1</CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>
+          item 2
+          <CuiIcon name="warning" slot="start" />
+        </CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>
+          item 3
+          <CuiIcon name="warning" slot="end" />
+        </CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>item 4</CuiBreadcrumbItem>
+      </CuiBreadcrumb>
+      <br />
+      <CuiBreadcrumb size="large">
+        <CuiBreadcrumbItem>item 1</CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>
+          item 2
+          <CuiIcon name="warning" slot="start" />
+        </CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>
+          item 3
+          <CuiIcon name="warning" slot="end" />
+        </CuiBreadcrumbItem>
+        <CuiBreadcrumbItem>item 4</CuiBreadcrumbItem>
+      </CuiBreadcrumb>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Tooltip
+
+Breadcrumb items can have tooltips.
+
+<code-bubble>
+
+```html
+<cui-breadcrumb>
+  <cui-tooltip arrow content="Item 1 details">
+    <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+  </cui-tooltip>
+  <cui-breadcrumb-item href="https://www.bing.com/">item 2</cui-breadcrumb-item>
+  <cui-breadcrumb-item href="https://www.bing.com/">item 3</cui-breadcrumb-item>
+</cui-breadcrumb>
+```
+
+```jsx
+import { CuiBreadcrumb, CuiBreadcrumbItem, CuiTooltip } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiBreadcrumb>
+      <CuiTooltip arrow content="Item 1 details">
+        <CuiBreadcrumbItem>item 1</CuiBreadcrumbItem>
+      </CuiTooltip>
+      <CuiBreadcrumbItem>item 2</CuiBreadcrumbItem>
+      <CuiBreadcrumbItem>item 3</CuiBreadcrumbItem>
+    </CuiBreadcrumb>
+  );
+};
+```
+
+</code-bubble>
+
+### Long names
+
+Breadcrumb can surface overflowing text via tooltips.
+
+<code-bubble>
+
+```html
+<cui-breadcrumb>
+  <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+  <cui-tooltip
+    arrow
+    content="Item 2 is long. Don't think about what you want to be, but what you want to do."
+  >
+    <cui-breadcrumb-item
+      href="https://www.bing.com/"
+      style="--breadcrumb-item-control-width: 200px;"
+    >
+      Item 2 is long. Don't think about what you want to be, but what you want to do.
+    </cui-breadcrumb-item>
+  </cui-tooltip>
+  <cui-breadcrumb-item href="https://www.bing.com/">item 3</cui-breadcrumb-item>
+  <cui-breadcrumb-item active>item 4</cui-breadcrumb-item>
+</cui-breadcrumb>
+```
+
+```jsx
+import { CuiBreadcrumb, CuiBreadcrumbItem, CuiTooltip } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiBreadcrumb size="small">
+      <CuiBreadcrumbItem>item 1</CuiBreadcrumbItem>
+      <CuiTooltip
+        arrow
+        content="Item 2 is long. Don't think about what you want to be, but what you want to do."
+      >
+        <CuiBreadcrumbItem style="--breadcrumb-item-control-width: 200px;">
+          Item 2 is long. Don't think about what you want to be, but what you want to do.
+        </CuiBreadcrumbItem>
+      </CuiTooltip>
+      <CuiBreadcrumbItem>item 3</CuiBreadcrumbItem>
+      <CuiBreadcrumbItem active>item 4</CuiBreadcrumbItem>
+    </CuiBreadcrumb>
+  );
+};
+```
+
+</code-bubble>
+
+### Overflow
+
+<code-bubble>
+
+```html
+<cui-breadcrumb>
+  <cui-overflow>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 1</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 2</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 3</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 4</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 5</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 6</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 7</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 8</cui-breadcrumb-item>
+    <cui-breadcrumb-item href="https://www.bing.com/">item 9</cui-breadcrumb-item>
+    <cui-breadcrumb-item active>item 10</cui-breadcrumb-item>
+  </cui-overflow>
+</cui-breadcrumb>
+```
+
+```jsx
+import {
+  CuiBreadcrumb,
+  CuiBreadcrumbItem,
+  CuiIcon,
+  CuiMenu,
+  CuiMenuItem,
+} from '@charm-ux/cui/react';
+
+<CuiBreadcrumb>
+  <CuiOverflow>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 1</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 2</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 3</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 4</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 5</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 6</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 7</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 8</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem href="https://www.bing.com/">item 9</CuiBreadcrumbItem>
+    <CuiBreadcrumbItem active>item 10</CuiBreadcrumbItem>
+  </CuiOverflow>
+</CuiBreadcrumb>;
+```
+
+</code-bubble>

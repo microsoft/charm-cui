@@ -1,0 +1,186 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-text-area label="Default Textarea"></cui-text-area>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiTextArea label="Default Textarea" />;
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+The Textarea component offers appearance styles such as `outline`, `filled-darker`, and `filled-lighter`, each providing distinct visual presentations.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-md">
+  <cui-text-area label="Textarea with Outline appearance" appearance="outline"></cui-text-area>
+  <div class="p-md" style="background-color: var(--neutral-background-inverted);">
+    <cui-text-area
+      label="Textarea with Filled Darker appearance"
+      appearance="filled-darker"
+    ></cui-text-area>
+  </div>
+  <div class="p-md" style="background-color: var(--neutral-background-inverted);">
+    <cui-text-area
+      label="Textarea with Filled Lighter appearance"
+      appearance="filled-lighter"
+    ></cui-text-area>
+  </div>
+</div>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-md">
+      <CuiTextArea label="Textarea with Outline appearance" appearance="outline" />;
+      <div className="bg-neutral-0 p-md">
+        <CuiTextArea label="Textarea with Filled Darker appearance" appearance="outline" />;
+      </div>
+      <div className="bg-neutral-0 p-md">
+        <CuiTextArea label="Textarea with Filled Lighter appearance" appearance="outline" />;
+      </div>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+The Textarea component can be disabled, preventing user interaction.
+
+<code-bubble>
+
+```html
+<cui-text-area label="Disabled" disabled></cui-text-area>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiTextArea label="Disabled" disabled />;
+};
+```
+
+</code-bubble>
+
+### Placeholder
+
+The Textarea component displays a placeholder text, guiding the user to type into the field.
+
+<code-bubble>
+
+```html
+<cui-text-area label="Textarea with placeholder" placeholder="type here..."></cui-text-area>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiTextArea label="Textarea with placeholder" placeholder="type here..." />;
+};
+```
+
+</code-bubble>
+
+### Resize
+
+The Textarea component demonstrates different resize options, including `none`, `vertical`, `horizontal`, and `both` directions.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-md">
+  <cui-text-area label='Textarea with resize set to "none"' resize="none"></cui-text-area>
+  <cui-text-area label='Textarea with resize set to "vertical"' resize="vertical"></cui-text-area>
+  <cui-text-area
+    label='Textarea with resize set to "horizontal"'
+    resize="horizontal"
+  ></cui-text-area>
+  <cui-text-area label='Textarea with resize set to "both"' resize="both"></cui-text-area>
+</div>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-md">
+      <CuiTextArea label='Textarea with resize set to "none"' resize="none" />;
+      <CuiTextArea label='Textarea with resize set to "vertical"' resize="vertical" />;
+      <CuiTextArea label='Textarea with resize set to "horizontal"' resize="horizontal" />;
+      <CuiTextArea label='Textarea with resize set to "both"' resize="both" />;
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+The Textarea component is shown in `small`, `medium`, and `large` sizes to fit various use cases.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-md">
+  <cui-text-area label="Small Textarea" size="small"></cui-text-area>
+  <cui-text-area label="Medium Textarea" size="medium"></cui-text-area>
+  <cui-text-area label="Large Textarea" size="large"></cui-text-area>
+</div>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-md">
+      <CuiTextArea label="Small Textarea" size="small" />;
+      <CuiTextArea label="Medium Textarea" size="medium" />;
+      <CuiTextArea label="Large Textarea" size="large" />;
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Character Counter
+
+A character counter feature may be displayed by adding the (soft) character limit to `character-counter-limit`.
+
+<code-bubble>
+
+```html
+<cui-text-area label="Textarea with character counter" character-counter-limit="10"></cui-text-area>
+```
+
+```jsx
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiTextArea label="Textarea with character counter" characterCounterLimit={10} />;
+};
+```
+
+</code-bubble>

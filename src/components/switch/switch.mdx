@@ -1,0 +1,151 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-switch label="Switch"></cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSwitch label="Switch" />;
+};
+```
+
+</code-bubble>
+
+### Checked
+
+Switch allows for a `checked` attribute to control the checked state of it.
+
+<code-bubble>
+
+```html
+<cui-switch label="Checked Switch" checked></cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSwitch label="Checked Switch" checked />;
+};
+```
+
+</code-bubble>
+
+### Checked and Unchecked Messages
+
+Switch has slots allowing for a checked and/or unchecked message or element to be slotted.
+
+<code-bubble>
+
+```html
+<cui-switch label="Switch">
+  <span slot="checked-message">On</span>
+  <span slot="unchecked-message">Off</span>
+</cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiSwitch label="Switch with Messages">
+      <span slot="checked-message">On</span>
+      <span slot="unchecked-message">Off</span>
+    </CuiSwitch>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+Switch can be disabled with the `disabled` attribute.
+
+<code-bubble>
+
+```html
+<cui-switch label="Disabled Switch" disabled></cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSwitch label="Disabled Switch" disabled />;
+};
+```
+
+</code-bubble>
+
+### Label
+
+Switch allows for a `label` attribute to show a label element.
+
+<code-bubble>
+
+```html
+<cui-switch label="Switch"></cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSwitch label="Switch" />;
+};
+```
+
+</code-bubble>
+
+### Label Position
+
+The label associated with the Switch can be aligned at the `start`, `end`, or `top` of the Switch. The label will wrap if it is very long.
+
+<code-bubble>
+
+```html
+<cui-switch label="Start Label Switch" label-position="start"></cui-switch>
+<cui-switch label="End Label Switch" label-position="end"></cui-switch>
+<cui-switch label="Top Label Switch" label-position="top"></cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiSwitch label="Start Label" labelPosition="start"/>
+    <CuiSwitch label="End Label" labelPosition="end"/>
+    <CuiSwitch label="Top Label" labelPosition="top"/>
+  );
+};
+```
+
+</code-bubble>
+
+### Required
+
+Switch can be required with the `required` attribute.
+
+<code-bubble>
+
+```html
+<cui-switch label="Required Switch" label-position="end" required></cui-switch>
+```
+
+```jsx
+import { CuiSwitch } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSwitch label="Required Switch" label-position="end" required />;
+};
+```
+
+</code-bubble>

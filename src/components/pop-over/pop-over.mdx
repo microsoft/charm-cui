@@ -1,0 +1,277 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-pop-over heading="Heading">
+  <cui-button slot="anchor">Click to show pop-over</cui-button>
+  Pop-over content.
+</cui-pop-over>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPopOver heading="Heading">
+      <CuiButton slot="anchor">Click to show pop-over</CuiButton>
+      Pop-over content.
+    </CuiPopOver>
+  );
+};
+```
+
+</code-bubble>
+
+### Hide arrow
+
+Use the `hide-arrow` attribute to hide the arrow pointing to the target.
+
+<code-bubble>
+
+```html
+<cui-pop-over heading="Heading" hide-arrow>
+  <cui-button slot="anchor">Click to show pop-over</cui-button>
+  Pop-over content.
+</cui-pop-over>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPopOver heading="Heading" hideArrow>
+      <CuiButton slot="anchor">Click to show pop-over</CuiButton>
+      Pop-over content.
+    </CuiPopOver>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+A pop over can have different appearances: `default`, `brand`, or `inverted`.
+
+<code-bubble>
+
+```html
+<cui-pop-over heading="Heading" appearance="brand">
+  <cui-button slot="anchor">Click to show brand appearance pop-over</cui-button>
+  Pop-over content.
+</cui-pop-over>
+
+<br />
+
+<cui-pop-over heading="Heading" appearance="inverted">
+  <cui-button slot="anchor">Click to show inverted appearance pop-over</cui-button>
+  Pop-over content.
+</cui-pop-over>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiPopOver heading="Heading" appearance="brand">
+        <CuiButton slot="anchor">Click to show pop-over</CuiButton>
+        Pop-over content.
+      </CuiPopOver>
+
+      <br />
+
+      <CuiPopOver heading="Heading" appearance="inverted">
+        <CuiButton slot="anchor">Click to inverted pop-over</CuiButton>
+        Pop-over content.
+      </CuiPopOver>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Actions
+
+You can put focusable elements inside a pop over.
+
+<code-bubble>
+
+```html
+<cui-pop-over heading="Heading">
+  <cui-button slot="anchor">Click to show pop-over</cui-button>
+  This is a pop-over with actions.
+  <div>
+    <cui-button>Action 1</cui-button>
+    <cui-button>Action 2</cui-button>
+  </div>
+</cui-pop-over>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPopOver heading="Heading">
+      <CuiButton slot="anchor">Click to show pop-over</CuiButton>
+      Pop-over content.
+      <CuiButton>Action 1</CuiButton>
+      <CuiButton>Action 2</CuiButton>
+    </CuiPopOver>
+  );
+};
+```
+
+</code-bubble>
+
+### Nested
+
+Pop overs can be nested within each other. Too much nesting can result in extra accessibility considerations and are generally not a great user experience,
+
+<code-bubble>
+
+```html
+<cui-pop-over heading="Heading">
+  <cui-button slot="anchor">Click to show pop-over</cui-button>
+  This is a pop-over with actions.
+  <cui-pop-over heading="Heading">
+    <cui-button slot="anchor">Click to show pop-over</cui-button>
+    This is a pop-over with actions.
+  </cui-pop-over>
+</cui-pop-over>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiPopOver heading="Heading">
+      <CuiButton slot="anchor">Click to show pop-over</CuiButton>
+      This is a pop-over.
+      <CuiPopOver heading="Heading">
+        <CuiButton slot="anchor">Click to show pop-over</CuiButton>
+        This is a nested pop-over.
+      </CuiPopOver>
+    </CuiPopOver>
+  );
+};
+```
+
+</code-bubble>
+
+### Anchor to custom element
+
+By default, anchors are slotted into the pop over using the `anchor` slot. If your anchor needs to live outside of the pop over, you can pass the anchor's id to the `anchor` attribute. Alternatively, you can pass an element reference to the `anchor` property to achieve the same effect without using an id.
+
+<code-bubble>
+
+```html
+<cui-button id="external-anchor">Click to show pop-over</cui-button>
+<cui-pop-over heading="Heading" anchor="external-anchor">This is a pop-over.</cui-pop-over>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiButton id="external-anchor">Click to show pop-over</CuiButton>
+      <CuiPopOver heading="Heading" anchor="external-anchor">
+        This is a pop-over.
+      </CuiPopOver>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Breaking out of containers
+
+By default, the callout is positioned using an absolute positioning strategy. However, if your anchor is fixed or exists within a container that has `overflow: auto|hidden`, the callout risks being clipped. To work around this, you can use a fixed positioning strategy by setting the strategy attribute to fixed.
+
+The fixed positioning strategy reduces jumpiness when the anchor is fixed and allows the callout to break out containers that clip. When using this strategy, it's important to note that the content will be positioned relative to its containing block, which is usually the viewport unless an ancestor uses a `transform`, `perspective`, or `filter`. [Refer to this page](https://developer.mozilla.org/en-US/docs/Web/CSS/position#fixed) for more details.
+
+In this example, you can see how the callout breaks out of the overflow container when it's fixed. The fixed positioning strategy tends to be less performant than absolute, and will cause jumpiness when scrolling on anchors that are not fixed, so avoid using it unnecessarily.
+
+<code-bubble>
+
+```html
+<div id="fixed-example">
+  <cui-pop-over fixed-placement heading="Pop over with `fixed-placement`">
+    <cui-button slot="anchor">Pop over with `fixed-placement`</cui-button>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla lectus lectus, facilisis
+      laoreet justo in, hendrerit aliquam justo. Etiam tempus dolor vel orci condimentum.
+    </p>
+  </cui-pop-over>
+
+  <cui-pop-over heading="Pop over clipped">
+    <cui-button slot="anchor">Pop over clipped</cui-button>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla lectus lectus, facilisis
+      laoreet justo in, hendrerit aliquam justo. Etiam tempus dolor vel orci condimentum.
+    </p>
+  </cui-pop-over>
+</div>
+
+<style>
+  #fixed-example {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    border: 2px dashed var(--default-border-color);
+    overflow: hidden;
+    position: relative;
+  }
+</style>
+```
+
+```jsx
+import { CuiPopOver, CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div
+      style={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        alignItems: 'center',
+        gap: 'var(--spacing-lg)',
+        padding: 'var(--spacing-lg)',
+        border: '2px dashed var(--default-border-color)',
+        overflow: 'hidden',
+        position: 'relative',
+      }}
+    >
+      <CuiPopOver fixed-placement heading="Pop over with `fixed-placement`">
+        <CuiButton slot="anchor">Pop over with `fixed-placement`</CuiButton>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla lectus lectus, facilisis
+          laoreet justo in, hendrerit aliquam justo. Etiam tempus dolor vel orci condimentum.
+        </p>
+      </CuiPopOver>
+
+      <CuiPopOver heading="Pop over clipped">
+        <CuiButton slot="anchor">Pop over clipped</CuiButton>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla lectus lectus, facilisis
+          laoreet justo in, hendrerit aliquam justo. Etiam tempus dolor vel orci condimentum.
+        </p>
+      </CuiPopOver>
+    </div>
+  );
+};
+```
+
+</code-bubble>

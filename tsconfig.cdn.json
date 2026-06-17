@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist/cdn",
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true
+  },
+  "exclude": ["**/*.stories.tsx", "**/*.stories.ts", "**/*.styles.ts", "**/*.test.ts", "**/*.test-harness.ts"]
+}

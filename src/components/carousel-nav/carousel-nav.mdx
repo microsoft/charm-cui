@@ -1,0 +1,429 @@
+### Carousel Navigation
+
+Carousel Navigation provides independent controls for navigating through carousel items. It supports multiple navigation types tailored to different use cases and contexts.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="pips"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" navType="pips" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Navigation Types
+
+The carousel navigation supports multiple types: `pips` (default), `pips-large`, `pips-compact`, `thumbnails`, `number`, `letter`, `buttons`, and `select`.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-item>Content Five</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="pips-large"></cui-carousel-nav>
+</cui-carousel>
+<br />
+<br />
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-item>Content Five</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="number"></cui-carousel-nav>
+</cui-carousel>
+<br />
+<br />
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-item>Content Five</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="letter"></cui-carousel-nav>
+</cui-carousel>
+<br />
+<br />
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-item>Content Five</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="buttons"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselItem>Content Five</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" navType="pips-large" />
+      </CuiCarousel>
+      <br />
+      <br />
+      <CuiCarousel>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselItem>Content Five</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" navType="number" />
+      </CuiCarousel>
+      <br />
+      <br />
+      <CuiCarousel>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselItem>Content Five</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" navType="letter" />
+      </CuiCarousel>
+      <br />
+      <br />
+      <CuiCarousel>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselItem>Content Five</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" navType="buttons" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Thumbnails
+
+The `thumbnails` navigation type displays thumbnail images from carousel items, allowing users to preview content before navigating. Include images in carousel items using the `thumbnail` slot.
+
+<code-bubble>
+
+```html
+<style>
+  .carousel-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel>
+  <cui-carousel-item>
+    <img
+      src="https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/sea-full-img.jpg"
+      alt="Full Image 1"
+    />
+    <img
+      src="https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/sea-swatch.jpg"
+      alt="Thumbnail 1"
+      slot="thumbnail"
+    />
+  </cui-carousel-item>
+  <cui-carousel-item>
+    <img
+      src="https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/bridge-full-img.jpg"
+      alt="Full Image 2"
+    />
+    <img
+      src="https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/bridge-swatch.jpg"
+      alt="Thumbnail 2"
+      slot="thumbnail"
+    />
+  </cui-carousel-item>
+  <cui-carousel-item>
+    <img
+      src="https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/park-full-img.jpg"
+      alt="Full Image 3"
+    />
+    <img
+      src="https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/park-swatch.jpg"
+      alt="Thumbnail 3"
+      slot="thumbnail"
+    />
+  </cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="thumbnails"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  const images = [
+    {
+      src: 'https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/sea-full-img.jpg',
+      thumb:
+        'https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/sea-swatch.jpg',
+    },
+    {
+      src: 'https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/bridge-full-img.jpg',
+      thumb:
+        'https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/bridge-swatch.jpg',
+    },
+    {
+      src: 'https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/park-full-img.jpg',
+      thumb:
+        'https://fabricweb.azureedge.net/fabric-website/assets/images/swatch-picker/park-swatch.jpg',
+    },
+  ];
+
+  return (
+    <>
+      <style>{`
+        .carousel-img {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel>
+        {images.map((image, index) => (
+          <CuiCarouselItem key={index}>
+            <img className="carousel-img" src={image.src} alt={`Full Image ${index + 1}`} />
+            <img src={image.thumb} alt={`Thumbnail ${index + 1}`} slot="thumbnail" />
+          </CuiCarouselItem>
+        ))}
+        <CuiCarouselNav slot="nav" navType="thumbnails" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Compact Mode
+
+Use `pips-compact` for carousels with many items, displaying only active and adjacent pips to save space.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-item>Content Five</cui-carousel-item>
+  <cui-carousel-item>Content Six</cui-carousel-item>
+  <cui-carousel-item>Content Seven</cui-carousel-item>
+  <cui-carousel-item>Content Eight</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="pips-compact"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel>
+        {Array.from({ length: 8 }, (_, i) => (
+          <CuiCarouselItem key={i}>Content {i + 1}</CuiCarouselItem>
+        ))}
+        <CuiCarouselNav slot="nav" navType="pips-compact" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Select Navigation
+
+The `select` navigation type uses an input field with dropdown, ideal when space is limited or for precise navigation to specific slides.
+
+<code-bubble>
+
+```html
+<style>
+  [carousel-item] {
+    display: flex;
+    background-color: var(--brand-background2);
+    border: 1px solid var(--brand-background);
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+  }
+  cui-carousel {
+    background-color: var(--neutral-background4);
+    padding: var(--spacing-lg);
+  }
+</style>
+<cui-carousel>
+  <cui-carousel-item>Content One</cui-carousel-item>
+  <cui-carousel-item>Content Two</cui-carousel-item>
+  <cui-carousel-item>Content Three</cui-carousel-item>
+  <cui-carousel-item>Content Four</cui-carousel-item>
+  <cui-carousel-item>Content Five</cui-carousel-item>
+  <cui-carousel-nav slot="nav" nav-type="select"></cui-carousel-nav>
+</cui-carousel>
+```
+
+```jsx
+import { CuiCarousel, CuiCarouselItem, CuiCarouselNav } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <style>{`
+        [carousel-item] {
+          display: flex;
+          background-color: var(--brand-background2);
+          border: 1px solid var(--brand-background);
+          align-items: center;
+          justify-content: center;
+          height: 200px;
+        }
+        cui-carousel {
+          background-color: var(--neutral-background4);
+          padding: var(--spacing-lg);
+        }
+      `}</style>
+      <CuiCarousel>
+        <CuiCarouselItem>Content One</CuiCarouselItem>
+        <CuiCarouselItem>Content Two</CuiCarouselItem>
+        <CuiCarouselItem>Content Three</CuiCarouselItem>
+        <CuiCarouselItem>Content Four</CuiCarouselItem>
+        <CuiCarouselItem>Content Five</CuiCarouselItem>
+        <CuiCarouselNav slot="nav" navType="select" />
+      </CuiCarousel>
+    </>
+  );
+};
+```
+
+</code-bubble>

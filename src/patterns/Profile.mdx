@@ -1,0 +1,55 @@
+<code-bubble>
+
+```html
+<cui-menu>
+  <cui-button slot="trigger">Toggle menu</cui-button>
+  <div class="p-md">
+    <cui-persona persona="">
+      <cui-avatar name="Kevin Sturgis" initials="KS">
+        <img
+          slot="image"
+          crossorigin="anonymous"
+          src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+          alt="Kevin Sturgis"
+        />
+      </cui-avatar>
+      <span slot="primary">Mona Kane</span>
+      <span slot="secondary">System Administrator</span>
+      <span slot="secondary">mona.kane@example.com</span>
+    </cui-persona>
+    <cui-divider class="my-md"></cui-divider>
+    <div class="d-flex flex-column gap-sm">
+      <a href="#">Your profile</a>
+      <a href="#">New account</a>
+      <a href="#">Sign out</a>
+    </div>
+  </div>
+</cui-menu>
+```
+
+```jsx
+import { CuiAccordion, CuiAccordionItem } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiAccordion>
+        <CuiAccordionItem>
+          <span slot="heading">Accordion Header 1</span>
+          Accordion Panel 1
+        </CuiAccordionItem>
+        <CuiAccordionItem>
+          <span slot="heading">Accordion Header 2</span>
+          Accordion Panel 2
+        </CuiAccordionItem>
+        <CuiAccordionItem>
+          <span slot="heading">Accordion Header 3</span>
+          Accordion Panel 3
+        </CuiAccordionItem>
+      </CuiAccordion>
+    </>
+  );
+};
+```
+
+</code-bubble>

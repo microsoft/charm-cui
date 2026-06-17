@@ -1,0 +1,225 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-search-box label="Default"></cui-search-box>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSearchBox label="Default" />;
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+A SearchBox can have different appearances. The colors adjacent to the SearchBox should have a sufficient contrast. Particularly, the color of SearchBox with filled darker and lighter styles needs to provide greater than 3 to 1 contrast ratio against the immediate surrounding color to pass accessibility requirements.
+
+<code-bubble>
+
+```html
+<cui-search-box appearance="outline" label="Outline"></cui-search-box>
+
+<br />
+<cui-search-box appearance="underline" label="Underline"></cui-search-box>
+
+<br />
+<div style="background-color: var(--neutral-background-inverted); padding: 10px;">
+  <cui-search-box appearance="filled-lighter" label="Filled lighter"></cui-search-box>
+</div>
+<br />
+
+<div style="background-color: var(--neutral-background-inverted); padding: 10px;">
+  <cui-search-box appearance="filled-darker" label="Filled darker"></cui-search-box>
+</div>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSearchBox appearance="outline" label="outline" />
+      <br />
+      <CuiSearchBox appearance="underline" label="Underline" />
+      <br />
+      <CuiSearchBox appearance="filled-lighter" label="Filled lighter" />
+      <br />
+      <CuiSearchBox appearance="filled-darker" label="Filled darker" />
+      <br />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A SearchBox can be `disabled`.
+
+<code-bubble>
+
+```html
+<cui-search-box label="Sample" disabled></cui-search-box>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSearchBox label="Sample" disabled />;
+};
+```
+
+</code-bubble>
+
+### Size
+
+A SearchBox can have different sizes.
+
+<code-bubble>
+
+```html
+<cui-search-box size="small" label="Small"></cui-search-box>
+
+<br />
+<cui-search-box size="medium" label="Medium"></cui-search-box>
+
+<br />
+<cui-search-box size="large" label="Large"></cui-search-box>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSearchBox size="small" label="Small" />
+      <br />
+      <CuiSearchBox size="medium" label="Medium" />
+      <br />
+      <CuiSearchBox size="large" label="Large" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Value
+
+The value of the searchBox can be programmatically controlled using the `value` attribute.
+<code-bubble>
+
+```html
+<cui-search-box label="Controlled" value="Initial value"></cui-search-box>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSearchBox label="Controlled" value="Initial value" />;
+};
+```
+
+</code-bubble>
+
+### Placeholder
+
+A SearchBox can have placeholder text by using the `placeholder` attribute. If using the placeholder as a label (which is not recommended for usability), be sure to provide an aria-label for screen reader users.
+
+<code-bubble>
+
+```html
+<cui-search-box label="With placeholder" placeholder="This is a placeholder"></cui-search-box>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSearchBox label="With placeholder" placeholder="This is a placeholder" />;
+};
+```
+
+</code-bubble>
+
+### Content before or after
+
+A SearchBox supports a custom element such as an icon or a button before the input text. Additionally, a SearchBox supports an custom element that appears on focus, following the input text and before the dismiss button. These elements are displayed inside the SearchBox border. This can be archived by using the `start` and `end` slot.
+
+<code-bubble>
+
+```html
+<div class="container">
+  <cui-search-box label="Search by name">
+    <cui-icon slot="start" name="person"></cui-icon>
+  </cui-search-box>
+
+  <cui-search-box label="Search by voice">
+    <cui-icon
+      slot="end"
+      url="https://iconcloud.design/api/iconlibraryfont/downloadicons?masterFontName=Fluent%20System%20Library&iconKeys=3c953e32e-3821b375b&fileExtension=svg&resizeTo=20"
+    ></cui-icon>
+  </cui-search-box>
+
+  <cui-search-box label="Search with filer">
+    <span slot="start">Search:</span>
+    <span slot="end">Filter</span>
+  </cui-search-box>
+</div>
+<style>
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 48px 24px;
+    background-color: rgb(250, 250, 250);
+  }
+  cui-search-box {
+    max-width: 468px;
+    padding: 10px;
+  }
+</style>
+```
+
+```jsx
+import { CuiSearchBox } from '@charm-ux/cui/react';
+import { CuiButton } from '@charm-ux/cui/react';
+import { CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSearchBox label="Search by name">
+        <CuiIcon
+          slot="start"
+          url="https://iconcloud.design/api/iconlibraryfont/downloadicons?masterFontName=Fluent%20System%20Library&iconKeys=7357cc442-3821b375b&fileExtension=svg&resizeTo=20"
+        ></CuiIcon>
+      </CuiSearchBox>
+      <br />
+      <CuiSearchBox label="Search by voice">
+        <CuiButton iconOnly appearance="subtle" slot="end">
+          <CuiIcon url="https://iconcloud.design/api/iconlibraryfont/downloadicons?masterFontName=Fluent%20System%20Library&iconKeys=3c953e32e-3821b375b&fileExtension=svg&resizeTo=20"></CuiIcon>
+        </CuiButton>
+      </CuiSearchBox>
+      <br />
+      <CuiSearchBox abel="Search with filer">
+        <span slot="start">Search:</span>
+        <span slot="end">Filter</span>
+      </CuiSearchBox>
+    </>
+  );
+};
+```
+
+</code-bubble>

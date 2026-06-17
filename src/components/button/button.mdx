@@ -1,0 +1,469 @@
+<div class="sb-unstyled">
+
+### Default
+
+<code-bubble>
+
+```html
+<cui-button>Default</cui-button>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiButton>Default</CuiButton>;
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+- (undefined): the button appears with the default style.
+- `primary`: emphasizes the button as a primary action.
+- `outline`: removes background styling.
+- `subtle`: minimizes emphasis to blend into the background until hovered or focused.
+- `transparent`: removes background and border styling.
+
+<code-bubble>
+
+```html
+<div style="d-flex gap-md">
+  <cui-button>Default</cui-button>
+  <cui-button appearance="primary">Primary</cui-button>
+  <cui-button appearance="outline">Outline</cui-button>
+  <cui-button appearance="subtle">Subtle</cui-button>
+  <cui-button appearance="transparent">Transparent</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-md">
+      <CuiButton>Default</CuiButton>
+      <CuiButton appearance="primary">Primary</CuiButton>
+      <CuiButton appearance="outline">Outline</CuiButton>
+      <CuiButton appearance="subtle">Subtle</CuiButton>
+      <CuiButton appearance="transparent">Transparent</CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Shape
+
+A button can be rounded, circular, or square.
+
+<code-bubble>
+
+```html
+<div style="d-flex gap-md">
+  <cui-button shape="rounded">Rounded</cui-button>
+  <cui-button shape="circular">Circular</cui-button>
+  <cui-button shape="square">Square</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-md">
+        <CuiButton shape="rounded">Rounded</CuiButton>
+        <CuiButton shape="circular">Circular</CuiButton>
+        <CuiButton shape="square">Square</CuiButton>
+    <div/>
+  );
+};
+```
+
+</code-bubble>
+
+### Icon
+
+Button has an `icon-only` attribute that can set just the icon as the Button's content.
+
+<code-bubble>
+
+```html
+<cui-button icon-only>
+  <cui-icon name="person" label="user"></cui-icon>
+</cui-button>
+```
+
+```jsx
+import { CuiButton, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButton iconOnly>
+      <CuiIcon name="person" label="user" />
+    </CuiButton>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+A button supports small, medium and large size. Default size is medium.
+
+<code-bubble>
+
+```html
+<div style="d-flex gap-md">
+  <cui-button size="small">Small</cui-button>
+  <cui-button size="small">
+    Small with icon
+    <cui-icon slot="start" name="person"></cui-icon>
+  </cui-button>
+  <cui-button size="small" icon-only><cui-icon name="person" label="user"></cui-icon></cui-button>
+</div>
+<div style="d-flex gap-md">
+  <cui-button size="medium">Medium</cui-button>
+  <cui-button size="medium">
+    Medium with icon
+    <cui-icon slot="start" name="person"></cui-icon>
+  </cui-button>
+  <cui-button size="medium" icon-only><cui-icon name="person" label="user"></cui-icon></cui-button>
+</div>
+<div style="d-flex gap-md">
+  <cui-button size="large">Large</cui-button>
+  <cui-button size="large">
+    Large with icon
+    <cui-icon slot="start" name="person"></cui-icon>
+  </cui-button>
+  <cui-button size="large" icon-only><cui-icon name="person" label="user"></cui-icon></cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-md">
+      <CuiButton size="small">Small</CuiButton>
+      <CuiButton size="small">
+        Small with icon <CuiIcon slot="start" name="person" />
+      </CuiButton>
+      <CuiButton size="small" iconOnly>
+        <CuiIcon name="person" label="user" />
+      </CuiButton>
+      <CuiButton size="medium">Medium</CuiButton>
+      <CuiButton size="medium">
+        Medium with icon <CuiIcon slot="start" name="person" />
+      </CuiButton>
+      <CuiButton size="medium" iconOnly>
+        <CuiIcon name="person" label="user" />
+      </CuiButton>
+      <CuiButton size="large">Large</CuiButton>
+      <CuiButton size="large">
+        Large with icon <CuiIcon slot="start" name="person" />
+      </CuiButton>
+      <CuiButton size="large" iconOnly>
+        <CuiIcon name="person" label="user" />
+      </CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A button can be set as `disabled`.
+
+<code-bubble>
+
+```html
+<cui-button disabled>Disabled</cui-button>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiButton disabled>Disabled</CuiButton>;
+};
+```
+
+</code-bubble>
+
+### Icon Position
+
+An icon can be positioned before or after text content within a button.
+<code-bubble>
+
+```html
+<div class="d-flex gap-lg">
+  <cui-button>
+    <cui-icon name="person" slot="start"></cui-icon>
+    Icon start
+  </cui-button>
+  <cui-button>
+    <cui-icon name="person" slot="end"></cui-icon>
+    Icon end
+  </cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex gap-lg">
+      <CuiButton><CuiIcon name="person" slot="start"/>Icon start</CuiButton>
+      <CuiButton><CuiIcon name="person" slot="end"/>Icon end</CuiButton>
+    <div/>
+  );
+};
+```
+
+</code-bubble>
+
+### Link
+
+A button can be rendered to appear as a standard HTML link, with default appearance being similar to default &lt;a&gt; appearance.
+
+<code-bubble>
+
+```html
+<cui-button href="https://www.microsoft.com" appearance="link">Link</cui-button>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButton href="https://www.microsoft.com" appearance="link">
+      Link
+    </CuiButton>
+  );
+};
+```
+
+</code-bubble>
+
+### Subtle Link
+
+A button can be rendered to appear as a link, but with subtle styling applied.
+
+<code-bubble>
+
+```html
+<cui-button href="https://www.microsoft.com" appearance="subtle">Subtle Link</cui-button>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButton href="https://www.microsoft.com" appearance="subtle">
+      Link
+    </CuiButton>
+  );
+};
+```
+
+</code-bubble>
+
+### Link in Context
+
+If you include Button in an inline element, it respects the natural flow of text.
+
+<code-bubble>
+
+```html
+<p>
+  This is an
+  <cui-button href="https://bing.com">inline button link</cui-button>
+  used alongside other text.
+</p>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <p>
+        This is an <CuiButton  href="https://bing.com">inline button link</CuiButton> used alongside other text.
+    <p/>
+  );
+};
+```
+
+</code-bubble>
+
+### Long Text
+
+Text wraps after it hits the max width of the component.
+
+<code-bubble>
+
+```html
+<div style="width: 300px;">
+  <cui-button>Long text wraps after it hits the max width of the component</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style={{"width: 300px;"}}>
+      <CuiButton>Long text wraps after it hits the max width of the component</CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Toggle Button
+
+A button can be used as a toggle button, which can be clicked on and off.
+
+<code-bubble>
+
+```html
+<div class="d-flex gap-md">
+  <cui-button toggle>Default</cui-button>
+  <cui-button toggle appearance="primary">Primary</cui-button>
+  <cui-button toggle appearance="outline">Outline</cui-button>
+  <cui-button toggle appearance="subtle">Subtle</cui-button>
+  <cui-button toggle appearance="transparent">Transparent</cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div class="d-flex gap-md">
+      <CuiButton toggle>Default</CuiButton>
+      <CuiButton toggle appearance="primary">
+        Primary
+      </CuiButton>
+      <CuiButton toggle appearance="outline">
+        Outline
+      </CuiButton>
+      <CuiButton toggle appearance="subtle">
+        Subtle
+      </CuiButton>
+      <CuiButton toggle appearance="transparent">
+        Transparent
+      </CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Compound Button
+
+Add text to the `subtext` slot to create a "compound button". Since both primary and secondary textual contents are part of a compound button's name they should be kept concise.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-wrap gap-lg">
+  <cui-button>
+    Default Text
+    <span slot="subtext">Secondary content</span>
+  </cui-button>
+  <cui-button>
+    With icon
+    <span slot="subtext">Secondary content</span>
+    <cui-icon slot="start" name="search"></cui-icon>
+  </cui-button>
+  <cui-button appearance="primary">
+    Primary
+    <span slot="subtext">Secondary content</span>
+  </cui-button>
+  <cui-button appearance="primary">
+    Primary
+    <span slot="subtext">Secondary content</span>
+    <cui-icon slot="start" name="search"></cui-icon>
+  </cui-button>
+
+  <cui-button appearance="outline">
+    Outline
+    <span slot="subtext">Secondary content</span>
+  </cui-button>
+  <cui-button appearance="subtle">
+    Subtle
+    <span slot="subtext">Secondary content</span>
+  </cui-button>
+  <cui-button appearance="transparent">
+    Transparent
+    <span slot="subtext">Secondary content</span>
+  </cui-button>
+
+  <cui-button appearance="primary" disabled>
+    Primary
+    <span slot="subtext">Secondary content</span>
+  </cui-button>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-wrap gap-lg">
+      <CuiButton>
+        Default Text<span slot="subtext">Secondary content</span>
+      </CuiButton>
+
+      <CuiButton>
+        With icon<span slot="subtext">Secondary content</span>
+        <CuiIcon slot="start" name="search" />
+      </CuiButton>
+
+      <CuiButton appearance="primary">
+        Primary<span slot="subtext">Secondary content</span>
+      </CuiButton>
+
+      <CuiButton appearance="primary">
+        Primary<span slot="subtext">Secondary content</span>
+        <CuiIcon slot="start" name="search" />
+      </CuiButton>
+      <CuiButton appearance="outline">
+        Outline<span slot="subtext">Secondary content</span>
+      </CuiButton>
+
+      <CuiButton appearance="subtle">
+        Suble<span slot="subtext">Secondary content</span>
+      </CuiButton>
+      <CuiButton appearance="transparent">
+        Transparent<span slot="subtext">Secondary content</span>
+      </CuiButton>
+      <CuiButton appearance="primary" disabled>
+        Primary<span slot="subtext">Secondary content</span>
+      </CuiButton>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+</div>

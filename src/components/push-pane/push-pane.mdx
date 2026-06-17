@@ -1,0 +1,81 @@
+### Default
+
+<code-bubble>
+
+```html
+<div style="display: grid; grid-template-columns: minmax(0, auto) 1fr;">
+  <cui-push-pane id="example-pane" heading="Pane heading">
+    <p>Push pane content</p>
+  </cui-push-pane>
+
+  <div>
+    <cui-button appearance="outline" toggles="example-pane">Toggle pane</cui-button>
+    <p>Main content area. The pane will push this content aside when open.</p>
+  </div>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiPushPane } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, auto) 1fr' }}>
+      <CuiPushPane id="example-pane" heading="Pane heading">
+        <p>Push pane content</p>
+      </CuiPushPane>
+
+      <div>
+        <CuiButton appearance="outline" toggles="example-pane">
+          Toggle pane
+        </CuiButton>
+        <p>Main content area. The pane will push this content aside when open.</p>
+      </div>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Open by Default
+
+Use the `open` attribute to show the pane on initial render.
+
+<code-bubble>
+
+```html
+<div style="display: grid; grid-template-columns: minmax(0, auto) 1fr;">
+  <cui-push-pane id="open-pane" heading="Open pane" open>
+    <p>This pane is open by default.</p>
+  </cui-push-pane>
+
+  <div>
+    <cui-button appearance="outline" toggles="open-pane">Toggle pane</cui-button>
+    <p>Main content area.</p>
+  </div>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiPushPane } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, auto) 1fr' }}>
+      <CuiPushPane id="open-pane" heading="Open pane" open>
+        <p>This pane is open by default.</p>
+      </CuiPushPane>
+
+      <div>
+        <CuiButton appearance="outline" toggles="open-pane">
+          Toggle pane
+        </CuiButton>
+        <p>Main content area.</p>
+      </div>
+    </div>
+  );
+};
+```
+
+</code-bubble>

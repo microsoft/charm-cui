@@ -1,0 +1,113 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-radio>Banana</cui-radio>
+```
+
+```jsx
+import { CuiRadio } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRadio>Banana</CuiRadio>;
+};
+```
+
+</code-bubble>
+
+### Label subtext
+
+Radio's label supports any formatted text. In this example, smaller text is below the main label text.
+
+<code-bubble>
+
+```html
+<style>
+  .subtext {
+    font-size: var(--font-size-base200);
+    color: var(--neutral-foreground3);
+  }
+</style>
+<cui-radio>
+  Banana
+  <br />
+  <div>
+    <ch-icon name="warning"></ch-icon>
+    <span class="subtext">This is an example subtext of the first option</span>
+  </div>
+</cui-radio>
+<cui-radio>
+  Pear
+  <br />
+  <div>
+    <span class="subtext">This is some more example subtext</span>
+  </div>
+</cui-radio>
+```
+
+```jsx
+import { CuiIcon, CuiRadio } from '@charm-ux/cui/react';
+
+export default () => {
+  const subtextStyle = {
+    fontSize: 'var(--font-size-base200)';
+    color: 'var(--neutral-foreground3)';
+  };
+  return (
+    <CuiRadio>Banana
+      <br />
+      <div>
+        <CuiIcon name="warning" />
+        <span style={subtextStyle}>This is an example subtext of the first option</span>
+      </div>
+    </CuiRadio>
+    <CuiRadio>Pear
+      <br />
+      <div style={subtextStyle}>This is some more example subtext</div>
+    </CuiRadio>
+  );
+};
+```
+
+</code-bubble>
+
+### Checked
+
+A Radio button can be set as `checked`.
+
+<code-bubble>
+
+```html
+<cui-radio checked>Checked radio</cui-radio>
+```
+
+```jsx
+import { CuiRadio } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRadio checked>Checked radio</CuiRadio>;
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A Radio button can be set as `disabled`.
+
+<code-bubble>
+
+```html
+<cui-radio disabled>Disabled radio</cui-radio>
+```
+
+```jsx
+import { CuiRadio } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiRadio disabled>Disabled radio</CuiRadio>;
+};
+```
+
+</code-bubble>

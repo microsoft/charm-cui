@@ -1,0 +1,192 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-checkbox>Checkbox</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox>Checkbox</CuiCheckbox>;
+};
+```
+
+</code-bubble>
+
+### Checked
+
+A checkbox can be initially checked using the `checked` property.
+
+<code-bubble>
+
+```html
+<cui-checkbox checked>Checkbox checked</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox checked>Checkbox checked</CuiCheckbox>;
+};
+```
+
+</code-bubble>
+
+### Mixed
+
+A checkbox can be initially mixed (also known as indeterminate) using the `indeterminate` property.
+
+<code-bubble>
+
+```html
+<cui-checkbox indeterminate>Checkbox mixed</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox indeterminate>Checkbox mixed</CuiCheckbox>;
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A checkbox can be disabled.
+
+<code-bubble>
+
+```html
+<cui-checkbox disabled checked>Checkbox disabled</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCheckbox disabled checked>
+      Checkbox disabled
+    </CuiCheckbox>
+  );
+};
+```
+
+</code-bubble>
+
+### Large
+
+A checkbox can be large in size.
+
+<code-bubble>
+
+```html
+<cui-checkbox size="large">Checkbox large</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox size="large">Checkbox large</CuiCheckbox>;
+};
+```
+
+</code-bubble>
+
+### Label position
+
+The label can be positioned before the checkbox, as opposed to the default after.
+
+<code-bubble>
+
+```html
+<cui-checkbox label-position="before">Checkbox label before</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox label-position="before">Checkbox label before</CuiCheckbox>;
+};
+```
+
+</code-bubble>
+
+### Label Wrapping
+
+The label can be placed before the checkbox.
+
+<code-bubble>
+
+```html
+<div style="width: 200px;">
+  <cui-checkbox>
+    Here is an example of a checkbox with a long label and it starts to wrap to a second line.
+  </cui-checkbox>
+</div>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style="width: 200px;">
+      <CuiCheckbox>
+        Here is an example of a checkbox with a long label and it starts to wrap to a second line.
+      </CuiCheckbox>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Required
+
+When a checkbox is marked as `required`, its label also gets the required styling.
+
+<code-bubble>
+
+```html
+<cui-checkbox required>Checkbox required</cui-checkbox>
+```
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox required>Checkbox required</CuiCheckbox>;
+};
+```
+
+</code-bubble>
+
+### Circular
+
+A checkbox can have a circular shape.
+_Usage warning_: Unless you are designing a tasks experience, we strongly discourage using this styling variant, as it can be confused with a Radio element.
+
+<code-bubble>
+    
+```html
+<cui-checkbox shape="circular">Checkbox circular</cui-checkbox>
+````
+
+```jsx
+import { CuiCheckbox } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiCheckbox shape="circular">Checkbox circular</CuiCheckbox>;
+};
+```
+
+</code-bubble>

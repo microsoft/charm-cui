@@ -1,0 +1,55 @@
+# ButtonGroupOverflow
+
+The ButtonGroupOverflow component extends Overflow to work with nested button groups.
+
+## Slots
+
+- Start slot is used for static content before the collapsible content
+- Default slot is used for collapsible content
+- End slot is used for static content after the collapsible content
+
+## Examples
+
+<code-bubble>
+
+```html
+<cui-button-group>
+  <cui-button-group-overflow>
+    <cui-button-group>
+      <cui-button>Home</cui-button>
+      <cui-button>About</cui-button>
+      <cui-button>Contact</cui-button>
+    </cui-button-group>
+    <cui-button-group>
+      <cui-button>Account</cui-button>
+      <cui-button>Settings</cui-button>
+      <cui-button>Help</cui-button>
+    </cui-button-group>
+  </cui-button-group-overflow>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup, CuiButtonGroupOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup>
+      <CuiButtonGroupOverflow>
+        <CuiButtonGroup>
+          <CuiButton>Home</CuiButton>
+          <CuiButton>About</CuiButton>
+          <CuiButton>Contact</CuiButton>
+        </CuiButtonGroup>
+        <CuiButtonGroup>
+          <CuiButton>Account</CuiButton>
+          <CuiButton>Settings</CuiButton>
+          <CuiButton>Help</CuiButton>
+        </CuiButtonGroup>
+      </CuiButtonGroupOverflow>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>

@@ -1,0 +1,44 @@
+import { FluentTabTests } from '@charm-ux/fui/dist/components/tab/tab.test-harness.js';
+import type { CuiTab } from './index.js';
+
+export class CuiTabTests<T extends CuiTab> extends FluentTabTests<T> {
+  public constructor() {
+    super();
+    this.updateTests({
+      tab: {
+        description: 'tab',
+        tests: {
+          // attribute and property tests
+          properties: {
+            description: 'properties',
+            tests: {},
+          },
+
+          // method tests
+          methods: {
+            description: 'methods',
+            tests: {},
+          },
+
+          // slot tests
+          slots: {
+            description: 'slots',
+            tests: {},
+          },
+
+          // event tests
+          events: {
+            description: 'events',
+            tests: {},
+          },
+
+          // interaction tests
+          interactions: {
+            description: 'interactions',
+            tests: {},
+          },
+        },
+      },
+    });
+  }
+}

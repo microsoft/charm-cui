@@ -1,0 +1,199 @@
+### Text Area
+
+<code-bubble>
+
+```html
+<cui-text-area
+  label="Text area character counter example"
+  character-counter-limit="10"
+></cui-text-area>
+<div class="warning-message textarea-warning-message" style="display:none">
+  <cui-icon name="warning"></cui-icon>
+  <span></span>
+</div>
+<script>
+  const CHAR_LIMIT = 10;
+  const CHAR_NEAR_LIMIT = 8;
+
+  const warningMessage = document.querySelector('.textarea-warning-message');
+
+  document.querySelector('[text-area]').addEventListener('input', e => {
+    const ltdComponent = e.target;
+    const currChars = e.target.value.length;
+
+    if (currChars > CHAR_LIMIT) {
+      ltdComponent.errorMessage = 'The entry exceeds the character limit. Please shorten it.';
+      warningMessage.style.display = 'none';
+    } else {
+      ltdComponent.errorMessage = '';
+      if (currChars === CHAR_LIMIT) {
+        warningMessage.style.display = 'block';
+        warningMessage.querySelector('span').innerText =
+          'You reached the character limit. Consider shortening it.';
+      } else if (currChars >= CHAR_NEAR_LIMIT) {
+        warningMessage.style.display = 'block';
+        warningMessage.querySelector('span').innerText = "You're nearing the character limit.";
+      } else {
+        warningMessage.style.display = 'none';
+      }
+    }
+  });
+</script>
+<style>
+  .warning-message {
+    align-items: center;
+    display: flex;
+    margin-top: 2px;
+  }
+  .warning-message [icon] {
+    color: #bc4b09;
+    font-size: 14px;
+  }
+  .warning-message span {
+    color: #616161;
+    font-size: 14px;
+  }
+</style>
+```
+
+```jsx
+import React, { useState } from 'react';
+import { CuiTextArea } from '@charm-ux/cui/react';
+
+export default () => {
+  const CHAR_LIMIT = 10;
+  const CHAR_NEAR_LIMIT = 8;
+  const [value, setValue] = useState('');
+  const [errorMessage, setErrorMessage] = useState('');
+  const [warning, setWarning] = useState('');
+
+  const handleChange = e => {
+    const currChars = e.target.value.length;
+    setValue(e.target.value);
+    if (currChars > CHAR_LIMIT) {
+      setErrorMessage('The entry exceeds the character limit. Please shorten it.');
+      setWarning('');
+    } else {
+      setErrorMessage('');
+      if (currChars === CHAR_LIMIT) {
+        setWarning('You reached the character limit. Consider shortening it.');
+      } else if (currChars >= CHAR_NEAR_LIMIT) {
+        setWarning("You're nearing the character limit.");
+      } else {
+        setWarning('');
+      }
+    }
+  };
+
+  return (
+    <div>
+      <CuiTextArea
+        label="Text area character counter example"
+        characterCounterLimit={CHAR_LIMIT}
+        value={value}
+        onChange={handleChange}
+        errorMessage={errorMessage}
+      />
+      {warning && (
+        <div style={{ display: 'flex', alignItems: 'center', marginTop: 2 }}>
+          <span style={{ color: '#bc4b09', fontSize: 14, marginRight: 4 }}>⚠️</span>
+          <span style={{ color: '#616161', fontSize: 14 }}>{warning}</span>
+        </div>
+      )}
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Input
+
+<code-bubble>
+
+```html
+<cui-input label="Input character counter example" character-counter-limit="10"></cui-input>
+<div class="warning-message input-warning-message" style="display:none">
+  <cui-icon name="warning"></cui-icon>
+  <span></span>
+</div>
+<script>
+  const CHAR_LIMIT = 10;
+  const CHAR_NEAR_LIMIT = 8;
+
+  const warningMessageInput = document.querySelector('.input-warning-message');
+
+  document.querySelector('[input]').addEventListener('input', e => {
+    const ltdComponent = e.target;
+    const currChars = e.target.value.length;
+
+    if (currChars > CHAR_LIMIT) {
+      ltdComponent.errorMessage = 'The entry exceeds the character limit. Please shorten it.';
+      warningMessageInput.style.display = 'none';
+    } else {
+      ltdComponent.errorMessage = '';
+      if (currChars === CHAR_LIMIT) {
+        warningMessageInput.style.display = 'block';
+        warningMessageInput.querySelector('span').innerText =
+          'You reached the character limit. Consider shortening it.';
+      } else if (currChars >= CHAR_NEAR_LIMIT) {
+        warningMessageInput.style.display = 'block';
+        warningMessageInput.querySelector('span').innerText = "You're nearing the character limit.";
+      } else {
+        warningMessageInput.style.display = 'none';
+      }
+    }
+  });
+</script>
+```
+
+```jsx
+import React, { useState } from 'react';
+import { CuiInput } from '@charm-ux/cui/react';
+
+export default () => {
+  const CHAR_LIMIT = 10;
+  const CHAR_NEAR_LIMIT = 8;
+  const [value, setValue] = useState('');
+  const [errorMessage, setErrorMessage] = useState('');
+  const [warning, setWarning] = useState('');
+
+  const handleChange = e => {
+    const currChars = e.target.value.length;
+    setValue(e.target.value);
+    if (currChars > CHAR_LIMIT) {
+      setErrorMessage('The entry exceeds the character limit. Please shorten it.');
+      setWarning('');
+    } else {
+      setErrorMessage('');
+      if (currChars === CHAR_LIMIT) {
+        setWarning('You reached the character limit. Consider shortening it.');
+      } else if (currChars >= CHAR_NEAR_LIMIT) {
+        setWarning("You're nearing the character limit.");
+      } else {
+        setWarning('');
+      }
+    }
+  };
+
+  return (
+    <div>
+      <CuiInput
+        label="Input character counter example"
+        characterCounterLimit={CHAR_LIMIT}
+        value={value}
+        onChange={handleChange}
+        errorMessage={errorMessage}
+      />
+      {warning && (
+        <div style={{ display: 'flex', alignItems: 'center', marginTop: 2 }}>
+          <span style={{ color: '#bc4b09', fontSize: 14, marginRight: 4 }}>⚠️</span>
+          <span style={{ color: '#616161', fontSize: 14 }}>{warning}</span>
+        </div>
+      )}
+    </div>
+  );
+};
+```
+
+</code-bubble>

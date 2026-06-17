@@ -1,0 +1,498 @@
+### Button Group
+
+Button groups can be used to group related buttons into sections.
+
+<code-bubble>
+
+```html
+<cui-button-group>
+  <cui-button>Left</cui-button>
+  <cui-button>Center</cui-button>
+  <cui-button>Right</cui-button>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup>
+      <CuiButton>Left</CuiButton>
+      <CuiButton>Center</CuiButton>
+      <CuiButton>Right</CuiButton>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Styles
+
+Button Group can reflect the `appearance` style of its Buttons: `primary`, `outline`, `subtle`, and `transparent`.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column gap-md">
+  <cui-button-group>
+    <cui-button appearance="primary">Left</cui-button>
+    <cui-button appearance="primary">Center</cui-button>
+    <cui-button appearance="primary">Right</cui-button>
+  </cui-button-group>
+
+  <cui-button-group>
+    <cui-button appearance="outline">Left</cui-button>
+    <cui-button appearance="outline">Center</cui-button>
+    <cui-button appearance="outline">Right</cui-button>
+  </cui-button-group>
+
+  <cui-button-group>
+    <cui-button appearance="subtle">
+      <cui-icon slot="start" name="warning"></cui-icon>
+      Left
+    </cui-button>
+    <cui-button appearance="subtle">
+      <cui-icon slot="start" name="warning"></cui-icon>
+      Center
+    </cui-button>
+    <cui-button appearance="subtle">
+      <cui-icon slot="start" name="warning"></cui-icon>
+      Right
+    </cui-button>
+  </cui-button-group>
+
+  <cui-button-group>
+    <cui-button appearance="transparent">Left</cui-button>
+    <cui-button appearance="transparent">Center</cui-button>
+    <cui-button appearance="transparent">Right</cui-button>
+  </cui-button-group>
+
+  <cui-button-group>
+    <cui-button
+      href="https://fluent2.microsoft.design/components/web/react/button/code"
+      target="_blank"
+    >
+      Left
+    </cui-button>
+    <cui-button
+      href="https://fluent2.microsoft.design/components/web/react/button/code"
+      target="_blank"
+    >
+      Center
+    </cui-button>
+    <cui-button
+      href="https://fluent2.microsoft.design/components/web/react/button/code"
+      target="_blank"
+    >
+      Right
+    </cui-button>
+  </cui-button-group>
+
+  <cui-button-group>
+    <cui-button>
+      <cui-icon name="warning" label="Left"></cui-icon>
+    </cui-button>
+    <cui-button>
+      <cui-icon name="warning" label="Center"></cui-icon>
+    </cui-button>
+    <cui-button>
+      <cui-icon name="warning" label="Right"></cui-icon>
+    </cui-button>
+  </cui-button-group>
+</div>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div className="d-flex flex-column gap-md">
+      <CuiButtonGroup>
+        <CuiButton appearance="primary">Left</CuiButton>
+        <CuiButton appearance="primary">Center</CuiButton>
+        <CuiButton appearance="primary">Right</CuiButton>
+      </CuiButtonGroup>
+
+      <CuiButtonGroup>
+        <CuiButton appearance="outline">Left</CuiButton>
+        <CuiButton appearance="outline">Center</CuiButton>
+        <CuiButton appearance="outline">Right</CuiButton>
+      </CuiButtonGroup>
+
+      <CuiButtonGroup>
+        <CuiButton appearance="subtle">
+          <CuiIcon slot="start" name="warning" />
+          Left
+        </CuiButton>
+        <CuiButton appearance="subtle">
+          <CuiIcon slot="start" name="warning" />
+          Center
+        </CuiButton>
+        <CuiButton appearance="subtle">
+          <CuiIcon slot="start" name="warning" />
+          Right
+        </CuiButton>
+      </CuiButtonGroup>
+
+      <CuiButtonGroup>
+        <CuiButton appearance="transparent">Left</CuiButton>
+        <CuiButton appearance="transparent">Center</CuiButton>
+        <CuiButton appearance="transparent">Right</CuiButton>
+      </CuiButtonGroup>
+
+      <CuiButtonGroup>
+        <CuiButton
+          href="https://fluent2.microsoft.design/components/web/react/button/code"
+          target="_blank"
+        >
+          Left
+        </CuiButton>
+        <CuiButton
+          href="https://fluent2.microsoft.design/components/web/react/button/code"
+          target="_blank"
+        >
+          Center
+        </CuiButton>
+        <CuiButton
+          href="https://fluent2.microsoft.design/components/web/react/button/code"
+          target="_blank"
+        >
+          Right
+        </CuiButton>
+      </CuiButtonGroup>
+
+      <CuiButtonGroup>
+        <CuiButton>
+          <CuiIcon name="warning" label="Left" />
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="warning" label="Center" />
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="warning" label="Right" />
+        </CuiButton>
+      </CuiButtonGroup>
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Menu
+
+Any member of a Button Group can contain a menu dropdown.
+
+<code-bubble>
+
+```html
+<cui-button-group>
+  <cui-button>Button</cui-button>
+  <cui-button>Button</cui-button>
+  <cui-menu>
+    <cui-button slot="trigger">
+      Dropdown
+      <cui-icon slot="end" name="chevron-down"></cui-icon>
+    </cui-button>
+    <cui-menu-item>Item 1</cui-menu-item>
+    <cui-menu-item>Item 2</cui-menu-item>
+    <cui-menu-item>Item 3</cui-menu-item>
+  </cui-menu>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup, CuiIcon, CuiMenu, CuiMenuItem } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup>
+      <CuiButton>Button</CuiButton>
+      <CuiButton>Button</CuiButton>
+      <CuiMenu>
+        <CuiButton slot="trigger">
+          Dropdown
+          <CuiIcon slot="end" name="chevron-down" />
+        </CuiButton>
+        <CuiMenuItem>Item 1</CuiMenuItem>
+        <CuiMenuItem>Item 2</CuiMenuItem>
+        <CuiMenuItem>Item 3</CuiMenuItem>
+      </CuiMenu>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Vertical
+
+Button Groups can be displayed vertically by setting the `vertical` attribute.
+
+<code-bubble>
+
+```html
+<cui-button-group vertical>
+  <cui-button>First</cui-button>
+  <cui-button>Inner</cui-button>
+  <cui-button>Inner</cui-button>
+  <cui-button>Last</cui-button>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup vertical>
+      <CuiButton>First</CuiButton>
+      <CuiButton>Inner</CuiButton>
+      <CuiButton>Inner</CuiButton>
+      <CuiButton>Last</CuiButton>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Split
+
+Button Groups can be displayed as a single button with sections by setting the `split` attribute.
+
+<code-bubble>
+
+```html
+<cui-button-group split>
+  <cui-button>First</cui-button>
+  <cui-button>Accept</cui-button>
+  <cui-menu>
+    <cui-button slot="trigger">
+      <cui-icon name="chevron-down" label="First" slot="start"></cui-icon>
+      Dropdown
+    </cui-button>
+    <cui-menu-item>Item 1</cui-menu-item>
+    <cui-menu-item>Item 2</cui-menu-item>
+    <cui-menu-item>Item 3</cui-menu-item>
+  </cui-menu>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup, CuiIcon, CuiMenu, CuiMenuItem } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup split>
+      <CuiButton>First</CuiButton>
+      <CuiButton>Accept</CuiButton>
+      <CuiMenu>
+        <CuiButton slot="trigger">
+          <CuiIcon name="chevron-down" label="First" slot="start"></CuiIcon>Dropdown
+        </CuiButton>
+        <CuiMenuItem>Item 1</CuiMenuItem>
+        <CuiMenuItem>Item 2</CuiMenuItem>
+        <CuiMenuItem>Item 3</CuiMenuItem>
+      </CuiMenu>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Select
+
+The select attribute can be used to create a button group that allows for single or multiple selections.
+
+<code-bubble>
+
+```html
+<style>
+  cui-button-group {
+    --button-pressed-bg-color: var(--button-active-bg-color);
+  }
+</style>
+<h4>Single Selection</h4>
+<cui-button-group select="single">
+  <cui-button>First</cui-button>
+  <cui-button>Inner</cui-button>
+  <cui-button>Last</cui-button>
+</cui-button-group>
+<h4>Multiple Selection</h4>
+<cui-button-group select="multiple">
+  <cui-button>First</cui-button>
+  <cui-button>Inner</cui-button>
+  <cui-button>Last</cui-button>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <h4>Single Selection</h4>
+      <CuiButtonGroup select="single">
+        <CuiButton>First</CuiButton>
+        <CuiButton>Inner</CuiButton>
+        <CuiButton>Last</CuiButton>
+      </CuiButtonGroup>
+
+      <h4>Multiple Selection</h4>
+      <CuiButtonGroup select="multiple">
+        <CuiButton>First</CuiButton>
+        <CuiButton>Inner</CuiButton>
+        <CuiButton>Last</CuiButton>
+      </CuiButtonGroup>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Toolbar
+
+Adding the toolbar attribute enhances button groups with keyboard navigation and the "toolbar" role.
+
+<code-bubble>
+
+```html
+<style>
+  cui-button-group {
+    --button-group-divider-height: 60%;
+    --button-pressed-bg-color: var(--button-active-bg-color);
+    --button-pressed-border: var(--button-pressed-bg-color) var(--default-border-size)
+      var(--default-border-style);
+    --divider-vertical-min-height: 20px;
+  }
+  cui-divider {
+    --divider-vertical-min-height: 20px;
+  }
+</style>
+<cui-button-group toolbar style="width: fit-content; --button-group-gap: 4px">
+  <cui-button-group split select="single">
+    <cui-button>
+      <cui-icon name="document-edit" label="Edit"></cui-icon>
+    </cui-button>
+    <cui-button><cui-icon name="save" label="Save"></cui-icon></cui-button>
+    <cui-button><cui-icon name="delete" label="Delete"></cui-icon></cui-button>
+  </cui-button-group>
+  <cui-divider orientation="vertical"></cui-divider>
+  <cui-button-group split select="multiple">
+    <cui-button>
+      <cui-icon name="cut-filled" label="Cut"></cui-icon>
+    </cui-button>
+    <cui-button>
+      <cui-icon name="copy-filled" label="Copy"></cui-icon>
+    </cui-button>
+    <cui-button>
+      <cui-icon name="paste-filled" label="Paste"></cui-icon>
+    </cui-button>
+  </cui-button-group>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup, CuiDivider, CuiIcon } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup
+      toolbar
+      style={{
+        width: 'fit-content',
+        '--button-group-gap': '4px',
+        '--button-group-divider-height': '60%',
+        '--button-group-divider-color': 'white',
+        '--button-pressed-bg-color': 'var(--button-active-bg-color)',
+        '--button-pressed-border':
+          'var(--button-pressed-bg-color) var(--default-border-size) var(--default-border-style)',
+      }}
+    >
+      <CuiButtonGroup split select="single">
+        <CuiButton>
+          <CuiIcon name="document-edit" label="Edit"></CuiIcon>
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="save" label="Save"></CuiIcon>
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="delete" label="Delete"></CuiIcon>
+        </CuiButton>
+      </CuiButtonGroup>
+      <CuiDivider
+        orientation="vertical"
+        style={{ '--divider-vertical-min-height': '20px' }}
+      ></CuiDivider>
+      <CuiButtonGroup split select="multiple">
+        <CuiButton>
+          <CuiIcon name="cut-filled" label="Cut"></CuiIcon>
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="copy-filled" label="Copy"></CuiIcon>
+        </CuiButton>
+        <CuiButton>
+          <CuiIcon name="paste-filled" label="Paste"></CuiIcon>
+        </CuiButton>
+      </CuiButtonGroup>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>
+
+### Overflow
+
+Button groups can be made responsive by wrapping them in a ButtonGroupOverflow component.
+
+<code-bubble>
+
+```html
+<cui-button-group>
+  <cui-button-group-overflow>
+    <cui-button-group>
+      <cui-button>Home</cui-button>
+      <cui-button>About</cui-button>
+      <cui-button>Contact</cui-button>
+    </cui-button-group>
+    <cui-button-group>
+      <cui-button>Account</cui-button>
+      <cui-button>Settings</cui-button>
+      <cui-button>Help</cui-button>
+    </cui-button-group>
+  </cui-button-group-overflow>
+</cui-button-group>
+```
+
+```jsx
+import { CuiButton, CuiButtonGroup, CuiButtonGroupOverflow } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiButtonGroup>
+      <CuiButtonGroupOverflow>
+        <CuiButtonGroup>
+          <CuiButton>Home</CuiButton>
+          <CuiButton>About</CuiButton>
+          <CuiButton>Contact</CuiButton>
+        </CuiButtonGroup>
+        <CuiButtonGroup>
+          <CuiButton>Account</CuiButton>
+          <CuiButton>Settings</CuiButton>
+          <CuiButton>Help</CuiButton>
+        </CuiButtonGroup>
+      </CuiButtonGroupOverflow>
+    </CuiButtonGroup>
+  );
+};
+```
+
+</code-bubble>

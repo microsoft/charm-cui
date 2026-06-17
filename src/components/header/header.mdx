@@ -1,0 +1,287 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-header>
+  <cui-button slot="title" appearance="transparent">
+    <span class="font-base400">C+E Design System</span>
+  </cui-button>
+  <cui-search-box slot="search" hide-label placeholder="Search input"></cui-search-box>
+  <cui-button slot="overflow-actions" appearance="subtle" shape="round" size="large" icon-only>
+    <cui-icon name="bookmark"></cui-icon>
+    <span class="visually-hidden">Bookmark</span>
+  </cui-button>
+  <cui-button slot="overflow-actions" appearance="subtle" shape="round" size="large" icon-only>
+    <cui-icon name="comment"></cui-icon>
+    <span class="visually-hidden">Comment</span>
+  </cui-button>
+  <cui-button slot="overflow-actions" appearance="subtle" shape="round" size="large" icon-only>
+    <cui-icon name="history"></cui-icon>
+    <span class="visually-hidden">History</span>
+  </cui-button>
+  <cui-pop-over slot="actions-end" fixed-placement>
+    <cui-button
+      slot="anchor"
+      id="profile-toggle"
+      appearance="subtle"
+      shape="rounded"
+      size="large"
+      icon-only
+    >
+      <cui-avatar size="28">
+        <img
+          slot="image"
+          crossorigin="anonymous"
+          src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+          alt="Kevin Sturgis"
+        />
+      </cui-avatar>
+    </cui-button>
+    <cui-persona>
+      <cui-avatar size="28">
+        <img
+          slot="image"
+          crossorigin="anonymous"
+          src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+          alt="Kevin Sturgis"
+        />
+      </cui-avatar>
+      <div slot="primary">Kevin Sturgis</div>
+      <div slot="secondary">Available</div>
+    </cui-persona>
+    <cui-divider class="my-xl"></cui-divider>
+    <div class="d-flex flex-column align-start">
+      <cui-button href="javascript:;" appearance="link">Your profile</cui-button>
+      <cui-button href="javascript:;" appearance="link">View account</cui-button>
+      <cui-button href="javascript:;" appearance="link">Sign Out</cui-button>
+    </div>
+  </cui-pop-over>
+</cui-header>
+```
+
+```jsx
+import {
+  CuiAvatar,
+  CuiButton,
+  CuiDivider,
+  CuiHeader,
+  CuiIcon,
+  CuiPersona,
+  CuiPopOver,
+  CuiSearchBox,
+} from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiHeader>
+      <CuiButton slot="title" appearance="transparent">
+        <span className="font-base400">C+E Design System</span>
+      </CuiButton>
+      <CuiSearchBox slot="search" hideLabel placeholder="Search input" />
+      <CuiButton slot="overflow-actions" appearance="subtle" shape="round" size="large" iconOnly>
+        <CuiIcon name="bookmark" />
+        <span className="visually-hidden">Bookmark</span>
+      </CuiButton>
+      <CuiButton slot="overflow-actions" appearance="subtle" shape="round" size="large" iconOnly>
+        <CuiIcon name="comment" />
+        <span className="visually-hidden">Comment</span>
+      </CuiButton>
+      <CuiButton slot="overflow-actions" appearance="subtle" shape="round" size="large" iconOnly>
+        <CuiIcon name="history" />
+        <span className="visually-hidden">History</span>
+      </CuiButton>
+      <CuiPopOver slot="actions-end" fixed-placement>
+        <CuiButton
+          slot="anchor"
+          id="profile-toggle"
+          appearance="subtle"
+          shape="rounded"
+          size="large"
+          iconOnly
+        >
+          <CuiAvatar size="24">
+            <img
+              slot="image"
+              crossOrigin="anonymous"
+              src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+              alt="Kevin Sturgis"
+            />
+          </CuiAvatar>
+        </CuiButton>
+        <CuiPersona>
+          <CuiAvatar size="28">
+            <img
+              slot="image"
+              crossOrigin="anonymous"
+              src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+              alt="Kevin Sturgis"
+            />
+          </CuiAvatar>
+          <div slot="primary">Kevin Sturgis</div>
+          <div slot="secondary">Available</div>
+        </CuiPersona>
+        <CuiDivider className="my-xl" />
+        <div className="d-flex flex-column align-start">
+          <CuiButton href="javascript:;" appearance="link">
+            Your profile
+          </CuiButton>
+          <CuiButton href="javascript:;" appearance="link">
+            View account
+          </CuiButton>
+          <CuiButton href="javascript:;" appearance="link">
+            Sign Out
+          </CuiButton>
+        </div>
+      </CuiPopOver>
+    </CuiHeader>
+  );
+};
+```
+
+</code-bubble>
+
+### No Navigation
+
+The header component offers the flexibility to hide its navigation control when not required by your application's design pattern. To remove the navigation element, simply apply the `hide-navigation` attribute to the header component.
+
+<code-bubble>
+
+```html
+<cui-header hide-navigation>
+  <cui-button slot="title" appearance="transparent">
+    <span class="font-base400">C+E Design System</span>
+  </cui-button>
+  <cui-search-box slot="search" hide-label placeholder="Search input"></cui-search-box>
+  <cui-button slot="overflow-actions" appearance="subtle" shape="round" size="large" icon-only>
+    <cui-icon name="bookmark"></cui-icon>
+    <span class="visually-hidden">Bookmark</span>
+  </cui-button>
+  <cui-button slot="overflow-actions" appearance="subtle" shape="round" size="large" icon-only>
+    <cui-icon name="comment"></cui-icon>
+    <span class="visually-hidden">Comment</span>
+  </cui-button>
+  <cui-button slot="overflow-actions" appearance="subtle" shape="round" size="large" icon-only>
+    <cui-icon name="history"></cui-icon>
+    <span class="visually-hidden">History</span>
+  </cui-button>
+  <cui-pop-over slot="actions-end" fixed-placement>
+    <cui-button
+      slot="anchor"
+      id="profile-toggle"
+      appearance="subtle"
+      shape="rounded"
+      size="large"
+      icon-only
+    >
+      <cui-avatar size="28">
+        <img
+          slot="image"
+          crossorigin="anonymous"
+          src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+          alt="Kevin Sturgis"
+        />
+      </cui-avatar>
+    </cui-button>
+    <cui-persona>
+      <cui-avatar size="28">
+        <img
+          slot="image"
+          crossorigin="anonymous"
+          src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+          alt="Kevin Sturgis"
+        />
+      </cui-avatar>
+      <div slot="primary">Kevin Sturgis</div>
+      <div slot="secondary">Available</div>
+    </cui-persona>
+    <cui-divider class="my-xl"></cui-divider>
+    <div class="d-flex flex-column align-start">
+      <cui-button href="javascript:;" appearance="link">Your profile</cui-button>
+      <cui-button href="javascript:;" appearance="link">View account</cui-button>
+      <cui-button href="javascript:;" appearance="link">Sign Out</cui-button>
+    </div>
+  </cui-pop-over>
+</cui-header>
+```
+
+```jsx
+import {
+  CuiAvatar,
+  CuiButton,
+  CuiDivider,
+  CuiHeader,
+  CuiIcon,
+  CuiPersona,
+  CuiPopOver,
+  CuiSearchBox,
+} from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiHeader hideNavigation>
+      <CuiButton slot="title" appearance="transparent">
+        <span className="font-base400">C+E Design System</span>
+      </CuiButton>
+      <CuiSearchBox slot="search" hideLabel placeholder="Search input" />
+      <CuiButton slot="overflow-actions" appearance="subtle" shape="round" size="large" iconOnly>
+        <CuiIcon name="bookmark" />
+        <span className="visually-hidden">Bookmark</span>
+      </CuiButton>
+      <CuiButton slot="overflow-actions" appearance="subtle" shape="round" size="large" iconOnly>
+        <CuiIcon name="comment" />
+        <span className="visually-hidden">Comment</span>
+      </CuiButton>
+      <CuiButton slot="overflow-actions" appearance="subtle" shape="round" size="large" iconOnly>
+        <CuiIcon name="history" />
+        <span className="visually-hidden">History</span>
+      </CuiButton>
+      <CuiPopOver slot="actions-end" fixed-placement>
+        <CuiButton
+          slot="anchor"
+          id="profile-toggle"
+          appearance="subtle"
+          shape="rounded"
+          size="large"
+          iconOnly
+        >
+          <CuiAvatar size="24">
+            <img
+              slot="image"
+              crossOrigin="anonymous"
+              src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+              alt="Kevin Sturgis"
+            />
+          </CuiAvatar>
+        </CuiButton>
+        <CuiPersona>
+          <CuiAvatar size="28">
+            <img
+              slot="image"
+              crossOrigin="anonymous"
+              src="https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-react-assets/persona-male.png"
+              alt="Kevin Sturgis"
+            />
+          </CuiAvatar>
+          <div slot="primary">Kevin Sturgis</div>
+          <div slot="secondary">Available</div>
+        </CuiPersona>
+        <CuiDivider className="my-xl" />
+        <div className="d-flex flex-column align-start">
+          <CuiButton href="javascript:;" appearance="link">
+            Your profile
+          </CuiButton>
+          <CuiButton href="javascript:;" appearance="link">
+            View account
+          </CuiButton>
+          <CuiButton href="javascript:;" appearance="link">
+            Sign Out
+          </CuiButton>
+        </div>
+      </CuiPopOver>
+    </CuiHeader>
+  );
+};
+```
+
+</code-bubble>

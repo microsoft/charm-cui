@@ -1,0 +1,13 @@
+import { Fluent{{pascalCase name}} } from '@charm-ux/fui';
+import styles from './{{kebabCase name}}.styles.js';
+
+/**
+ * @tag cui-{{kebabCase name}}
+ * @since 1.0.0
+ * @status preview
+ **/
+export class Cui{{pascalCase name}} extends Fluent{{pascalCase name}} {
+  public static override styles = [...super.styles, styles];
+}
+
+export default Cui{{pascalCase name}};

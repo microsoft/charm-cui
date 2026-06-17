@@ -1,0 +1,335 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-tabs>
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+  <cui-tab>Tab Three</cui-tab>
+  <cui-tab-panel>Panel One</cui-tab-panel>
+  <cui-tab-panel>Panel Two</cui-tab-panel>
+  <cui-tab-panel>Panel Three</cui-tab-panel>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab, CuiTabPanel } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs>
+      <CuiTab>Tab One</CuiTab>
+      <CuiTab>Tab Two</CuiTab>
+      <CuiTab>Tab Three</CuiTab>
+      <CuiTabPanel>Panel One</CuiTabPanel>
+      <CuiTabPanel>Panel Two</CuiTabPanel>
+      <CuiTabPanel>Panel Three</CuiTabPanel>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>
+
+### Initial selection
+
+The initial selection can be set with the `active-id` (or `activeId` in React) attribute on the Tabs component.
+
+<code-bubble>
+
+```html
+<cui-tabs active-id="2">
+  <cui-tab id="1">Tab One</cui-tab>
+  <cui-tab id="2">Tab Two</cui-tab>
+  <cui-tab id="3">Tab Three</cui-tab>
+  <cui-tab-panel>Panel One</cui-tab-panel>
+  <cui-tab-panel>Panel Two</cui-tab-panel>
+  <cui-tab-panel>Panel Three</cui-tab-panel>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab, CuiTabPanel } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs activeId="2">
+      <CuiTab id="1">Tab One</CuiTab>
+      <CuiTab id="2">Tab Two</CuiTab>
+      <CuiTab id="3">Tab Three</CuiTab>
+      <CuiTabPanel>Panel One</CuiTabPanel>
+      <CuiTabPanel>Panel Two</CuiTabPanel>
+      <CuiTabPanel>Panel Three</CuiTabPanel>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>
+
+### Vertical
+
+Tabs can be orientated vertically with the `layout` attribute of `vertical`. The default is `horizontal` as shown in other examples.
+
+<code-bubble>
+
+```html
+<cui-tabs layout="vertical">
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+  <cui-tab>Tab Three</cui-tab>
+  <cui-tab-panel>Panel One</cui-tab-panel>
+  <cui-tab-panel>Panel Two</cui-tab-panel>
+  <cui-tab-panel>Panel Three</cui-tab-panel>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab, CuiTabPanel } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs layout="vertical">
+      <CuiTab>Tab One</CuiTab>
+      <CuiTab>Tab Two</CuiTab>
+      <CuiTab>Tab Three</CuiTab>
+      <CuiTabPanel>Panel One</CuiTabPanel>
+      <CuiTabPanel>Panel Two</CuiTabPanel>
+      <CuiTabPanel>Panel Three</CuiTabPanel>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+The `appearance` of Tabs can be `subtle` or `transparent` with the default being `transparent`.
+
+<code-bubble>
+
+```html
+<cui-tabs appearance="subtle">
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+  <cui-tab-panel>Panel One</cui-tab-panel>
+  <cui-tab-panel>Panel Two</cui-tab-panel>
+</cui-tabs>
+<br />
+<cui-tabs appearance="transparent">
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+  <cui-tab-panel>Panel One</cui-tab-panel>
+  <cui-tab-panel>Panel Two</cui-tab-panel>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab, CuiTabPanel } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiTabs appearance="subtle">
+        <CuiTab>Tab One</CuiTab>
+        <CuiTab>Tab Two</CuiTab>
+        <CuiTabPanel>Panel One</CuiTabPanel>
+        <CuiTabPanel>Panel Two</CuiTabPanel>
+      </CuiTabs>
+      <br />
+      <CuiTabs appearance="transparent">
+        <CuiTab>Tab One</CuiTab>
+        <CuiTab>Tab Two</CuiTab>
+        <CuiTabPanel>Panel One</CuiTabPanel>
+        <CuiTabPanel>Panel Two</CuiTabPanel>
+      </CuiTabs>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+Tabs can be disabled with the `disabled` attribute on the Tab component.
+
+<code-bubble>
+
+```html
+<cui-tabs>
+  <cui-tab disabled>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs>
+      <CuiTab disabled>Tab One</CuiTab>
+      <CuiTab>Tab Two</CuiTab>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+Tab sizes can be changed with the `size` attribute, with `medium` as the default.
+
+<code-bubble>
+
+```html
+<cui-tabs size="small">
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+</cui-tabs>
+<br />
+<cui-tabs size="medium">
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+</cui-tabs>
+<br />
+<cui-tabs size="large">
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiTabs size="small">
+        <CuiTab>Tab One</CuiTab>
+        <CuiTab>Tab Two</CuiTab>
+      </CuiTabs>
+      <br />
+      <CuiTabs size="medium">
+        <CuiTab>Tab One</CuiTab>
+        <CuiTab>Tab Two</CuiTab>
+      </CuiTabs>
+      <br />
+      <CuiTabs size="large">
+        <CuiTab>Tab One</CuiTab>
+        <CuiTab>Tab Two</CuiTab>
+      </CuiTabs>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### With Icon
+
+A tab has a `start` slot to display an icon before the tab content.
+
+<code-bubble>
+
+```html
+<cui-tabs>
+  <cui-tab>
+    <cui-icon slot="start" name="star-filled"></cui-icon>
+    Tab One
+  </cui-tab>
+  <cui-tab>
+    Tab Two
+    <cui-icon slot="start" name="star-filled"></cui-icon>
+  </cui-tab>
+</cui-tabs>
+```
+
+```jsx
+import { CuiIcon, CuiTabs, CuiTab } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs>
+      <CuiTab>
+        Tab One
+        <CuiIcon slot="start" name="star-filled" />
+      </CuiTab>
+      <CuiTab>
+        Tab Two
+        <CuiIcon slot="start" name="star-filled" />
+      </CuiTab>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>
+
+### Icon Only
+
+A tab can have the `start` slot filled with an icon and no additional content.
+
+<code-bubble>
+
+```html
+<cui-tabs>
+  <cui-tab>
+    <cui-icon slot="start" name="star-filled" label="tab one"></cui-icon>
+  </cui-tab>
+  <cui-tab>
+    <cui-icon slot="start" name="star-filled" label="tab two"></cui-icon>
+  </cui-tab>
+</cui-tabs>
+```
+
+```jsx
+import { CuiIcon, CuiTabs, CuiTab } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs>
+      <CuiTab>
+        <CuiIcon slot="start" name="star-filled" label="tab one" />
+      </CuiTab>
+      <CuiTab>
+        <CuiIcon slot="start" name="star-filled" label="tab two" />
+      </CuiTab>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>
+
+### Disable Animation
+
+The animation of the active indicator can be disabled with `disable-animation`.
+
+<code-bubble>
+
+```html
+<cui-tabs disable-animation>
+  <cui-tab>Tab One</cui-tab>
+  <cui-tab>Tab Two</cui-tab>
+</cui-tabs>
+```
+
+```jsx
+import { CuiTabs, CuiTab } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiTabs disableAnimation>
+      <CuiTab>Tab One</CuiTab>
+      <CuiTab>Tab Two</CuiTab>
+    </CuiTabs>
+  );
+};
+```
+
+</code-bubble>

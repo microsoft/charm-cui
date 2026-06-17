@@ -1,0 +1,79 @@
+# CDN Installation
+
+## Install from CDN with lazy loader (recommended)
+
+> **Note:** The CDN option is available for using the web components directly. For React components or to install web components via npm, [install the package](/docs/docs-getting-started-installation--docs).
+
+Use the CDN for quick prototyping, testing, or production deployments without a build step. The CDN lazy loader automatically loads only the components you use—no need to import components individually.
+
+You'll need to include both the component library and the theme package:
+
+### Latest version (auto-updating)
+
+```html
+<!-- Theme stylesheet -->
+<link
+  rel="stylesheet"
+  href="https://coherence-ftekb0dcfpcjb3gv.b02.azurefd.net/cdn/latest/themes/cui/theme.css"
+/>
+<!-- Lazy loaded component package -->
+<script
+  type="module"
+  src="https://coherence-ftekb0dcfpcjb3gv.b02.azurefd.net/cdn/latest/lazy-loader.js"
+></script>
+```
+
+### Specific version (recommended for production)
+
+For production environments, we recommend pinning to a specific version to ensure stability:
+
+```html
+<!-- Theme stylesheet -->
+<link
+  rel="stylesheet"
+  href="https://coherence-ftekb0dcfpcjb3gv.b02.azurefd.net/cdn/0.0.1-alpha.61/themes/cui/theme.css"
+/>
+<!-- Lazy loaded component package -->
+<script
+  type="module"
+  src="https://coherence-ftekb0dcfpcjb3gv.b02.azurefd.net/cdn/0.0.1-alpha.61/lazy-loader.js"
+></script>
+```
+
+Replace `0.0.1-alpha.61` with your desired version number.
+
+## Install components directly (advanced)
+
+For advanced use cases where you need more control over component loading, you can load the components directly.
+
+```html
+<!--button component -->
+<script
+  type="module"
+  src="https://coherence-ftekb0dcfpcjb3gv.b02.azurefd.net/cdn/0.0.1-alpha.61/components/button/index.js"
+></script>
+```
+
+> For full package installation via npm, Azure registry setup, and starter templates, see the [installation guide](/docs/docs-getting-started-installation--docs).
+
+## Use the components
+
+Place the web component tags directly in your HTML. For example, to use the button component:
+
+```html
+<cui-button>My button</cui-button>
+```
+
+Review the individual component docs for available attributes, properties, and features.
+
+## Reduced FOUC (Flash of Unstyled Content)
+
+If you're using the lazy loader, you can add the following CSS to reduce FOUC while components load:
+
+```html
+<style>
+  body:not(.wc-loaded) {
+    opacity: 0;
+  }
+</style>
+```

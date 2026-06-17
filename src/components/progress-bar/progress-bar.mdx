@@ -1,0 +1,245 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-progress-bar value="70" label="Upload Progress"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiProgressBar value="70" label="Upload Progress" />;
+};
+```
+
+</code-bubble>
+
+### Color
+
+Progress Bar has preset color options, `brand`, `error`, `warning`, and `success`, which define it's color theme.
+
+<code-bubble>
+
+```html
+<cui-progress-bar color="brand" value="70" label="Upload Progress"></cui-progress-bar>
+<br />
+<cui-progress-bar color="error" value="70" label="Upload Progress"></cui-progress-bar>
+<br />
+<cui-progress-bar color="warning" value="70" label="Upload Progress"></cui-progress-bar>
+<br />
+<cui-progress-bar color="success" value="70" label="Upload Progress"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiProgressBar color="brand" value="70" label="Upload Progress" />
+    <br/>
+    <CuiProgressBar color="error" value="70" label="Upload Progress" />
+    <br/>
+    <CuiProgressBar color="warning" value="70" label="Upload Progress" />
+    <br/>
+    <CuiProgressBar color="success" value="70" label="Upload Progress" />
+  );
+};
+```
+
+</code-bubble>
+
+### Indeterminate
+
+Progress Bar can be set to an indeterminate animated Progress Bar to show that a process is being executed.
+
+<code-bubble>
+
+```html
+<cui-progress-bar indeterminate label="Indeterminate Progress"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiProgressBar indeterminate label="Indeterminate Progress" />;
+};
+```
+
+</code-bubble>
+
+### Max
+
+With `max` you can set a maximum value for the Progress Bar to show totals or other values. This defaults to 100 for percentage based Progress Bar values.
+
+<code-bubble>
+
+```html
+<cui-progress-bar max="42" value="70" label="Upload Progress"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiProgressBar max="42" value="70" label="Upload Progress" />;
+};
+```
+
+</code-bubble>
+
+### Shape
+
+Progress Bar's corner shape can be changed with the `shape` attribute, either `rounded` or `square`. The default is `rounded`.
+
+<code-bubble>
+
+```html
+<cui-progress-bar shape="square" value="70" label="Upload Progress"></cui-progress-bar>
+<br />
+<cui-progress-bar shape="rounded" value="70" label="Upload Progress"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiProgressBar shape="square" value="70" label="Upload Progress"/>
+    <br/>
+    <CuiProgressBar shape="rounded" value="70" label="Upload Progress"/>
+  );
+};
+```
+
+</code-bubble>
+
+### Thickness
+
+With the `thickness` attribute the size of the Progress Bar can be changed, with options being `medium` the default, or `large`.
+
+<code-bubble>
+
+```html
+<cui-progress-bar thickness="large" value="70" label="Upload Progress"></cui-progress-bar>
+<br />
+<cui-progress-bar thickness="medium" value="70" label="Upload Progress"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiProgressBar thickness="large" value="70" label="Upload Progress"/>
+    <br/>
+    <CuiProgressBar thickness="medium" value="70" label="Upload Progress"/>
+  );
+};
+```
+
+</code-bubble>
+
+### Label
+
+The `label` attribute can be used to set a custom label. When `label` is provided it will override the default slot.
+
+<code-bubble>
+
+```html
+<cui-progress-bar label="Progress Bar" value="70"></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiProgressBar label="Progress Bar" value="70" />;
+};
+```
+
+</code-bubble>
+
+### Default Slot
+
+Items slotted to the default slot will take the place of the label, but will be overridden if `label` is provided. The default slot can be used to pass an icon ato the label as well.
+
+<code-bubble>
+
+```html
+<cui-progress-bar value="70" label="Upload Progress">
+  <cui-icon name="warning" icon=""></cui-icon>
+  Error Progress Bar
+</cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiProgressBar value="70" label="Upload Progress">
+      <cui-icon name="warning"></cui-icon> Error Progress Bar
+    </CuiProgressBar>
+  );
+};
+```
+
+</code-bubble>
+
+### Hide Label
+
+With the `hide-label` attribute the label and help text can be hidden.
+
+<code-bubble>
+
+```html
+<cui-progress-bar
+  help-text="Help Text"
+  label="Progress Bar"
+  hide-label
+  value="50"
+></cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiProgressBar help-text="Help Text" label="Progress Bar" hide-label value="50" />;
+};
+```
+
+</code-bubble>
+
+### Help Text
+
+Progress Bar supports extra helper text with the `help-text` attribute or the `help-text` slot. This help text will be placed below the Progress Bar. Any item slotted to the `help-text` slot will override the `help-text` attribute.
+
+<code-bubble>
+
+```html
+<cui-progress-bar help-text="Help Text" value="70" label="Upload Progress"></cui-progress-bar>
+<br />
+<cui-progress-bar value="70" label="Upload Progress">
+  <span slot="help-text">Help Text</span>
+</cui-progress-bar>
+```
+
+```jsx
+import { CuiProgressBar } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiProgressBar help-text="Help Text" value="70" label="Upload Progress"/>
+    <br/>
+    <CuiProgressBar value="70" label="Upload Progress">
+      <span slot="help-text">Help Text</span>
+    </CuiProgressBar>
+  );
+};
+```
+
+</code-bubble>

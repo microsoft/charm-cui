@@ -1,0 +1,620 @@
+### Combobox
+
+Combobox combines a text field with a dropdown list, allowing users to select from a list of options or optionally enter a custom value.
+
+<code-bubble>
+
+```html
+<cui-combobox label="Default" placeholder="Choose an option">
+  <cui-combobox-option>Apple</cui-combobox-option>
+  <cui-combobox-option>Banana</cui-combobox-option>
+  <cui-combobox-option>Orange</cui-combobox-option>
+  <cui-combobox-option>Strawberry</cui-combobox-option>
+</cui-combobox>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCombobox label="Default" placeholder="Choose an option">
+      <CuiComboboxOption>Apple</CuiComboboxOption>
+      <CuiComboboxOption>Banana</CuiComboboxOption>
+      <CuiComboboxOption>Orange</CuiComboboxOption>
+      <CuiComboboxOption>Strawberry</CuiComboboxOption>
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+A Combobox can have different appearances. The colors adjacent to the Combobox should have a sufficient contrast. Particularly, the color of Combobox with filled darker and lighter styles needs to provide greater than 3 to 1 contrast ratio against the immediate surrounding color to pass accessibility requirements.
+
+<code-bubble>
+
+```html
+<style>
+  .bg {
+    background-color: var(--neutral-background-inverted);
+    padding: 10px;
+  }
+</style>
+<cui-combobox appearance="outline" label="Outline" placeholder="Pick a color">
+  <cui-combobox-option>Red</cui-combobox-option>
+  <cui-combobox-option>Blue</cui-combobox-option>
+  <cui-combobox-option>Green</cui-combobox-option>
+</cui-combobox>
+<br />
+<br />
+<cui-combobox appearance="underline" label="Underline" placeholder="Select team">
+  <cui-combobox-option>Frontend</cui-combobox-option>
+  <cui-combobox-option>Backend</cui-combobox-option>
+  <cui-combobox-option>Design</cui-combobox-option>
+</cui-combobox>
+<br />
+<br />
+<div class="bg">
+  <cui-combobox appearance="filled-lighter" label="Filled lighter" placeholder="Choose difficulty">
+    <cui-combobox-option>Easy</cui-combobox-option>
+    <cui-combobox-option>Medium</cui-combobox-option>
+    <cui-combobox-option>Hard</cui-combobox-option>
+  </cui-combobox>
+</div>
+<div class="bg">
+  <cui-combobox appearance="filled-darker" label="Filled darker" placeholder="Select priority">
+    <cui-combobox-option>Low</cui-combobox-option>
+    <cui-combobox-option>Medium</cui-combobox-option>
+    <cui-combobox-option>High</cui-combobox-option>
+  </cui-combobox>
+</div>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+const styles = `
+  .bg {
+    background-color: var(--neutral-background-inverted);
+    padding: 10px;
+  }
+`;
+
+export default () => {
+  return (
+    <>
+      <style>{styles}</style>
+      <CuiCombobox appearance="outline" label="Outline" placeholder="Pick a color">
+        <CuiComboboxOption>Red</CuiComboboxOption>
+        <CuiComboboxOption>Blue</CuiComboboxOption>
+        <CuiComboboxOption>Green</CuiComboboxOption>
+      </CuiCombobox>
+      <br />
+      <br />
+      <CuiCombobox appearance="underline" label="Underline" placeholder="Select team">
+        <CuiComboboxOption>Frontend</CuiComboboxOption>
+        <CuiComboboxOption>Backend</CuiComboboxOption>
+        <CuiComboboxOption>Design</CuiComboboxOption>
+      </CuiCombobox>
+      <br />
+      <br />
+      <div className="bg">
+        <CuiCombobox
+          appearance="filled-lighter"
+          label="Filled lighter"
+          placeholder="Choose difficulty"
+        >
+          <CuiComboboxOption>Easy</CuiComboboxOption>
+          <CuiComboboxOption>Medium</CuiComboboxOption>
+          <CuiComboboxOption>Hard</CuiComboboxOption>
+        </CuiCombobox>
+      </div>
+      <div className="bg">
+        <CuiCombobox appearance="filled-darker" label="Filled darker" placeholder="Select priority">
+          <CuiComboboxOption>Low</CuiComboboxOption>
+          <CuiComboboxOption>Medium</CuiComboboxOption>
+          <CuiComboboxOption>High</CuiComboboxOption>
+        </CuiCombobox>
+      </div>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+A Combobox can have different sizes.
+
+<code-bubble>
+
+```html
+<cui-combobox size="small" label="Small" placeholder="Pick an animal">
+  <cui-combobox-option>Dog</cui-combobox-option>
+  <cui-combobox-option>Cat</cui-combobox-option>
+  <cui-combobox-option>Bird</cui-combobox-option>
+</cui-combobox>
+<br />
+<br />
+<cui-combobox size="medium" label="Medium" placeholder="Select country">
+  <cui-combobox-option value="usa">United States</cui-combobox-option>
+  <cui-combobox-option>Canada</cui-combobox-option>
+  <cui-combobox-option>Mexico</cui-combobox-option>
+</cui-combobox>
+<br />
+<br />
+<cui-combobox size="large" label="Large" placeholder="Choose language">
+  <cui-combobox-option value="javascript">JavaScript</cui-combobox-option>
+  <cui-combobox-option value="python">Python</cui-combobox-option>
+  <cui-combobox-option value="rust">Rust</cui-combobox-option>
+  <cui-combobox-option value="typescript">TypeScript</cui-combobox-option>
+</cui-combobox>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiCombobox size="small" label="Small" placeholder="Pick an animal">
+        <CuiComboboxOption>Dog</CuiComboboxOption>
+        <CuiComboboxOption>Cat</CuiComboboxOption>
+        <CuiComboboxOption>Bird</CuiComboboxOption>
+      </CuiCombobox>
+      <br />
+      <br />
+      <CuiCombobox size="medium" label="Medium" placeholder="Select country">
+        <CuiComboboxOption value="usa">United States</CuiComboboxOption>
+        <CuiComboboxOption>Canada</CuiComboboxOption>
+        <CuiComboboxOption>Mexico</CuiComboboxOption>
+      </CuiCombobox>
+      <br />
+      <br />
+      <CuiCombobox size="large" label="Large" placeholder="Choose language">
+        <CuiComboboxOption value="javascript">JavaScript</CuiComboboxOption>
+        <CuiComboboxOption value="python">Python</CuiComboboxOption>
+        <CuiComboboxOption value="rust">Rust</CuiComboboxOption>
+        <CuiComboboxOption value="typescript">TypeScript</CuiComboboxOption>
+      </CuiCombobox>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Disabled
+
+A Combobox can be `disabled`.
+
+<code-bubble>
+
+```html
+<cui-combobox label="Disabled" disabled placeholder="Choose an option">
+  <cui-combobox-option value="option-1">Option 1</cui-combobox-option>
+  <cui-combobox-option value="option-2">Option 2</cui-combobox-option>
+</cui-combobox>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCombobox label="Disabled" disabled placeholder="Choose an option">
+      <CuiComboboxOption value="option-1">Option 1</CuiComboboxOption>
+      <CuiComboboxOption value="option-2">Option 2</CuiComboboxOption>
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>
+
+### Clearable
+
+A Combobox can have a clearable button to clear the current selection.
+
+<code-bubble>
+
+```html
+<cui-combobox label="Clearable" clearable placeholder="Select a genre" value="action">
+  <cui-combobox-option value="action">Action</cui-combobox-option>
+  <cui-combobox-option value="comedy">Comedy</cui-combobox-option>
+  <cui-combobox-option value="drama">Drama</cui-combobox-option>
+</cui-combobox>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCombobox label="Clearable" clearable placeholder="Select a genre" value="action">
+      <CuiComboboxOption value="action">Action</CuiComboboxOption>
+      <CuiComboboxOption value="comedy">Comedy</CuiComboboxOption>
+      <CuiComboboxOption value="drama">Drama</CuiComboboxOption>
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>
+
+### Freeform
+
+A Combobox with `freeform` enabled allows users to enter their own value in addition to selecting from available options.
+
+<code-bubble>
+
+```html
+<cui-combobox label="Freeform" freeform placeholder="Type a city name or select from list">
+  <cui-combobox-option value="paris">Paris</cui-combobox-option>
+  <cui-combobox-option value="london">London</cui-combobox-option>
+  <cui-combobox-option value="tokyo">Tokyo</cui-combobox-option>
+  <cui-combobox-option value="sydney">Sydney</cui-combobox-option>
+  <cui-combobox-option value="dubai">Dubai</cui-combobox-option>
+</cui-combobox>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCombobox label="Freeform" freeform placeholder="Type a city name or select from list">
+      <CuiComboboxOption value="paris">Paris</CuiComboboxOption>
+      <CuiComboboxOption value="london">London</CuiComboboxOption>
+      <CuiComboboxOption value="tokyo">Tokyo</CuiComboboxOption>
+      <CuiComboboxOption value="sydney">Sydney</CuiComboboxOption>
+      <CuiComboboxOption value="dubai">Dubai</CuiComboboxOption>
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>
+
+### Multiple Selection
+
+A Combobox with `multiple` enabled allows users to select multiple options.
+
+<code-bubble>
+
+```html
+<cui-combobox label="Multiple Selection" multiple class="multiple-demo">
+  <cui-combobox-option>HTML</cui-combobox-option>
+  <cui-combobox-option>CSS</cui-combobox-option>
+  <cui-combobox-option>JavaScript</cui-combobox-option>
+  <cui-combobox-option>React</cui-combobox-option>
+  <cui-combobox-option>TypeScript</cui-combobox-option>
+  <cui-combobox-option>Node.js</cui-combobox-option>
+</cui-combobox>
+<p>
+  Selected:
+  <span class="selected-values"></span>
+</p>
+<script>
+  const combobox = document.querySelector('.multiple-demo');
+  const selectedValuesSpan = combobox.parentElement.querySelector('.selected-values');
+
+  const updateSelectedValues = () => {
+    const values = combobox.selectedOptions?.join(', ');
+    selectedValuesSpan.textContent = values || '(none)';
+  };
+
+  combobox.addEventListener('change', updateSelectedValues);
+  updateSelectedValues();
+</script>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+import React from 'react';
+
+export default () => {
+  const [selectedValues, setSelectedValues] = React.useState('');
+
+  const handleChange = event => {
+    const combobox = event.target;
+    const values = combobox.selectedOptions?.join(', ') || '';
+    setSelectedValues(values);
+  };
+
+  return (
+    <>
+      <CuiCombobox label="Multiple Selection" multiple onChange={handleChange}>
+        <CuiComboboxOption>HTML</CuiComboboxOption>
+        <CuiComboboxOption>CSS</CuiComboboxOption>
+        <CuiComboboxOption>JavaScript</CuiComboboxOption>
+        <CuiComboboxOption>React</CuiComboboxOption>
+        <CuiComboboxOption>TypeScript</CuiComboboxOption>
+        <CuiComboboxOption>Node.js</CuiComboboxOption>
+      </CuiCombobox>
+      <p>Selected: {selectedValues || '(none)'}</p>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### List Size
+
+The `list-size` property controls how many options are visible in the dropdown before scrolling is required.
+
+<code-bubble>
+
+```html
+<cui-combobox label="Small List (3 visible)" list-size="3">
+  <cui-combobox-option value="apple">Apple</cui-combobox-option>
+  <cui-combobox-option value="banana">Banana</cui-combobox-option>
+  <cui-combobox-option value="orange">Orange</cui-combobox-option>
+  <cui-combobox-option value="strawberry">Strawberry</cui-combobox-option>
+  <cui-combobox-option value="blueberry">Blueberry</cui-combobox-option>
+  <cui-combobox-option value="mango">Mango</cui-combobox-option>
+</cui-combobox>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCombobox label="Small List (3 visible)" listSize={3}>
+      <CuiComboboxOption value="apple">Apple</CuiComboboxOption>
+      <CuiComboboxOption value="banana">Banana</CuiComboboxOption>
+      <CuiComboboxOption value="orange">Orange</CuiComboboxOption>
+      <CuiComboboxOption value="strawberry">Strawberry</CuiComboboxOption>
+      <CuiComboboxOption value="blueberry">Blueberry</CuiComboboxOption>
+      <CuiComboboxOption value="mango">Mango</CuiComboboxOption>
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>
+
+### Complex Options
+
+Options can contain complex content like personas with avatars, and be organized into groups by department or category.
+
+<code-bubble>
+
+```html
+<style>
+  [persona]::part(persona-base) {
+    padding-block: 5px;
+  }
+</style>
+<cui-combobox label="Select a Team Member" placeholder="Choose a person">
+  <cui-combobox-option-group label="Product">
+    <cui-combobox-option value="allan">
+      <cui-persona size="small">
+        <cui-avatar name="Allan Munger" size="24"></cui-avatar>
+        <span slot="primary">Allan Munger</span>
+        <span slot="secondary">Product Manager</span>
+      </cui-persona>
+    </cui-combobox-option>
+  </cui-combobox-option-group>
+  <cui-combobox-option-group label="Design">
+    <cui-combobox-option value="carla">
+      <cui-persona size="small">
+        <cui-avatar name="Carla Paulson" size="24"></cui-avatar>
+        <span slot="primary">Carla Paulson</span>
+        <span slot="secondary">Design Lead</span>
+      </cui-persona>
+    </cui-combobox-option>
+    <cui-combobox-option value="elvia">
+      <cui-persona size="small">
+        <cui-avatar name="Elvia Atkins" size="24"></cui-avatar>
+        <span slot="primary">Elvia Atkins</span>
+        <span slot="secondary">UX Researcher</span>
+      </cui-persona>
+    </cui-combobox-option>
+  </cui-combobox-option-group>
+  <cui-combobox-option-group label="Engineering">
+    <cui-combobox-option value="cecil">
+      <cui-persona size="small">
+        <cui-avatar name="Cecil Folk" size="24"></cui-avatar>
+        <span slot="primary">Cecil Folk</span>
+        <span slot="secondary">Software Engineer</span>
+      </cui-persona>
+    </cui-combobox-option>
+    <cui-combobox-option value="grady">
+      <cui-persona size="small">
+        <cui-avatar name="Grady Archie" size="24"></cui-avatar>
+        <span slot="primary">Grady Archie</span>
+        <span slot="secondary">QA Engineer</span>
+      </cui-persona>
+    </cui-combobox-option>
+  </cui-combobox-option-group>
+</cui-combobox>
+```
+
+```jsx
+import {
+  CuiCombobox,
+  CuiComboboxOption,
+  CuiComboboxOptionGroup,
+  CuiPersona,
+  CuiAvatar,
+} from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <CuiCombobox label="Select a Team Member" placeholder="Choose a person">
+      <CuiComboboxOptionGroup label="Product">
+        <CuiComboboxOption value="allan">
+          <CuiPersona size="small">
+            <CuiAvatar name="Allan Munger" size={24} />
+            <span slot="primary">Allan Munger</span>
+            <span slot="secondary">Product Manager</span>
+          </CuiPersona>
+        </CuiComboboxOption>
+      </CuiComboboxOptionGroup>
+      <CuiComboboxOptionGroup label="Design">
+        <CuiComboboxOption value="carla">
+          <CuiPersona size="small">
+            <CuiAvatar name="Carla Paulson" size={24} />
+            <span slot="primary">Carla Paulson</span>
+            <span slot="secondary">Design Lead</span>
+          </CuiPersona>
+        </CuiComboboxOption>
+        <CuiComboboxOption value="elvia">
+          <CuiPersona size="small">
+            <CuiAvatar name="Elvia Atkins" size={24} />
+            <span slot="primary">Elvia Atkins</span>
+            <span slot="secondary">UX Researcher</span>
+          </CuiPersona>
+        </CuiComboboxOption>
+      </CuiComboboxOptionGroup>
+      <CuiComboboxOptionGroup label="Engineering">
+        <CuiComboboxOption value="cecil">
+          <CuiPersona size="small">
+            <CuiAvatar name="Cecil Folk" size={24} />
+            <span slot="primary">Cecil Folk</span>
+            <span slot="secondary">Software Engineer</span>
+          </CuiPersona>
+        </CuiComboboxOption>
+        <CuiComboboxOption value="grady">
+          <CuiPersona size="small">
+            <CuiAvatar name="Grady Archie" size={24} />
+            <span slot="primary">Grady Archie</span>
+            <span slot="secondary">QA Engineer</span>
+          </CuiPersona>
+        </CuiComboboxOption>
+      </CuiComboboxOptionGroup>
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>
+
+### Filtering
+
+A Combobox can filter options based on user input. The component emits a `filter` event with the current search text, allowing you to dynamically show or hide options.
+
+<code-bubble>
+
+```html
+<cui-combobox class="filter-demo" label="Best pet" placeholder="Select an animal">
+  <cui-combobox-option>Alligator</cui-combobox-option>
+  <cui-combobox-option>Bee</cui-combobox-option>
+  <cui-combobox-option>Bird</cui-combobox-option>
+  <cui-combobox-option disabled>Cheetah</cui-combobox-option>
+  <cui-combobox-option>Dog</cui-combobox-option>
+  <cui-combobox-option>Dolphin</cui-combobox-option>
+  <cui-combobox-option>Ferret</cui-combobox-option>
+  <cui-combobox-option>Firefly</cui-combobox-option>
+  <cui-combobox-option>Fish</cui-combobox-option>
+  <cui-combobox-option>Goat</cui-combobox-option>
+  <cui-combobox-option>Horse</cui-combobox-option>
+  <cui-combobox-option>Lion</cui-combobox-option>
+</cui-combobox>
+<script>
+  {
+    const combobox = document.querySelector('.filter-demo');
+    if (!combobox) return;
+    const options = Array.from(combobox.querySelectorAll('cui-combobox-option'));
+    let noOptionsMsg = null;
+
+    const handleFilter = event => {
+      const query = event.detail.searchText?.toLowerCase() || '';
+      let visibleCount = 0;
+
+      options.forEach(option => {
+        const text = option.textContent?.trim().toLowerCase() || '';
+        const matches = text.includes(query);
+
+        option.style.display = !query || matches ? '' : 'none';
+        if (!query || matches) visibleCount++;
+      });
+
+      const listbox = combobox.shadowRoot?.querySelector('.combobox-listbox');
+      if (listbox) {
+        const shouldShowMessage = visibleCount === 0 && query;
+        if (shouldShowMessage && !noOptionsMsg) {
+          noOptionsMsg = document.createElement('div');
+          noOptionsMsg.style.padding = '10px';
+          noOptionsMsg.style.textAlign = 'center';
+          noOptionsMsg.style.color = 'var(--neutral-foreground-3)';
+          noOptionsMsg.textContent = 'No animals match your search.';
+          listbox.appendChild(noOptionsMsg);
+        } else if (!shouldShowMessage && noOptionsMsg) {
+          noOptionsMsg.remove();
+          noOptionsMsg = null;
+        }
+      }
+    };
+
+    combobox.addEventListener('filter', handleFilter);
+  }
+</script>
+```
+
+```jsx
+import { CuiCombobox, CuiComboboxOption } from '@charm-ux/cui/react';
+import React from 'react';
+
+export default () => {
+  const [visibleOptions, setVisibleOptions] = React.useState([
+    'Alligator',
+    'Bee',
+    'Bird',
+    'Cheetah',
+    'Dog',
+    'Dolphin',
+    'Ferret',
+    'Firefly',
+    'Fish',
+    'Goat',
+    'Horse',
+    'Lion',
+  ]);
+
+  const allOptions = [
+    'Alligator',
+    'Bee',
+    'Bird',
+    'Cheetah',
+    'Dog',
+    'Dolphin',
+    'Ferret',
+    'Firefly',
+    'Fish',
+    'Goat',
+    'Horse',
+    'Lion',
+  ];
+
+  const handleFilter = event => {
+    const query = event.detail.searchText?.toLowerCase() || '';
+
+    if (!query) {
+      setVisibleOptions(allOptions);
+    } else {
+      const filtered = allOptions.filter(option => option.toLowerCase().includes(query));
+      setVisibleOptions(filtered);
+    }
+  };
+
+  return (
+    <CuiCombobox label="Best pet" placeholder="Select an animal" onComboboxFilter={handleFilter}>
+      {visibleOptions.map(option => (
+        <CuiComboboxOption key={option} disabled={option === 'Cheetah'}>
+          {option}
+        </CuiComboboxOption>
+      ))}
+    </CuiCombobox>
+  );
+};
+```
+
+</code-bubble>

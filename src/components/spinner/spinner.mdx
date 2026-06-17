@@ -1,0 +1,142 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-spinner></cui-spinner>
+```
+
+```jsx
+import { CuiSpinner } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSpinner></CuiSpinner>;
+};
+```
+
+</code-bubble>
+
+### Label position
+
+Spinner `label-position` can be specified. Default is `under`.
+
+<code-bubble>
+
+```html
+<cui-spinner>Label under (default)</cui-spinner>
+<br />
+<cui-spinner label-position="before">Label before</cui-spinner>
+<br />
+<cui-spinner label-position="after">Label after</cui-spinner>
+<br />
+<cui-spinner label-position="above">Label above</cui-spinner>
+```
+
+```jsx
+import { CuiSpinner } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSpinner>Label under (default)</CuiSpinner>
+      <br />
+      <CuiSpinner labelPosition="before" label="Label before" />
+      <br />
+      <CuiSpinner labelPosition="after" label="Label after" />
+      <br />
+      <CuiSpinner labelPosition="above" label="Label above" />
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Size
+
+Spinner can have a specified `size`. `Medium` is default.
+
+<code-bubble>
+
+```html
+<div class="d-flex flex-column align-start">
+  <cui-spinner label-position="after" size="extra-tiny">Extra tiny</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="tiny">Tiny</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="extra-small">Extra small</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="small">Small</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="medium">Medium</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="large">Large</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="extra-large">Extra large</cui-spinner>
+  <br />
+  <cui-spinner label-position="after" size="huge">Huge</cui-spinner>
+  <br />
+</div>
+```
+
+```jsx
+import { CuiSpinner } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div class="d-flex flex-column align-start">
+      <CuiSpinner labelPosition="after" size="extra-tiny" label="Extra tiny" />
+      <br />
+      <CuiSpinner labelPosition="after" size="tiny" label="Tiny" />
+      <br />
+      <CuiSpinner labelPosition="after" size="extra-small" label="Extra small" />
+      <br />
+      <CuiSpinner labelPosition="after" size="small" label="Small" />
+      <br />
+      <CuiSpinner labelPosition="after" size="medium" label="Medium" />
+      <br />
+      <CuiSpinner labelPosition="after" size="large" label="Large" />
+      <br />
+      <CuiSpinner labelPosition="after" size="extra-large" label="Extra large" />
+      <br />
+      <CuiSpinner labelPosition="after" size="huge" label="Huge" />
+    </div>
+  );
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+<code-bubble>
+
+```html
+<cui-spinner>default spinner</cui-spinner>
+<br />
+<div style="background-color: var(--brand-background-static);">
+  <br />
+  <cui-spinner appearance="inverted">inverted spinner</cui-spinner>
+  <br />
+</div>
+```
+
+```jsx
+import { CuiSpinner } from '@charm-ux/cui/react';
+
+export default () => {
+  const invertedStyle = { backgroundColor: 'var(--brand-background-static)' };
+  return (
+    <>
+      <CuiSpinner label="Default spinner" />
+      <div style={invertedStyle}>
+        <br />
+        <CuiSpinner appearance="inverted" label="Inverted spinner" />
+        <br />
+      </div>
+    </>
+  );
+};
+```
+
+</code-bubble>

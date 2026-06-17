@@ -1,0 +1,131 @@
+### Default
+
+<code-bubble>
+
+```html
+<cui-skeleton></cui-skeleton>
+```
+
+```jsx
+import { CuiSkeleton } from '@charm-ux/cui/react';
+
+export default () => {
+  return <CuiSkeleton></CuiSkeleton>;
+};
+```
+
+</code-bubble>
+
+### Appearance
+
+You can specify the appearance of the Skeleton.
+
+<code-bubble>
+
+```html
+<cui-skeleton appearance="opaque"></cui-skeleton>
+<br />
+<cui-skeleton appearance="translucent"></cui-skeleton>
+```
+
+```jsx
+import { CuiSkeleton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSkeleton appearance="opaque"></CuiSkeleton>
+      <br />
+      <CuiSkeleton appearance="translucent"></CuiSkeleton>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Animation
+
+You can specify the animation style of the Skeleton. The default is `wave` with the alternative being `pulse`.
+
+<code-bubble>
+
+```html
+<cui-skeleton animation="wave"></cui-skeleton>
+<br />
+<cui-skeleton animation="pulse"></cui-skeleton>
+```
+
+```jsx
+import { CuiSkeleton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <>
+      <CuiSkeleton animation="wave"></CuiSkeleton>
+      </br>
+      <CuiSkeleton animation="pulse"></CuiSkeleton>
+    </>
+  );
+};
+```
+
+</code-bubble>
+
+### Row
+
+You can make more complex wireframes using the basic building blocks of the Skeleton.
+
+<code-bubble>
+
+```html
+<div
+  style="display: grid; grid-template-columns: 20px 20% 20% 15% 15%; grid-template-rows: 20px; gap: 10px;"
+>
+  <cui-skeleton shape="circle"></cui-skeleton>
+  <cui-skeleton
+    style="grid-column: 2 / -1; height: 20px;"
+    shape="rect"
+    class="br-sm"
+  ></cui-skeleton>
+
+  <cui-skeleton shape="circle"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+
+  <cui-skeleton shape="rect" animation="pulse"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+  <cui-skeleton class="br-sm" style="height: 20px;" shape="rect"></cui-skeleton>
+</div>
+```
+
+```jsx
+import { CuiSkeleton } from '@charm-ux/cui/react';
+
+export default () => {
+  return (
+    <div style="display: grid; grid-template-columns: 20px 20% 20% 15% 15%; grid-template-rows: 20px; gap: 10px;">
+      <CuiSkeleton shape="circle"/>
+      <CuiSkeleton class="br-sm" style="grid-column: 2 / -1; height: 20px;" shape="rect" />
+
+      <CuiSkeleton shape="circle" animation="pulse" />
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+
+      <CuiSkeleton shape="rect" />
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+      <CuiSkeleton class="br-sm" shape="rect" style="height: 20px;">
+    </div>
+  );
+};
+```
+
+</code-bubble>
