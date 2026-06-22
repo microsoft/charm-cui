@@ -122,7 +122,6 @@
   },
   "devDependencies": {
     "@charm-ux/core": "0.4.0",
-    "@changesets/cli": "^2.29.7",
     "@charm-ux/theming": "0.0.1-alpha.8",
     "@custom-elements-manifest/analyzer": "^0.9.0",
     "@eslint/js": "^9.39.2",
