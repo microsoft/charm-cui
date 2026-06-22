@@ -28,6 +28,7 @@
   },
   "type": "module",
   "scripts": {
+      "changeset": "npx @changesets/cli",
     "analyze": "cem analyze",
     "analyze:dev": "cem analyze --watch",
     "build": "tsc && npm run analyze && npm run build:kitchen-sink && npm run make-theme && npm run copy-assets && npm run copy-mdx && npm run copy-styles",
@@ -50,6 +51,7 @@
     "lint": "eslint . --max-warnings 0",
     "make-theme": "node ./scripts/make-themes.js",
     "prepare": "npx playwright install && npx playwright install-deps",
+      "release": "npx @changesets/cli publish",
     "prettier:check": "prettier --log-level warn --ignore-unknown --check .",
     "prettier": "prettier --log-level warn --write .",
     "plop": "plop",
@@ -63,7 +65,8 @@
     "test:watch": "web-test-runner --watch",
     "test:performance": "web-test-runner --config ./web-test-runner.performance.config.js",
     "test:component": "web-test-runner -- --group",
-    "verify": "pnpm lint && pnpm prettier:check"
+    "verify": "pnpm lint && pnpm prettier:check",
+    "version-packages": "npx @changesets/cli version"
   },
   "files": [
     "cdn",
@@ -119,6 +122,7 @@
   },
   "devDependencies": {
     "@charm-ux/core": "0.4.0",
+    "@changesets/cli": "^2.29.7",
     "@charm-ux/theming": "0.0.1-alpha.8",
     "@custom-elements-manifest/analyzer": "^0.9.0",
     "@eslint/js": "^9.39.2",
