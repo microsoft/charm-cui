@@ -8,7 +8,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  id-token: write
 
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 
@@ -16,19 +15,17 @@ jobs:
   release:
     name: Release
     runs-on: ubuntu-latest
-    env:
-      NODE_AUTH_TOKEN: ${{ secrets.CHARM_UX_NPM_TOKEN || secrets.NPM_TOKEN }}
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          registry-url: ${{ vars.CHARM_UX_REGISTRY_URL || 'https://registry.npmjs.org' }}
-          scope: '@charm-ux'
-          always-auth: true
+          registry-url: https://registry.npmjs.org
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
@@ -51,9 +48,9 @@ jobs:
             ${{ runner.os }}-pnpm-store-
 
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile
 
-      - name: Build packages
+      - name: Build package
         run: pnpm build
 
       - name: Create Release Pull Request or Publish to npm
@@ -62,8 +59,8 @@ jobs:
         with:
           publish: pnpm release
           version: pnpm version-packages
-          commit: 'chore: version packages'
-          title: 'chore: version packages'
+          commit: 'chore: version package'
+          title: 'chore: version package'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
