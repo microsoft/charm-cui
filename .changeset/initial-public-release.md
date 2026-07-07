@@ -1,5 +1,5 @@
 ---
-"@charm-ux/cui": patch
+'@charm-ux/cui': patch
 ---
 
 Set up the initial public-release workflow updates and project governance docs.
