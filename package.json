@@ -28,8 +28,12 @@
   },
   "type": "module",
   "scripts": {
-      "changeset": "npx @changesets/cli",
+    
     "analyze": "cem analyze",
+    "changeset": "changeset",
+    "changeset:status": "changeset status",
+    "changeset:version": "changeset version",
+    "changeset:publish": "changeset publish",
     "analyze:dev": "cem analyze --watch",
     "build": "tsc && npm run analyze && npm run build:kitchen-sink && npm run make-theme && npm run copy-assets && npm run copy-mdx && npm run copy-styles",
     "build:fresh": "pnpm clean && pnpm i && pnpm build",
@@ -51,7 +55,7 @@
     "lint": "eslint . --max-warnings 0",
     "make-theme": "node ./scripts/make-themes.js",
     "prepare": "npx playwright install && npx playwright install-deps",
-      "release": "npx @changesets/cli publish",
+    "release": "npx @changesets/cli publish",
     "prettier:check": "prettier --log-level warn --ignore-unknown --check .",
     "prettier": "prettier --log-level warn --write .",
     "plop": "plop",
@@ -123,6 +127,7 @@
   "devDependencies": {
     "@charm-ux/core": "0.4.0",
     "@charm-ux/theming": "0.2.0",
+    "@changesets/cli": "^2.29.7",
     "@custom-elements-manifest/analyzer": "^0.9.0",
     "@eslint/js": "^9.39.2",
     "@eslint/markdown": "^7.5.1",
