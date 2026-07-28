@@ -27,8 +27,9 @@ jobs:
         with:
           node-version: 20
 
-      # NPM trusted publishing (OIDC) requires npm >= 11.5.1; the npm bundled
-      # with Node 20 is older.
+      # npm trusted publishing (OIDC) requires npm >= 11.5.1; the npm bundled
+      # with Node 20 is older. Pin the 11.x line to guarantee an OIDC-capable
+      # npm without tracking npm@latest.
       - name: Upgrade npm for OIDC trusted publishing
         run: npm install -g npm@^11 && npm --version
 
