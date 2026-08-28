@@ -1,0 +1,66 @@
+name: Upgrade @charm-ux/fui
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  upgrade:
+    name: Upgrade dependency
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+          run_install: false
+
+      - name: Upgrade @charm-ux/fui
+        run: pnpm add "@charm-ux/fui@latest"
+
+      - name: Resolve installed version
+        id: resolved
+        shell: bash
+        run: |
+          VERSION=$(node -p "require('./node_modules/@charm-ux/fui/package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Push upgrade branch
+        id: push
+        shell: bash
+        env:
+          VERSION: ${{ steps.resolved.outputs.version }}
+        run: |
+          BRANCH="deps/charm-ux-fui-${VERSION}"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add package.json pnpm-lock.yaml
+          if git diff --cached --quiet; then
+            echo "No changes; @charm-ux/fui is already up to date."
+            exit 0
+          fi
+          git commit -m "chore(deps): upgrade @charm-ux/fui to ${VERSION}"
+          git push --force-with-lease origin "$BRANCH"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+
+      - name: Print PR link
+        if: steps.push.outputs.branch != ''
+        shell: bash
+        env:
+          BRANCH: ${{ steps.push.outputs.branch }}
+        run: |
+          echo "Branch pushed: $BRANCH"
+          echo "Open a PR here:"
+          echo "${{ github.server_url }}/${{ github.repository }}/compare/${{ github.event.repository.default_branch }}...$BRANCH?expand=1"
+
