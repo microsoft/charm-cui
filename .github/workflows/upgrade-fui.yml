@@ -63,4 +63,3 @@ jobs:
           echo "Branch pushed: $BRANCH"
           echo "Open a PR here:"
           echo "${{ github.server_url }}/${{ github.repository }}/compare/${{ github.event.repository.default_branch }}...$BRANCH?expand=1"
-
