@@ -105,7 +105,7 @@
   "homepage": "https://github.com/microsoft/charm-cui#readme",
   "dependencies": {
     "@charm-ux/fui": "0.0.2",
-    "@tiptap/core": "^2.0.0",
+    "@tiptap/core": "^3.30.4",
     "@tiptap/extension-color": "^2.0.0",
     "@tiptap/extension-font-family": "^2.0.0",
     "@tiptap/extension-heading": "^2.0.0",
