@@ -48,7 +48,7 @@ jobs:
             ${{ runner.os }}-pnpm-store-
 
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       # Detect changesets and either (a) version + push a branch that
       # a human opens a PR from, or (b) publish when the version has changed.
