@@ -1,6 +1,6 @@
 {
   "name": "@charm-ux/cui",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Components, utilities and theme extended from charm-fui",
   "main": "index.js",
   "types": "index.d.ts",
