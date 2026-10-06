@@ -50,6 +50,15 @@ jobs:
             echo "No changes; @charm-ux/fui is already up to date."
             exit 0
           fi
+          CHANGESET=".changeset/upgrade-charm-ux-fui-${VERSION}.md"
+          printf '%s\n' \
+            '---' \
+            "'@charm-ux/cui': patch" \
+            '---' \
+            '' \
+            "Upgrade @charm-ux/fui to ${VERSION}." \
+            > "$CHANGESET"
+          git add "$CHANGESET"
           git commit -m "chore(deps): upgrade @charm-ux/fui to ${VERSION}"
           git push --force-with-lease origin "$BRANCH"
           echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
