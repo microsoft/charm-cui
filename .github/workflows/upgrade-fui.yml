@@ -39,10 +39,18 @@ jobs:
         id: core
         shell: bash
         run: |
-          # Resolve the core version as seen from within @charm-ux/fui's own dependency tree, not the root's.
-          CORE_VERSION=$(node -e "console.log(require(require.resolve('@charm-ux/core/package.json', { paths: [require.resolve('@charm-ux/fui')] })).version)")
+          CORE_VERSION=$(node -e "
+            const { createRequire } = require('node:module');
+            const fuiRequire = createRequire(
+              require.resolve('@charm-ux/fui/package.json')
+            );
+            console.log(fuiRequire('@charm-ux/core/package.json').version);
+          ")
           pnpm add -D "@charm-ux/core@${CORE_VERSION}" --save-exact
           echo "version=$CORE_VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Verify build
+        run: pnpm build
 
       - name: Push upgrade branch
         id: push
