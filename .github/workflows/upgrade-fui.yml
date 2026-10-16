@@ -39,13 +39,7 @@ jobs:
         id: core
         shell: bash
         run: |
-          CORE_VERSION=$(node -e "
-            const { createRequire } = require('node:module');
-            const fuiRequire = createRequire(
-              require.resolve('@charm-ux/fui/package.json')
-            );
-            console.log(fuiRequire('@charm-ux/core/package.json').version);
-          ")
+          CORE_VERSION=$(node -e "const { createRequire } = require('node:module'); const fuiRequire = createRequire(require.resolve('@charm-ux/fui/package.json')); console.log(fuiRequire('@charm-ux/core/package.json').version);")
           pnpm add -D "@charm-ux/core@${CORE_VERSION}" --save-exact
           echo "version=$CORE_VERSION" >> "$GITHUB_OUTPUT"
 
