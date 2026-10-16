@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@charm-ux/fui':
-        specifier: 0.0.2
-        version: 0.0.2(@floating-ui/utils@0.2.11)
+        specifier: 0.0.3
+        version: 0.0.3(@floating-ui/utils@0.2.11)
       '@tiptap/core':
         specifier: ^2.0.0
         version: 2.27.2(@tiptap/pm@2.27.2)
@@ -67,8 +67,8 @@ importers:
         specifier: ^2.29.7
         version: 2.31.1(@types/node@26.1.2)
       '@charm-ux/core':
-        specifier: 0.4.0
-        version: 0.4.0(@floating-ui/utils@0.2.11)
+        specifier: 0.5.2
+        version: 0.5.2(@floating-ui/utils@0.2.11)
       '@charm-ux/theming':
         specifier: 0.2.0
         version: 0.2.0
@@ -424,11 +424,11 @@ packages:
   '@changesets/write@0.4.0':
     resolution: {integrity: sha512-CdTLvIOPiCNuH71pyDu3rA+Q0n65cmAbXnwWH84rKGiFumFzkmHNT8KHTMEchcxN+Kl8I54xGUhJ7l3E7X396Q==}
 
-  '@charm-ux/core@0.4.0':
-    resolution: {integrity: sha512-BgDcQCoCH4pFL+Ym3sq1fbtlFC4BUrabb672t7/LVeuCfxTkIXSK1SimhDCn2l9Y99gZVOvGMFBmaeyWBDB4kA==}
+  '@charm-ux/core@0.5.2':
+    resolution: {integrity: sha512-AoRhS1uxROP4MFqU+S95JhOG21W0/0wpvKAqK4QhPqN6h+PNMnZbmciYsmZkquH6libW9j057+T9EpdoYJz7pw==}
 
-  '@charm-ux/fui@0.0.2':
-    resolution: {integrity: sha512-69GBOs8JKI8gZlSutASihDg/dLFRcdcwF3f0PWxnIKhYHcavnJZ8K0KGGsA3Af0noemomVwnGAeEAdO56aRhyQ==}
+  '@charm-ux/fui@0.0.3':
+    resolution: {integrity: sha512-SxQDDGzwlz9eNKNCPsHiZR+B1h9sTSfDXT6MZczvHrmf0vr37fIaN3sR5DOgL0v+K+dU0MeEw66TnLoXW6GP7A==}
 
   '@charm-ux/theming@0.2.0':
     resolution: {integrity: sha512-quG2OeDmGb4vpso45JcxQtPSYiUPOBmSCy1SH/IZ8eSzYMe0Av39ytLIu0csNmrR6r0mZxVWppXIUa0Ue8DIvQ==}
@@ -7544,7 +7544,7 @@ snapshots:
       human-id: 4.2.0
       prettier: 2.8.8
 
-  '@charm-ux/core@0.4.0(@floating-ui/utils@0.2.11)':
+  '@charm-ux/core@0.5.2(@floating-ui/utils@0.2.11)':
     dependencies:
       '@floating-ui/dom': 1.7.6
       composed-offset-position: 0.0.6(@floating-ui/utils@0.2.11)
@@ -7552,9 +7552,9 @@ snapshots:
     transitivePeerDependencies:
       - '@floating-ui/utils'
 
-  '@charm-ux/fui@0.0.2(@floating-ui/utils@0.2.11)':
+  '@charm-ux/fui@0.0.3(@floating-ui/utils@0.2.11)':
     dependencies:
-      '@charm-ux/core': 0.4.0(@floating-ui/utils@0.2.11)
+      '@charm-ux/core': 0.5.2(@floating-ui/utils@0.2.11)
       '@lit/context': 1.1.6
       lit: 3.3.2
       marked: 14.1.4
