@@ -1,5 +1,11 @@
 # Change Log - @charm-ux/cui
 
+## 0.0.4
+
+### Patch Changes
+
+- 7a3a7ad: Upgrade @charm-ux/fui to 0.0.3 and align @charm-ux/core to 0.5.2.
+
 ## 0.0.3
 
 ### Patch Changes
