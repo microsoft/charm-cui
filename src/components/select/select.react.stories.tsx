@@ -4,6 +4,7 @@ import { getStorybookHelpers } from '@wc-toolkit/storybook-helpers';
 import { CuiSelect } from '../../../dist/react/index.js';
 import { CuiButton } from '../../../dist/react/index.js';
 import { CuiIcon } from '../../../dist/react/index.js';
+import '../../../dist/themes/cui/selector-theme.css';
 
 const { args, reactArgTypes, events } = getStorybookHelpers('cui-select');
 
@@ -167,4 +168,28 @@ export const Messages: Story = {
     'error-message': 'This is an error message',
     'help-text': 'This is a help text',
   },
+};
+
+export const OptgroupDark: Story = {
+  name: 'Optgroup (dark theme)',
+  render: () => (
+    <div className="cui-dark" style={{ padding: 24, background: '#1f1f1f', minHeight: 300 }}>
+      <CuiSelect label="Order type">
+        <optgroup label="Add numbers">
+          <option value="upload">Upload order</option>
+          <option value="transfer">Transfer order</option>
+        </optgroup>
+        <optgroup label="Update numbers">
+          <option value="update">Update order</option>
+          <option value="capability">Capabilities order</option>
+          <option value="disabled" disabled>
+            Disabled option
+          </option>
+        </optgroup>
+        <optgroup label="Delete numbers">
+          <option value="release">Release order</option>
+        </optgroup>
+      </CuiSelect>
+    </div>
+  ),
 };
