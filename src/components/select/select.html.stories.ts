@@ -217,26 +217,3 @@ export const Optgroup = {
     </cui-select>
   `,
 };
-
-export const OptgroupDark: Story = {
-  name: 'Optgroup (dark theme)',
-  globals: { theme: 'cui-dark' },
-  render: () => html`
-    <div style="padding: 24px; background: #1f1f1f; min-height: 300px;">
-      <cui-select label="Order type">
-        <optgroup label="Add numbers">
-          <option value="upload">Upload order</option>
-          <option value="transfer">Transfer order</option>
-        </optgroup>
-        <optgroup label="Update numbers">
-          <option value="update">Update order</option>
-          <option value="capability">Capabilities order</option>
-          <option value="disabled" disabled>Disabled option</option>
-        </optgroup>
-        <optgroup label="Delete numbers">
-          <option value="release">Release order</option>
-        </optgroup>
-      </cui-select>
-    </div>
-  `,
-};
