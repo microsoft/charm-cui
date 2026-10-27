@@ -9,6 +9,9 @@ export const cuiThemeConfig: ThemeConfiguration = {
   skipAlphaColorGeneration: true,
   lightThemeSelector: '.cui-light',
   darkThemeSelector: '.cui-dark',
+  // Declaring color-scheme lets UA-styled content (e.g. buttons using `currentColor`) follow the active theme.
+  extendedLightTokens: 'color-scheme: light;',
+  extendedDarkTokens: 'color-scheme: dark;',
   extendedCssUtilities: `
   /* BANNER CARD UTILITIES */
 

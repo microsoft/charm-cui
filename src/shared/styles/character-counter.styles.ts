@@ -11,7 +11,7 @@ export const characterCounterStyles = css`
   }
 
   .character-counter {
-    color: var(--color-neutral-38);
+    color: var(--neutral-foreground3);
     font-size: var(--font-size-base200);
     grid-area: counter;
     padding-block: 2px;
@@ -30,6 +30,6 @@ export const characterCounterStyles = css`
   }
 
   :host([disabled]) .character-counter {
-    color: var(--color-neutral-74);
+    color: var(--neutral-foreground-disabled);
   }
 `;
