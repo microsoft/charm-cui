@@ -9,6 +9,16 @@ export const cuiThemeConfig: ThemeConfiguration = {
   skipAlphaColorGeneration: true,
   lightThemeSelector: '.cui-light',
   darkThemeSelector: '.cui-dark',
+  tokens: {
+    ...fluentThemeConfig.tokens,
+    semantics: {
+      ...fluentThemeConfig.tokens?.semantics,
+      extendedTokens: {
+        ...fluentThemeConfig.tokens?.semantics?.extendedTokens,
+        selectColorScheme: { light: 'light', dark: 'dark' },
+      },
+    },
+  },
   extendedCssUtilities: `
   /* BANNER CARD UTILITIES */
 

@@ -35,11 +35,23 @@ jobs:
           VERSION=$(node -p "require('./node_modules/@charm-ux/fui/package.json').version")
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
+      - name: Align @charm-ux/core with @charm-ux/fui
+        id: core
+        shell: bash
+        run: |
+          CORE_VERSION=$(node -e "const { createRequire } = require('node:module'); const fuiRequire = createRequire(require.resolve('@charm-ux/fui/package.json')); console.log(fuiRequire('@charm-ux/core/package.json').version);")
+          pnpm add -D "@charm-ux/core@${CORE_VERSION}" --save-exact
+          echo "version=$CORE_VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Verify build
+        run: pnpm build
+
       - name: Push upgrade branch
         id: push
         shell: bash
         env:
           VERSION: ${{ steps.resolved.outputs.version }}
+          CORE_VERSION: ${{ steps.core.outputs.version }}
         run: |
           BRANCH="deps/charm-ux-fui-${VERSION}"
           git config user.name "github-actions[bot]"
@@ -50,7 +62,16 @@ jobs:
             echo "No changes; @charm-ux/fui is already up to date."
             exit 0
           fi
-          git commit -m "chore(deps): upgrade @charm-ux/fui to ${VERSION}"
+          CHANGESET=".changeset/upgrade-charm-ux-fui-${VERSION}.md"
+          printf '%s\n' \
+            '---' \
+            "'@charm-ux/cui': patch" \
+            '---' \
+            '' \
+            "Upgrade @charm-ux/fui to ${VERSION} and align @charm-ux/core to ${CORE_VERSION}." \
+            > "$CHANGESET"
+          git add "$CHANGESET"
+          git commit -m "chore(deps): upgrade @charm-ux/fui to ${VERSION} (core ${CORE_VERSION})"
           git push --force-with-lease origin "$BRANCH"
           echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
 
