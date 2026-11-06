@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSkeletonTests } from '@charm-ux/fui/dist/components/skeleton/skeleton.test-harness.js';
 import type { CuiSkeleton } from './index.js';
 

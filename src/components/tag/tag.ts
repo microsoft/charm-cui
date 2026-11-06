@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTag } from '@charm-ux/fui';
 import styles from './tag.styles.js';
 

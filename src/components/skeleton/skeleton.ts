@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSkeleton } from '@charm-ux/fui';
 import styles from './skeleton.styles.js';
 

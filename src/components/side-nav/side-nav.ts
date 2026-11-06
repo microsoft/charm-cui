@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSideNav } from '@charm-ux/fui';
 import styles from './side-nav.styles.js';
 

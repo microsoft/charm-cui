@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentCheckbox } from '@charm-ux/fui';
 import styles from './checkbox.styles.js';
 

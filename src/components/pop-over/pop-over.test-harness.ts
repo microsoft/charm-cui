@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentPopOverTests } from '@charm-ux/fui/dist/components/pop-over/pop-over.test-harness.js';
 import type { CuiPopOver } from './index.js';
 

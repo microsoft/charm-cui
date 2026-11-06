@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDivider } from '@charm-ux/fui';
 import styles from './divider.styles.js';
 

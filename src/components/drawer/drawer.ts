@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { DialogRequestCloseEvent, FluentDrawer, PushPaneRequestCloseEvent } from '@charm-ux/fui';
 import { property } from 'lit/decorators.js';
 import styles from './drawer.styles.js';

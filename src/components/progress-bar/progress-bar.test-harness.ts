@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentProgressBarTests } from '@charm-ux/fui/dist/components/progress-bar/progress-bar.test-harness.js';
 import type { CuiProgressBar } from './index.js';
 

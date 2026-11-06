@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentMenuItemTests } from '@charm-ux/fui/dist/components/menu-item/menu-item.test-harness.js';
 import { elementUpdated, expect } from '@open-wc/testing';
 import sinon from 'sinon';

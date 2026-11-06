@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSelectTests } from '@charm-ux/fui/dist/components/select/select.test-harness.js';
 import type { CuiSelect } from './index.js';
 

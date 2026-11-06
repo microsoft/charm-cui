@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDrawerTests } from '@charm-ux/fui/dist/components/drawer/drawer.test-harness.js';
 import { elementUpdated, expect } from '@open-wc/testing';
 import sinon from 'sinon';

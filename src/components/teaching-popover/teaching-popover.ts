@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTeachingPopover } from '@charm-ux/fui';
 import styles from './teaching-popover.styles.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 export * from './accordion-item/accordion-item.js';
 export * from './accordion/accordion.js';
 export * from './ai-chat/ai-chat.js';

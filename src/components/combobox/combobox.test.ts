@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { html } from '@open-wc/testing';
 import './index.js';
 // The FUI combobox harness queries elements by fui-combobox-option tag name, so we register

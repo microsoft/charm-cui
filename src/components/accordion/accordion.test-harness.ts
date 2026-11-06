@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentAccordionTests } from '@charm-ux/fui/dist/components/accordion/accordion.test-harness.js';
 import type { CuiAccordion } from './index.js';
 

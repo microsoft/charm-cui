@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentElementTests } from '@charm-ux/fui/dist/base/fluent-element/fluent-element.test-harness.js';
 import { elementUpdated, expect, oneEvent } from '@open-wc/testing';
 import { type Level } from '@tiptap/extension-heading';

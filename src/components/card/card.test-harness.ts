@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentCardTests } from '@charm-ux/fui/dist/components/card/card.test-harness.js';
 import type { CuiCard } from './index.js';
 

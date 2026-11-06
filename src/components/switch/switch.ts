@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSwitch } from '@charm-ux/fui';
 import styles from './switch.styles.js';
 

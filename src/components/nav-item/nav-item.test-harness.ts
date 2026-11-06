@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentNavItemTests } from '@charm-ux/fui/dist/components/nav-item/nav-item.test-harness.js';
 import type { CuiNavItem } from './index.js';
 
