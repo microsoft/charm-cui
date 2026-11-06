@@ -49,6 +49,7 @@ export const Default: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           label: 'Select a Fruit',
           placeholder: 'Choose an option',
         },
@@ -238,6 +239,7 @@ export const Disabled: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           disabled: true,
           label: 'Disabled - Unavailable',
           value: 'unavailable',
@@ -261,6 +263,7 @@ export const Clearable: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           clearable: true,
           label: 'Clearable - Genres',
           placeholder: 'Select a genre',
@@ -286,6 +289,7 @@ export const Freeform: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           freeform: true,
           label: 'Freeform - Enter City or Choose',
           placeholder: 'Type a city name or select from list',
@@ -313,6 +317,7 @@ export const Multiple: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           multiple: true,
           label: 'Multiple - Skills',
           placeholder: 'Select your skills',
@@ -405,6 +410,7 @@ export const ComplexOptions: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           label: 'Select a Team Member',
           placeholder: 'Choose a person',
         },
@@ -477,6 +483,7 @@ export const Filtering: Story = {
       ${template(
         {
           ...args,
+          open: undefined,
           label: 'Best pet',
           placeholder: 'Select an animal',
           class: 'filter-demo',
