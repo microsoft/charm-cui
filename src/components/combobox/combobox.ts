@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentCombobox } from '@charm-ux/fui';
 import styles from './combobox.styles.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentMenuTests } from '@charm-ux/fui/dist/components/menu/menu.test-harness.js';
 import type { CuiMenu } from './index.js';
 

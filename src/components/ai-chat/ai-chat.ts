@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentAiChat } from '@charm-ux/fui';
 import styles from './ai-chat.styles.js';
 

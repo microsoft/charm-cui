@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTagTests } from '@charm-ux/fui/dist/components/tag/tag.test-harness.js';
 import type { CuiTag } from './index.js';
 

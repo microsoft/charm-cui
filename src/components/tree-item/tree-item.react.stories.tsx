@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import * as React from 'react';
 import { getStorybookHelpers } from '@wc-toolkit/storybook-helpers';
 import { CuiAvatar, CuiTree, CuiTreeItem } from '../../../dist/react/index.js';

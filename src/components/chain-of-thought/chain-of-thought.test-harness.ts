@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentChainOfThoughtTests } from '@charm-ux/fui/dist/components/chain-of-thought/chain-of-thought.test-harness.js';
 import type { CuiChainOfThought } from './index.js';
 

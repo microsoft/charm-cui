@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentButtonTests } from '@charm-ux/fui/dist/components/button/button.test-harness.js';
 import type { CuiButton } from './index.js';
 

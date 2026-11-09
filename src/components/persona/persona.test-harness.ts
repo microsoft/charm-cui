@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentPersonaTests } from '@charm-ux/fui/dist/components/persona/persona.test-harness.js';
 import type { CuiPersona } from './index.js';
 

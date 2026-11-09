@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDisclosure } from '@charm-ux/fui';
 import styles from './disclosure.styles.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTree } from '@charm-ux/fui';
 import styles from './tree.styles.js';
 

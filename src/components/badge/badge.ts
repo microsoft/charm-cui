@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentBadge } from '@charm-ux/fui';
 import styles from './badge.styles.js';
 

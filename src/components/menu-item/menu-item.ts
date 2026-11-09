@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentMenuItem } from '@charm-ux/fui';
 import { property } from 'lit/decorators.js';
 import styles from './menu-item.styles.js';

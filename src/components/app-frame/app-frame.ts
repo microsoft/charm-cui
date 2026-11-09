@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { CharmElement } from '@charm-ux/fui';
 import { LitElement } from 'lit';
 import { html } from 'lit/static-html.js';

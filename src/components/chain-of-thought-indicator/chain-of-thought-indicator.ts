@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentChainOfThoughtIndicator } from '@charm-ux/fui';
 import styles from './chain-of-thought-indicator.styles.js';
 
