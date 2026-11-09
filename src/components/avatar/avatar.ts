@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentAvatar } from '@charm-ux/fui';
 import styles from './avatar.styles.js';
 

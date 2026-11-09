@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSearchBoxTests } from '@charm-ux/fui/dist/components/search-box/search-box.test-harness.js';
 import type { CuiSearchBox } from './index.js';
 

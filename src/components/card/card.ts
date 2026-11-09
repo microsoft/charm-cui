@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentCard } from '@charm-ux/fui';
 import { html } from 'lit';
 import styles from './card.styles.js';

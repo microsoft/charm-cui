@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentButtonGroupOverflow } from '@charm-ux/fui';
 import styles from './button-group-overflow.styles.js';
 

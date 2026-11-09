@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { classMap } from 'lit/directives/class-map.js';
 import { Color } from '@tiptap/extension-color';
 import { Editor, SingleCommands } from '@tiptap/core';

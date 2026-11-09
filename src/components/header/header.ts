@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { CharmFocusableElement } from '@charm-ux/fui';
 import { HasSlotController } from '@charm-ux/fui';
 import { LitElement } from 'lit';

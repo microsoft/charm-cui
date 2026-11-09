@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentBadgeTests } from '@charm-ux/fui/dist/components/badge/badge.test-harness.js';
 import type { CuiBadge } from './index.js';
 

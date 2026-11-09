@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import React from 'react';
 import { useRef, useState } from 'react';
 import { getStorybookHelpers } from '@wc-toolkit/storybook-helpers';

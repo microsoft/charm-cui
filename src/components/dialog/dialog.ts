@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { DialogRequestCloseEvent, FluentDialog } from '@charm-ux/fui';
 import styles from './dialog.styles.js';
 

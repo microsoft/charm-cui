@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentRadioTests } from '@charm-ux/fui/dist/components/radio/radio.test-harness.js';
 import type { CuiRadio } from './index.js';
 

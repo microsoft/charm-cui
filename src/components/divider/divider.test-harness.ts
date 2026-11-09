@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDividerTests } from '@charm-ux/fui/dist/components/divider/divider.test-harness.js';
 import type { CuiDivider } from './index.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentProgressBar } from '@charm-ux/fui';
 import styles from './progress-bar.styles.js';
 

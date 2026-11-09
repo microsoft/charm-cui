@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentPushPane, PushPaneRequestCloseEvent } from '@charm-ux/fui';
 import styles from './push-pane.styles.js';
 

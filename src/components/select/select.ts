@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSelect } from '@charm-ux/fui';
 import { afterAnimations } from '../../shared/index.js';
 import styles from './select.styles.js';
