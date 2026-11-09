@@ -32,6 +32,8 @@ export default () => {
 
 ### Keyboard and assistive-technology validation
 
+Use the **Default** (flat options) and **Grouped** stories in both HTML (`pnpm storybook:dev`) and React (`pnpm storybook:react`) Storybook. Run `pnpm build` first to generate the React wrappers. The Grouped story uses two fruit groups so navigation and selection can be checked across group boundaries without extra option content.
+
 Focus the text input before using Up/Down Arrow to navigate options, Enter to select, or Escape to close the dropdown. Options should not add stops to the Tab order.
 
 When validating changes to combobox accessibility on Windows:
