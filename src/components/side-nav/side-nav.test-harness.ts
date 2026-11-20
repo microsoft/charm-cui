@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSideNavTests } from '@charm-ux/fui/dist/components/side-nav/side-nav.test-harness.js';
 import type { CuiSideNav } from './index.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentMenuGroup } from '@charm-ux/fui';
 import { CuiMenuItem } from '../menu-item/menu-item.js';
 import styles from './menu-group.styles.js';

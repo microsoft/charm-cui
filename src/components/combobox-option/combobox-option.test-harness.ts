@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentComboboxOptionTests } from '@charm-ux/fui/dist/components/combobox-option/combobox-option.test-harness.js';
 import type { CuiComboboxOption } from './index.js';
 

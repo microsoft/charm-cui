@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTextAreaTests } from '@charm-ux/fui/dist/components/text-area/text-area.test-harness.js';
 import { elementUpdated, expect } from '@open-wc/testing';
 import type { CuiTextArea } from './index.js';

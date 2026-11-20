@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentNavItem } from '@charm-ux/fui';
 import styles from './nav-item.styles.js';
 

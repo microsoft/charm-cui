@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentCarouselNav } from '@charm-ux/fui';
 
 import styles from './carousel-nav.styles.js';

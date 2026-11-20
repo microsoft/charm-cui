@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { elementUpdated, expect } from '@open-wc/testing';
 import { FluentDataGridTests } from '@charm-ux/fui/dist/components/data-grid/data-grid.test-harness.js';
 import type { CuiDataGrid } from './index.js';

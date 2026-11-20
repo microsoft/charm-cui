@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTeachingPopoverTests } from '@charm-ux/fui/dist/components/teaching-popover/teaching-popover.test-harness.js';
 import type { CuiTeachingPopover } from './index.js';
 

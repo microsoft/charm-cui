@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentAvatarTests } from '@charm-ux/fui/dist/components/avatar/avatar.test-harness.js';
 import type { CuiAvatar } from './index.js';
 

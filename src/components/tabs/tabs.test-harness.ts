@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDisabledTabsTests, FluentTabsTests } from '@charm-ux/fui/dist/components/tabs/tabs.test-harness.js';
 import type { CuiTabs } from './index.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDisclosureTests } from '@charm-ux/fui/dist/components/disclosure/disclosure.test-harness.js';
 import type { CuiDisclosure } from './index.js';
 

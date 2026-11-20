@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDataGrid } from '@charm-ux/fui';
 import styles from './data-grid.styles.js';
 

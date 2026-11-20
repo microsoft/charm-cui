@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTreeItemTests } from '@charm-ux/fui/dist/components/tree-item/tree-item.test-harness.js';
 import type { CuiTreeItem } from './tree-item.js';
 

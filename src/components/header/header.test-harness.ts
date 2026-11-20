@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentElementTests } from '@charm-ux/fui/dist/base/fluent-element/fluent-element.test-harness.js';
 import { elementUpdated, expect } from '@open-wc/testing';
 import { sendKeys, setViewport } from '@web/test-runner-commands';

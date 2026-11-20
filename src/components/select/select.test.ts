@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { expect, fixture, html } from '@open-wc/testing';
 import './index.js';
 import { CuiSelectTests } from './select.test-harness.js';

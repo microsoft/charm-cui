@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentAccordionItem } from '@charm-ux/fui';
 import styles from './accordion-item.styles.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentBreadcrumb } from '@charm-ux/fui';
 import styles from './breadcrumb.styles.js';
 

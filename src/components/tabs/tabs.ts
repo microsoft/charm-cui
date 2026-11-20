@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentTabs } from '@charm-ux/fui';
 import styles from './tabs.styles.js';
 

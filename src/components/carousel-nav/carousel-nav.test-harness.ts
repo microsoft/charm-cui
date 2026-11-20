@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentCarouselNavTests } from '@charm-ux/fui/dist/components/carousel-nav/carousel-nav.test-harness.js';
 
 import type { CuiCarouselNav } from './index.js';

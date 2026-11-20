@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSearchBox } from '@charm-ux/fui';
 import styles from './search-box.styles.js';
 

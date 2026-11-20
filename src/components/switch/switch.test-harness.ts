@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSwitchTests } from '@charm-ux/fui/dist/components/switch/switch.test-harness.js';
 import type { CuiSwitch } from './index.js';
 

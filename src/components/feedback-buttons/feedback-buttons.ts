@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentFeedbackButtons } from '@charm-ux/fui';
 import styles from './feedback-buttons.styles.js';
 

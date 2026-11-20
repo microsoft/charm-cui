@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentButtonGroup } from '@charm-ux/fui';
 import styles from './button-group.styles.js';
 
