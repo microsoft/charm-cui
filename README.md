@@ -16,7 +16,7 @@ yarn add @charm-ux/fui
 
 ### Prerequisites
 
-- **Node.js** `>= 20` (see [`.nvmrc`](./.nvmrc); `nvm use` will pick this up)
+- **Node.js** `20.19.5` (recommended; see [`.nvmrc`](./.nvmrc)) or `>= 22.12.0`
 - **pnpm** `9.x` (`npm install -g pnpm@latest-9` or `brew install pnpm@9`)
 
 ### Local development
@@ -77,6 +77,9 @@ additional questions or comments.
 
 If you believe you have found a security vulnerability, please follow the
 disclosure guidance in [`SECURITY.md`](./SECURITY.md).
+
+Dependency remediation and unresolved release blockers are tracked in
+[`docs/dependency-security.md`](./docs/dependency-security.md).
 
 ## License
 
