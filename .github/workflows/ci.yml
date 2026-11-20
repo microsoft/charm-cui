@@ -135,5 +135,8 @@ jobs:
       - name: Run build
         run: pnpm build
 
+      - name: Verify packed package exports
+        run: pnpm test:package
+
       - name: Run tests
         run: pnpm test
