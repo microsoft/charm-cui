@@ -16,7 +16,7 @@ yarn add @charm-ux/fui
 
 ### Prerequisites
 
-- **Node.js** `>= 18.14.1` (see [`.nvmrc`](./.nvmrc); `nvm use` will pick this up)
+- **Node.js** `>= 20` (see [`.nvmrc`](./.nvmrc); `nvm use` will pick this up)
 - **pnpm** `9.x` (`npm install -g pnpm@latest-9` or `brew install pnpm@9`)
 
 ### Local development
