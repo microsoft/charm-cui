@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentElementTests } from '@charm-ux/fui/dist/base/fluent-element/fluent-element.test-harness.js';
 import { aTimeout, elementUpdated, expect } from '@open-wc/testing';
 import type { CuiAppFrame } from './index.js';

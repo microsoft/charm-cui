@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentComboboxOptionGroupTests } from '@charm-ux/fui/dist/components/combobox-option-group/combobox-option-group.test-harness.js';
 import { elementUpdated } from '@open-wc/testing';
 import type { ComponentTest } from '@charm-ux/core/dist/base/charm-element/charm-element.test-harness.js';

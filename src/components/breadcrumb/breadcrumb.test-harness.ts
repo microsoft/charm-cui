@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentBreadcrumbTests } from '@charm-ux/fui/dist/components/breadcrumb/breadcrumb.test-harness.js';
 import type { CuiBreadcrumb as TCuiBreadcrumb } from './index.js';
 

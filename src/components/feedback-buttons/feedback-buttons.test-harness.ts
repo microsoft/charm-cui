@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentFeedbackButtonsTests } from '@charm-ux/fui/dist/components/feedback-buttons/feedback-buttons.test-harness.js';
 import type { CuiFeedbackButtons } from './index.js';
 

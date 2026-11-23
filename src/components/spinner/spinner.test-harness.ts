@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSpinnerTests } from '@charm-ux/fui/dist/components/spinner/spinner.test-harness.js';
 import type { CuiSpinner } from './index.js';
 

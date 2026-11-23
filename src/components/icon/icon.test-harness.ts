@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentIconTests } from '@charm-ux/fui/dist/components/icon/icon.test-harness.js';
 import { elementUpdated, expect } from '@open-wc/testing';
 import type { CuiIcon } from './index.js';

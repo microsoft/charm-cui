@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentComboboxTests } from '@charm-ux/fui/dist/components/combobox/combobox.test-harness.js';
 import { aTimeout, elementUpdated, expect, fixture, html } from '@open-wc/testing';
 import { resetMouse, sendKeys, sendMouse } from '@web/test-runner-commands';

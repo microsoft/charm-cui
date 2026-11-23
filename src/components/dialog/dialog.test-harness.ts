@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentDialogTests } from '@charm-ux/fui/dist/components/dialog/dialog.test-harness.js';
 import type { CuiDialog } from './index.js';
 

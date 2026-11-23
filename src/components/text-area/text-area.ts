@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { classMap } from 'lit/directives/class-map.js';
 import { FluentTextArea } from '@charm-ux/fui';
 import { html } from 'lit/static-html.js';

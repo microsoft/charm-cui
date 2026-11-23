@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentSpinner } from '@charm-ux/fui';
 import styles from './spinner.styles.js';
 

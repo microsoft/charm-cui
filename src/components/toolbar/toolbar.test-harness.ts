@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentToolbarTests } from '@charm-ux/fui/dist/components/toolbar/toolbar.test-harness.js';
 import type { CuiToolbar } from './index.js';
 

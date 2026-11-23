@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentNavHeadingTests } from '@charm-ux/fui/dist/components/nav-heading/nav-heading.test-harness.js';
 import type { CuiNavHeading } from './index.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { StoryObj } from '@storybook/web-components-vite';
 import { html } from 'lit/static-html.js';
 import { getStorybookHelpers } from '@wc-toolkit/storybook-helpers';
@@ -197,4 +200,23 @@ export const Messages: Story = {
     'error-message': 'This is an error message',
     'help-text': 'This is a help text',
   },
+};
+
+export const Optgroup = {
+  name: 'Optgroup',
+  render: () => html`
+    <cui-select label="Order type">
+      <optgroup label="Add numbers">
+        <option value="upload">Upload order</option>
+        <option value="transfer">Transfer order</option>
+      </optgroup>
+      <optgroup label="Update numbers">
+        <option value="update">Update order</option>
+        <option value="capability">Capabilities order</option>
+      </optgroup>
+      <optgroup label="Delete numbers">
+        <option value="release">Release order</option>
+      </optgroup>
+    </cui-select>
+  `,
 };

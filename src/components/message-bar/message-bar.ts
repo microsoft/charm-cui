@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentMessageBar } from '@charm-ux/fui';
 import styles from './message-bar.styles.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Microsoft Corporation.
+// Licensed under the MIT License.
+
 import { FluentPushPaneTests } from '@charm-ux/fui/dist/components/push-pane/push-pane.test-harness.js';
 import type { CuiPushPane } from './index.js';
 
