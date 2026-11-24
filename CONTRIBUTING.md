@@ -33,31 +33,6 @@ or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any addi
    ```
 5. Push your branch and open a pull request against `main`.
 
-### Dependency updates
-
-Dependabot checks npm dependencies weekly, with up to six open version-update
-pull requests. To reduce competing changes to `pnpm-lock.yaml`, its configuration
-in [`.github/dependabot.yml`](./.github/dependabot.yml) follows
-[Fluent UI's grouping approach](https://github.com/microsoft/fluentui/blob/master/.github/dependabot.yml):
-
-- Development dependencies share one group for minor and patch updates;
-  major upgrades remain individual pull requests.
-- Minor and patch security updates share a separate group across development and
-  production dependencies. Major security updates remain individual.
-- Routine production-dependency updates remain enabled as individual pull
-  requests, unlike Fluent UI's production-update policy.
-
-CUI has no separate coordinated Storybook group. Dependabot uses the first
-matching group; if a coordinated group is added later, keep it before the broader
-development-dependency group.
-
-Grouping reduces lockfile conflicts but cannot eliminate them or repair existing
-conflicting pull requests. If a dependency pull request conflicts after another
-update merges, comment `@dependabot rebase` on the affected pull request and merge
-updates sequentially. Avoid hand-merging the generated lockfile or resolving
-conflicts by taking an entire side. This configuration takes effect on `main`
-after merge.
-
 ## Reporting issues
 
 - **Bugs / feature requests**: open a [GitHub issue](https://github.com/microsoft/charm-cui/issues).
