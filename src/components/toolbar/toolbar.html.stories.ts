@@ -49,29 +49,29 @@ const containerStyles = `
 
 const toolbarContents = html`<cui-button-group-overflow>
     <cui-button-group>
-      <cui-button aria-label="square" icon-only appearance="subtle">
-        <cui-icon name="square"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="square" label="square"></cui-icon>
       </cui-button>
-      <cui-button aria-label="circle" icon-only appearance="subtle">
-        <cui-icon name="circle"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="circle" label="circle"></cui-icon>
       </cui-button>
-      <cui-button aria-label="checkmark" icon-only appearance="subtle">
-        <cui-icon name="checkmark"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="checkmark" label="checkmark"></cui-icon>
       </cui-button>
-      <cui-button aria-label="checkmark-circle" icon-only appearance="subtle">
-        <cui-icon name="checkmark-circle"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="checkmark-circle" label="checkmark-circle"></cui-icon>
       </cui-button>
     </cui-button-group>
     <cui-divider orientation="vertical"></cui-divider>
     <cui-button-group>
-      <cui-button aria-label="search" icon-only appearance="subtle">
-        <cui-icon name="search"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="search" label="search"></cui-icon>
       </cui-button>
-      <cui-button aria-label="like" icon-only appearance="subtle">
-        <cui-icon name="like"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="like" label="like"></cui-icon>
       </cui-button>
-      <cui-button aria-label="dislike" icon-only appearance="subtle">
-        <cui-icon name="dislike"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="dislike" label="dislike"></cui-icon>
       </cui-button>
       <cui-menu>
         <cui-button slot="trigger">Menu</cui-button>
@@ -79,37 +79,37 @@ const toolbarContents = html`<cui-button-group-overflow>
         <cui-menu-item>Item 2</cui-menu-item>
         <cui-menu-item>Item 3</cui-menu-item>
       </cui-menu>
-      <cui-button aria-label="dismiss" icon-only appearance="subtle">
-        <cui-icon name="dismiss"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="dismiss" label="dismiss"></cui-icon>
       </cui-button>
     </cui-button-group>
     <cui-divider orientation="vertical"></cui-divider>
     <cui-button-group>
-      <cui-button aria-label="person" icon-only appearance="subtle">
-        <cui-icon name="person"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="person" label="person"></cui-icon>
       </cui-button>
-      <cui-button aria-label="rocket" icon-only appearance="subtle">
-        <cui-icon name="rocket"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="rocket" label="rocket"></cui-icon>
       </cui-button>
-      <cui-button aria-label="prompt" icon-only appearance="subtle">
-        <cui-icon name="prompt"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="prompt" label="prompt"></cui-icon>
       </cui-button>
-      <cui-button aria-label="info" icon-only appearance="subtle">
-        <cui-icon name="info"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="info" label="info"></cui-icon>
       </cui-button>
     </cui-button-group>
     <cui-divider orientation="vertical"></cui-divider>
     <cui-button-group>
-      <cui-button aria-label="error-circle" icon-only appearance="subtle">
-        <cui-icon name="error-circle"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="error-circle" label="error-circle"></cui-icon>
       </cui-button>
-      <cui-button aria-label="question" icon-only appearance="subtle">
-        <cui-icon name="question"></cui-icon>
+      <cui-button icon-only appearance="subtle">
+        <cui-icon name="question" label="question"></cui-icon>
       </cui-button>
     </cui-button-group>
   </cui-button-group-overflow>
-  <cui-button aria-label="sparkle" icon-only appearance="subtle" slot="content">
-    <cui-icon name="sparkle"></cui-icon>
+  <cui-button icon-only appearance="subtle" slot="content">
+    <cui-icon name="sparkle" label="sparkle"></cui-icon>
   </cui-button>`;
 
 export const Default: Story = {
@@ -154,60 +154,60 @@ export const Vertical: Story = {
       ${template(
         args,
         html`<cui-button-group>
-            <cui-button aria-label="square" icon-only appearance="subtle">
-              <cui-icon name="square"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="square" label="square"></cui-icon>
             </cui-button>
-            <cui-button aria-label="circle" icon-only appearance="subtle">
-              <cui-icon name="circle"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="circle" label="circle"></cui-icon>
             </cui-button>
-            <cui-button aria-label="checkmark" style="border 1px solid black" icon-only appearance="subtle">
-              <cui-icon name="checkmark"></cui-icon>
+            <cui-button style="border 1px solid black" icon-only appearance="subtle">
+              <cui-icon name="checkmark" label="checkmark"></cui-icon>
             </cui-button>
-            <cui-button aria-label="checkmark-circle" style="border 1px solid black" icon-only appearance="subtle">
-              <cui-icon name="checkmark-circle"></cui-icon>
-            </cui-button>
-          </cui-button-group>
-          <cui-divider></cui-divider>
-          <cui-button-group>
-            <cui-button aria-label="search" icon-only appearance="subtle">
-              <cui-icon name="search"></cui-icon>
-            </cui-button>
-            <cui-button aria-label="like" icon-only appearance="subtle">
-              <cui-icon name="like"></cui-icon>
-            </cui-button>
-            <cui-button aria-label="dislike" icon-only appearance="subtle">
-              <cui-icon name="dislike"></cui-icon>
-            </cui-button>
-            <cui-button aria-label="dismiss" icon-only appearance="subtle">
-              <cui-icon name="dismiss"></cui-icon>
+            <cui-button style="border 1px solid black" icon-only appearance="subtle">
+              <cui-icon name="checkmark-circle" label="checkmark-circle"></cui-icon>
             </cui-button>
           </cui-button-group>
           <cui-divider></cui-divider>
           <cui-button-group>
-            <cui-button aria-label="person" icon-only appearance="subtle">
-              <cui-icon name="person"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="search" label="search"></cui-icon>
             </cui-button>
-            <cui-button aria-label="rocket" icon-only appearance="subtle">
-              <cui-icon name="rocket"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="like" label="like"></cui-icon>
             </cui-button>
-            <cui-button aria-label="prompt" icon-only appearance="subtle">
-              <cui-icon name="prompt"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="dislike" label="dislike"></cui-icon>
             </cui-button>
-            <cui-button aria-label="info" icon-only appearance="subtle">
-              <cui-icon name="info"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="dismiss" label="dismiss"></cui-icon>
             </cui-button>
           </cui-button-group>
           <cui-divider></cui-divider>
           <cui-button-group>
-            <cui-button aria-label="error-circle" icon-only appearance="subtle">
-              <cui-icon name="error-circle"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="person" label="person"></cui-icon>
             </cui-button>
-            <cui-button aria-label="question" icon-only appearance="subtle">
-              <cui-icon name="question"></cui-icon>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="rocket" label="rocket"></cui-icon>
+            </cui-button>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="prompt" label="prompt"></cui-icon>
+            </cui-button>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="info" label="info"></cui-icon>
             </cui-button>
           </cui-button-group>
-          <cui-button aria-label="sparkle" icon-only appearance="subtle" slot="content">
-            <cui-icon name="sparkle"></cui-icon>
+          <cui-divider></cui-divider>
+          <cui-button-group>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="error-circle" label="error-circle"></cui-icon>
+            </cui-button>
+            <cui-button icon-only appearance="subtle">
+              <cui-icon name="question" label="question"></cui-icon>
+            </cui-button>
+          </cui-button-group>
+          <cui-button icon-only appearance="subtle" slot="content">
+            <cui-icon name="sparkle" label="sparkle"></cui-icon>
           </cui-button>`
       )}
     </div>
@@ -225,28 +225,28 @@ export const Select: Story = {
       <cui-toolbar>
         <cui-button-group select="single">
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="square"></cui-icon>
+            <cui-icon name="square" label="square"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="circle"></cui-icon>
+            <cui-icon name="circle" label="circle"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="checkmark"></cui-icon>
+            <cui-icon name="checkmark" label="checkmark"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="checkmark-circle"></cui-icon>
+            <cui-icon name="checkmark-circle" label="checkmark-circle"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-divider orientation="vertical"></cui-divider>
         <cui-button-group select="multiple">
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="search"></cui-icon>
+            <cui-icon name="search" label="search"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="like"></cui-icon>
+            <cui-icon name="like" label="like"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="dislike"></cui-icon>
+            <cui-icon name="dislike" label="dislike"></cui-icon>
           </cui-button>
           <cui-menu>
             <cui-menu-item>Option One</cui-menu-item>
@@ -254,35 +254,35 @@ export const Select: Story = {
             <cui-menu-item>Option Three</cui-menu-item>
           </cui-menu>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="dismiss"></cui-icon>
+            <cui-icon name="dismiss" label="dismiss"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-divider orientation="vertical"></cui-divider>
         <cui-button-group>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="person"></cui-icon>
+            <cui-icon name="person" label="person"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="rocket"></cui-icon>
+            <cui-icon name="rocket" label="rocket"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="prompt"></cui-icon>
+            <cui-icon name="prompt" label="prompt"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="info"></cui-icon>
+            <cui-icon name="info" label="info"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-divider orientation="vertical"></cui-divider>
         <cui-button-group>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="error-circle"></cui-icon>
+            <cui-icon name="error-circle" label="error-circle"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="question"></cui-icon>
+            <cui-icon name="question" label="question"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-button icon-only appearance="subtle" slot="content">
-          <cui-icon name="sparkle"></cui-icon>
+          <cui-icon name="sparkle" label="sparkle"></cui-icon>
         </cui-button>
       </cui-toolbar>
     </div>
@@ -301,59 +301,59 @@ export const Floating: Story = {
         <cui-button slot="anchor">Click here</cui-button>
         <cui-button-group>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="square"></cui-icon>
+            <cui-icon name="square" label="square"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="circle"></cui-icon>
+            <cui-icon name="circle" label="circle"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="checkmark"></cui-icon>
+            <cui-icon name="checkmark" label="checkmark"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="checkmark-circle"></cui-icon>
-          </cui-button>
-        </cui-button-group>
-        <cui-divider orientation="vertical"></cui-divider>
-        <cui-button-group>
-          <cui-button icon-only appearance="subtle">
-            <cui-icon name="search"></cui-icon>
-          </cui-button>
-          <cui-button icon-only appearance="subtle">
-            <cui-icon name="like"></cui-icon>
-          </cui-button>
-          <cui-button icon-only appearance="subtle">
-            <cui-icon name="dislike"></cui-icon>
-          </cui-button>
-          <cui-button icon-only appearance="subtle">
-            <cui-icon name="dismiss"></cui-icon>
+            <cui-icon name="checkmark-circle" label="checkmark-circle"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-divider orientation="vertical"></cui-divider>
         <cui-button-group>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="person"></cui-icon>
+            <cui-icon name="search" label="search"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="rocket"></cui-icon>
+            <cui-icon name="like" label="like"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="prompt"></cui-icon>
+            <cui-icon name="dislike" label="dislike"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="info"></cui-icon>
+            <cui-icon name="dismiss" label="dismiss"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-divider orientation="vertical"></cui-divider>
         <cui-button-group>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="error-circle"></cui-icon>
+            <cui-icon name="person" label="person"></cui-icon>
           </cui-button>
           <cui-button icon-only appearance="subtle">
-            <cui-icon name="question"></cui-icon>
+            <cui-icon name="rocket" label="rocket"></cui-icon>
+          </cui-button>
+          <cui-button icon-only appearance="subtle">
+            <cui-icon name="prompt" label="prompt"></cui-icon>
+          </cui-button>
+          <cui-button icon-only appearance="subtle">
+            <cui-icon name="info" label="info"></cui-icon>
+          </cui-button>
+        </cui-button-group>
+        <cui-divider orientation="vertical"></cui-divider>
+        <cui-button-group>
+          <cui-button icon-only appearance="subtle">
+            <cui-icon name="error-circle" label="error-circle"></cui-icon>
+          </cui-button>
+          <cui-button icon-only appearance="subtle">
+            <cui-icon name="question" label="question"></cui-icon>
           </cui-button>
         </cui-button-group>
         <cui-button icon-only appearance="subtle" slot="content">
-          <cui-icon name="sparkle"></cui-icon>
+          <cui-icon name="sparkle" label="sparkle"></cui-icon>
         </cui-button>
       </cui-toolbar>
     </div>

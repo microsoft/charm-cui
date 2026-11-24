@@ -128,7 +128,7 @@ export default () => {
 
 ### Icon tooltips
 
-Tooltips can be used with icons.
+Tooltips can be used with icons. Give focusable icons a `label` so they have an accessible name independent of the tooltip.
 
 <code-bubble>
   
@@ -136,7 +136,7 @@ Tooltips can be used with icons.
 <div id="icon-demo-div" class="font-base">
   <label>This is an icon with a Tooltip to show extra information</label>
   <cui-tooltip arrow content="Content must never contain focusable elements." placement="top-start">
-    <cui-icon name="info" tabindex="0"></cui-icon>
+    <cui-icon name="info" label="More information" tabindex="0"></cui-icon>
   </cui-tooltip>
 </div>
 <style>
@@ -153,7 +153,7 @@ export default () => {
   return (
     <label>This is an icon with a Tooltip to show extra information</label>
     <CuiTooltip arrow content="Content must never contain focusable elements." placement="top-start">
-      <CuiIcon name="info" tabindex="0"></CuiIcon>
+      <CuiIcon name="info" label="More information" tabIndex={0}></CuiIcon>
     </CuiTooltip>
   );
 };

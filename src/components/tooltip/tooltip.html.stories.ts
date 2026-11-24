@@ -93,7 +93,7 @@ export const IconTooltip: Story = {
     html` <div style="padding-top: 20px" class="font-base">
       <label>This is an icon with a Tooltip to show extra information</label>
       <cui-tooltip arrow content="Content must never contain focusable elements." placement="top-start">
-        <cui-icon name="info"></cui-icon>
+        <cui-icon name="info" label="More information" tabindex="0"></cui-icon>
       </cui-tooltip>
     </div>`,
 };
