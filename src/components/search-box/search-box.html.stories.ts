@@ -85,7 +85,7 @@ export const ContentBeforeOrAfter: Story = {
         label: 'Search by voice',
         'end-slot': `<span slot="end">
           <cui-button icon-only appearance="subtle">
-            <cui-icon url="https://iconcloud.design/api/iconlibraryfont/downloadicons?masterFontName=Fluent%20System%20Library&iconKeys=3c953e32e-3821b375b&fileExtension=svg&resizeTo=20"></cui-icon>
+            <cui-icon label="Search by voice" url="https://iconcloud.design/api/iconlibraryfont/downloadicons?masterFontName=Fluent%20System%20Library&iconKeys=3c953e32e-3821b375b&fileExtension=svg&resizeTo=20"></cui-icon>
           </cui-button>
           </span>`,
       })}

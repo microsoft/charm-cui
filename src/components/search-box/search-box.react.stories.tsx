@@ -94,6 +94,7 @@ export const ContentBeforeOrAfter: Story = {
             <CuiButton {...args} appearance="subtle" iconOnly>
               <CuiIcon
                 {...args}
+                label="Search by voice"
                 url="https://iconcloud.design/api/iconlibraryfont/downloadicons?masterFontName=Fluent%20System%20Library&iconKeys=3c953e32e-3821b375b&fileExtension=svg&resizeTo=20"
               ></CuiIcon>
             </CuiButton>

@@ -41,29 +41,29 @@ const toolbarContents = (
   <>
     <CuiButtonGroupOverflow>
       <CuiButtonGroup>
-        <CuiButton icon-only appearance="subtle" aria-label="square">
-          <CuiIcon name="square"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="square" label="square"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="circle">
-          <CuiIcon name="circle"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="circle" label="circle"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="checkmark">
-          <CuiIcon name="checkmark"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="checkmark" label="checkmark"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="checkmark-circle">
-          <CuiIcon name="checkmark-circle"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="checkmark-circle" label="checkmark-circle"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton icon-only appearance="subtle" aria-label="search">
-          <CuiIcon name="search"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="search" label="search"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="like">
-          <CuiIcon name="like"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="like" label="like"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="dislike">
-          <CuiIcon name="dislike"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="dislike" label="dislike"></CuiIcon>
         </CuiButton>
         <CuiMenu>
           <CuiButton slot="trigger">Menu</CuiButton>
@@ -71,37 +71,37 @@ const toolbarContents = (
           <CuiMenuItem>Item 2</CuiMenuItem>
           <CuiMenuItem>Item 3</CuiMenuItem>
         </CuiMenu>
-        <CuiButton icon-only appearance="subtle" aria-label="dismiss">
-          <CuiIcon name="dismiss"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="dismiss" label="dismiss"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton icon-only appearance="subtle" aria-label="person">
-          <CuiIcon name="person"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="person" label="person"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="rocket">
-          <CuiIcon name="rocket"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="rocket" label="rocket"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="prompt">
-          <CuiIcon name="prompt"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="prompt" label="prompt"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="info">
-          <CuiIcon name="info"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="info" label="info"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton icon-only appearance="subtle" aria-label="error-circle">
-          <CuiIcon name="error-circle"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="error-circle" label="error-circle"></CuiIcon>
         </CuiButton>
-        <CuiButton icon-only appearance="subtle" aria-label="question">
-          <CuiIcon name="question"></CuiIcon>
+        <CuiButton icon-only appearance="subtle">
+          <CuiIcon name="question" label="question"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
     </CuiButtonGroupOverflow>
-    <CuiButton icon-only appearance="subtle" slot="content" aria-label="sparkle">
-      <CuiIcon name="sparkle"></CuiIcon>
+    <CuiButton icon-only appearance="subtle" slot="content">
+      <CuiIcon name="sparkle" label="sparkle"></CuiIcon>
     </CuiButton>
   </>
 );
@@ -122,60 +122,60 @@ export const Vertical: Story = {
   render: () => (
     <CuiToolbar vertical>
       <CuiButtonGroup>
-        <CuiButton iconOnly appearance="subtle" aria-label="square">
-          <CuiIcon name="square"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="square" label="square"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="circle">
-          <CuiIcon name="circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="circle" label="circle"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="checkmark">
-          <CuiIcon name="checkmark"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="checkmark" label="checkmark"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="checkmark-circle">
-          <CuiIcon name="checkmark-circle"></CuiIcon>
-        </CuiButton>
-      </CuiButtonGroup>
-      <CuiDivider></CuiDivider>
-      <CuiButtonGroup>
-        <CuiButton iconOnly appearance="subtle" aria-label="search">
-          <CuiIcon name="search"></CuiIcon>
-        </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="like">
-          <CuiIcon name="like"></CuiIcon>
-        </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="dislike">
-          <CuiIcon name="dislike"></CuiIcon>
-        </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="dismiss">
-          <CuiIcon name="dismiss"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="checkmark-circle" label="checkmark-circle"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton iconOnly appearance="subtle" aria-label="person">
-          <CuiIcon name="person"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="search" label="search"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="rocket">
-          <CuiIcon name="rocket"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="like" label="like"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="prompt">
-          <CuiIcon name="prompt"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="dislike" label="dislike"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="info">
-          <CuiIcon name="info"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="dismiss" label="dismiss"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton iconOnly appearance="subtle" aria-label="error-circle">
-          <CuiIcon name="error-circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="person" label="person"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="question">
-          <CuiIcon name="question"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="rocket" label="rocket"></CuiIcon>
+        </CuiButton>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="prompt" label="prompt"></CuiIcon>
+        </CuiButton>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="info" label="info"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
-      <CuiButton iconOnly appearance="subtle" slot="content" aria-label="sparkle">
-        <CuiIcon name="sparkle"></CuiIcon>
+      <CuiDivider></CuiDivider>
+      <CuiButtonGroup>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="error-circle" label="error-circle"></CuiIcon>
+        </CuiButton>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="question" label="question"></CuiIcon>
+        </CuiButton>
+      </CuiButtonGroup>
+      <CuiButton iconOnly appearance="subtle" slot="content">
+        <CuiIcon name="sparkle" label="sparkle"></CuiIcon>
       </CuiButton>
     </CuiToolbar>
   ),
@@ -185,44 +185,44 @@ export const Select: Story = {
   render: () => (
     <CuiToolbar>
       <CuiButtonGroup select="single">
-        <CuiButton iconOnly appearance="subtle" aria-label="square">
-          <CuiIcon name="square"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="square" label="square"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="circle">
-          <CuiIcon name="circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="circle" label="circle"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="checkmark">
-          <CuiIcon name="checkmark"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="checkmark" label="checkmark"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="checkmark-circle">
-          <CuiIcon name="checkmark-circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="checkmark-circle" label="checkmark-circle"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup select="single">
-        <CuiButton iconOnly appearance="subtle" aria-label="square">
-          <CuiIcon name="square"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="square" label="square"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="circle">
-          <CuiIcon name="circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="circle" label="circle"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="checkmark">
-          <CuiIcon name="checkmark"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="checkmark" label="checkmark"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="checkmark-circle">
-          <CuiIcon name="checkmark-circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="checkmark-circle" label="checkmark-circle"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup select="multiple">
-        <CuiButton iconOnly appearance="subtle" aria-label="search">
-          <CuiIcon name="search"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="search" label="search"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="like">
-          <CuiIcon name="like"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="like" label="like"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="dislike">
-          <CuiIcon name="dislike"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="dislike" label="dislike"></CuiIcon>
         </CuiButton>
         <CuiMenu>
           <CuiButton slot="trigger">Menu</CuiButton>
@@ -230,36 +230,36 @@ export const Select: Story = {
           <CuiMenuItem>Item 2</CuiMenuItem>
           <CuiMenuItem>Item 3</CuiMenuItem>
         </CuiMenu>
-        <CuiButton iconOnly appearance="subtle" aria-label="dismiss">
-          <CuiIcon name="dismiss"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="dismiss" label="dismiss"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton iconOnly appearance="subtle" aria-label="person">
-          <CuiIcon name="person"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="person" label="person"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="rocket">
-          <CuiIcon name="rocket"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="rocket" label="rocket"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="prompt">
-          <CuiIcon name="prompt"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="prompt" label="prompt"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="info">
-          <CuiIcon name="info"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="info" label="info"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
       <CuiDivider orientation="vertical"></CuiDivider>
       <CuiButtonGroup>
-        <CuiButton iconOnly appearance="subtle" aria-label="error-circle">
-          <CuiIcon name="error-circle"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="error-circle" label="error-circle"></CuiIcon>
         </CuiButton>
-        <CuiButton iconOnly appearance="subtle" aria-label="question">
-          <CuiIcon name="question"></CuiIcon>
+        <CuiButton iconOnly appearance="subtle">
+          <CuiIcon name="question" label="question"></CuiIcon>
         </CuiButton>
       </CuiButtonGroup>
-      <CuiButton iconOnly appearance="subtle" slot="content" aria-label="sparkle">
-        <CuiIcon name="sparkle"></CuiIcon>
+      <CuiButton iconOnly appearance="subtle" slot="content">
+        <CuiIcon name="sparkle" label="sparkle"></CuiIcon>
       </CuiButton>
     </CuiToolbar>
   ),

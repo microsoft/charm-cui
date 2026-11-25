@@ -123,7 +123,7 @@ export const Icon: Story = {
   ),
   args: {
     arrow: true,
-    'default-slot': <CuiIcon></CuiIcon>,
+    'default-slot': <CuiIcon name="info" label="More information" tabIndex={0}></CuiIcon>,
     content: 'Content must never contain focusable elements.',
   },
 };
