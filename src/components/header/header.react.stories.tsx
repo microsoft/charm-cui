@@ -80,7 +80,7 @@ export const Default: Story = {
           title="${item.label}"
           iconOnly
         >
-          <CuiIcon {...args} name={item.icon} />
+          <CuiIcon {...args} name={item.icon} label={item.label} />
         </CuiButton>
       ))}
       <CuiPopOver {...args} slot="actions-end" fixed-placement>

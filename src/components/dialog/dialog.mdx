@@ -296,7 +296,7 @@ Use the `actions` slot to add content to the top of the dialog, above the title.
 ```html
 <cui-dialog heading="Dialog" class="dialog-actions">
   <cui-button slot="actions" icon-only appearance="subtle">
-    <cui-icon name="person"></cui-icon>
+    <cui-icon name="person" label="user"></cui-icon>
   </cui-button>
 
   <p>
@@ -334,7 +334,7 @@ export default () => {
     <>
       <CuiDialog heading="Dialog" open={isOpen}>
         <CuiButton slot="actions" iconOnly appearance="subtle">
-          <CuiIcon name="person" />
+          <CuiIcon name="person" label="user" />
         </CuiButton>
 
         <p>
