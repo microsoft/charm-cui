@@ -335,9 +335,7 @@ export type CuiAiChatProps = {
   /** The maximum number of responses in the conversation. */
   maxResponseCount?: CuiAiChat["maxResponseCount"];
   /** The maximum number of characters allowed for the input. */
-  maxlength?: CuiAiChat["maxLength"];
-  /** The maximum number of characters allowed for the input. */
-  maxLength?: CuiAiChat["maxLength"];
+  maxlength?: CuiAiChat["maxlength"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
   "message-label"?: CuiAiChat["messageLabel"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
@@ -433,9 +431,7 @@ export type CuiAiChatSolidJsProps = {
   /** The maximum number of responses in the conversation. */
   "prop:maxResponseCount"?: CuiAiChat["maxResponseCount"];
   /** The maximum number of characters allowed for the input. */
-  "attr:maxlength"?: CuiAiChat["maxLength"];
-  /** The maximum number of characters allowed for the input. */
-  "prop:maxLength"?: CuiAiChat["maxLength"];
+  "prop:maxlength"?: CuiAiChat["maxlength"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
   "attr:message-label"?: CuiAiChat["messageLabel"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
@@ -522,9 +518,9 @@ export type CuiAvatarElementEvent<E = Event> = TypedEvent<CuiAvatar, E>;
 export type CuiAvatarProps = {
   /** Indicates whether the avatar is in an active state. */
   active?: CuiAvatar["active"];
-  /** Indicates the appearance of the active state. */
+  /**  */
   "active-appearance"?: CuiAvatar["activeAppearance"];
-  /** Indicates the appearance of the active state. */
+  /**  */
   activeAppearance?: CuiAvatar["activeAppearance"];
   /** Defines the color theme of the avatar. */
   color?: CuiAvatar["color"];
@@ -554,9 +550,9 @@ export type CuiAvatarProps = {
 export type CuiAvatarSolidJsProps = {
   /** Indicates whether the avatar is in an active state. */
   "prop:active"?: CuiAvatar["active"];
-  /** Indicates the appearance of the active state. */
+  /**  */
   "attr:active-appearance"?: CuiAvatar["activeAppearance"];
-  /** Indicates the appearance of the active state. */
+  /**  */
   "prop:activeAppearance"?: CuiAvatar["activeAppearance"];
   /** Defines the color theme of the avatar. */
   "prop:color"?: CuiAvatar["color"];
@@ -650,9 +646,7 @@ export type CuiBreadcrumbItemProps = {
   /** The size of the breadcrumb. */
   size?: CuiBreadcrumbItem["size"];
   /** Auto focuses the component on page load. */
-  autofocus?: CuiBreadcrumbItem["autoFocus"];
-  /** Auto focuses the component on page load. */
-  autoFocus?: CuiBreadcrumbItem["autoFocus"];
+  autofocus?: CuiBreadcrumbItem["autofocus"];
   /** Sets `aria-current` on the div. */
   current?: CuiBreadcrumbItem["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -681,9 +675,7 @@ export type CuiBreadcrumbItemSolidJsProps = {
   /** The size of the breadcrumb. */
   "prop:size"?: CuiBreadcrumbItem["size"];
   /** Auto focuses the component on page load. */
-  "bool:autofocus"?: CuiBreadcrumbItem["autoFocus"];
-  /** Auto focuses the component on page load. */
-  "prop:autoFocus"?: CuiBreadcrumbItem["autoFocus"];
+  "prop:autofocus"?: CuiBreadcrumbItem["autofocus"];
   /** Sets `aria-current` on the div. */
   "prop:current"?: CuiBreadcrumbItem["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -872,9 +864,7 @@ export type CuiButtonProps = {
   /** An optional toggle that allows text to wrap. Helper for longer text scenarios. */
   allowWrap?: CuiButton["allowWrap"];
   /** Auto focuses the component on page load. */
-  autofocus?: CuiButton["autoFocus"];
-  /** Auto focuses the component on page load. */
-  autoFocus?: CuiButton["autoFocus"];
+  autofocus?: CuiButton["autofocus"];
   /** Sets "aria-current" on the internal button or link. */
   current?: CuiButton["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -947,9 +937,7 @@ export type CuiButtonSolidJsProps = {
   /** An optional toggle that allows text to wrap. Helper for longer text scenarios. */
   "prop:allowWrap"?: CuiButton["allowWrap"];
   /** Auto focuses the component on page load. */
-  "bool:autofocus"?: CuiButton["autoFocus"];
-  /** Auto focuses the component on page load. */
-  "prop:autoFocus"?: CuiButton["autoFocus"];
+  "prop:autofocus"?: CuiButton["autofocus"];
   /** Sets "aria-current" on the internal button or link. */
   "prop:current"?: CuiButton["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -1020,7 +1008,7 @@ export type CuiCardElementEvent<E = Event> = TypedEvent<CuiCard, E>;
 export type CuiCardProps = {
   /** The appearance property defines the visual style of the component. */
   appearance?: CuiCard["appearance"];
-  /** The size property defines the size of the card. */
+  /**  */
   size?: CuiCard["size"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiCard["dir"];
@@ -1040,7 +1028,7 @@ export type CuiCardProps = {
 export type CuiCardSolidJsProps = {
   /** The appearance property defines the visual style of the component. */
   "prop:appearance"?: CuiCard["appearance"];
-  /** The size property defines the size of the card. */
+  /**  */
   "prop:size"?: CuiCard["size"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiCard["dir"];
@@ -1061,76 +1049,18 @@ export type CuiCardSolidJsProps = {
   textContent?: string | number;
 };
 
-/** `CuiCarouselItem` component event */
-export type CuiCarouselItemElementEvent<E = Event> = TypedEvent<
-  CuiCarouselItem,
-  E
->;
-
-export type CuiCarouselItemProps = {
-  /** Whether the carousel item is currently active. */
-  active?: CuiCarouselItem["active"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiCarouselItem["dir"];
-
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiCarouselItemElementEvent) => void;
-};
+export type CuiCarouselItemProps = {};
 
 export type CuiCarouselItemSolidJsProps = {
-  /** Whether the carousel item is currently active. */
-  "prop:active"?: CuiCarouselItem["active"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiCarouselItem["dir"];
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiCarouselItemElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
   textContent?: string | number;
 };
 
-/** `CuiCarouselNav` component event */
-export type CuiCarouselNavElementEvent<E = Event> = TypedEvent<
-  CuiCarouselNav,
-  E
->;
-
-export type CuiCarouselNavProps = {
-  /**  */
-  activeIndex?: CuiCarouselNav["activeIndex"];
-  /**  */
-  goTo?: CuiCarouselNav["goTo"];
-  /**  */
-  items?: CuiCarouselNav["items"];
-  /** The type of navigation for the carousel. */
-  "nav-type"?: CuiCarouselNav["navType"];
-  /** The type of navigation for the carousel. */
-  navType?: CuiCarouselNav["navType"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiCarouselNav["dir"];
-
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiCarouselNavElementEvent) => void;
-};
+export type CuiCarouselNavProps = {};
 
 export type CuiCarouselNavSolidJsProps = {
-  /**  */
-  "prop:activeIndex"?: CuiCarouselNav["activeIndex"];
-  /**  */
-  "prop:goTo"?: CuiCarouselNav["goTo"];
-  /**  */
-  "prop:items"?: CuiCarouselNav["items"];
-  /** The type of navigation for the carousel. */
-  "attr:nav-type"?: CuiCarouselNav["navType"];
-  /** The type of navigation for the carousel. */
-  "prop:navType"?: CuiCarouselNav["navType"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiCarouselNav["dir"];
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiCarouselNavElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
@@ -1141,86 +1071,21 @@ export type CuiCarouselNavSolidJsProps = {
 export type CuiCarouselElementEvent<E = Event> = TypedEvent<CuiCarousel, E>;
 
 export type CuiCarouselProps = {
-  /** The index of the currently active slide (0-based, real slides only — does not include loop clones). */
-  "active-slide"?: CuiCarousel["activeSlide"];
-  /** The index of the currently active slide (0-based, real slides only — does not include loop clones). */
-  activeSlide?: CuiCarousel["activeSlide"];
-  /** If set, slides will autoplay with the specified delay in milliseconds, and a play/pause button will be added to navigation controls. */
-  autoplay?: CuiCarousel["autoplay"];
-  /** Chevron placement for carousel navigation:
-- `grouped`: Both chevrons are grouped together on the left and right edges of the carousel.
-- `edges`: Chevrons are placed on the far left and right edges of the carousel  (default).
-- `center`: Both chevrons are centered vertically on the left and right sides of the carousel.
-- `center-overlay`: Both chevrons are centered vertically and horizontally in an overlay on top of the carousel content. */
-  chevrons?: CuiCarousel["chevrons"];
-  /** Subheading or description for the carousel that appears below the heading-- only displays if heading is set. */
-  description?: CuiCarousel["description"];
-  /** Descriptive heading for the carousel that appears above the carousel content. */
-  heading?: CuiCarousel["heading"];
-  /** Whether the carousel should loop back to the first slide after reaching the last slide. */
-  loop?: CuiCarousel["loop"];
-  /** Whether the navigation controls should be overlaid on the carousel content. */
-  "nav-overlay"?: CuiCarousel["navOverlay"];
-  /** Whether the navigation controls should be overlaid on the carousel content. */
-  navOverlay?: CuiCarousel["navOverlay"];
-  /** Whether the navigation controls should be on top of the carousel content. */
-  "nav-top"?: CuiCarousel["navTop"];
-  /** Whether the navigation controls should be on top of the carousel content. */
-  navTop?: CuiCarousel["navTop"];
-  /** Whether the carousel should peek at the next slide. */
-  peek?: CuiCarousel["peek"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiCarousel["dir"];
-
   /** when slides change, regardless of source; includes the new activeSlide value */
   onnavigation?: (e: CuiCarouselElementEvent) => void;
   /** when the user pauses the slideshow, if it was being auto played */
   onpaused?: (e: CuiCarouselElementEvent) => void;
   /** when the user plays the slideshow, if autoplay was previously active */
   onplayed?: (e: CuiCarouselElementEvent) => void;
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiCarouselElementEvent) => void;
 };
 
 export type CuiCarouselSolidJsProps = {
-  /** The index of the currently active slide (0-based, real slides only — does not include loop clones). */
-  "attr:active-slide"?: CuiCarousel["activeSlide"];
-  /** The index of the currently active slide (0-based, real slides only — does not include loop clones). */
-  "prop:activeSlide"?: CuiCarousel["activeSlide"];
-  /** If set, slides will autoplay with the specified delay in milliseconds, and a play/pause button will be added to navigation controls. */
-  "prop:autoplay"?: CuiCarousel["autoplay"];
-  /** Chevron placement for carousel navigation:
-- `grouped`: Both chevrons are grouped together on the left and right edges of the carousel.
-- `edges`: Chevrons are placed on the far left and right edges of the carousel  (default).
-- `center`: Both chevrons are centered vertically on the left and right sides of the carousel.
-- `center-overlay`: Both chevrons are centered vertically and horizontally in an overlay on top of the carousel content. */
-  "prop:chevrons"?: CuiCarousel["chevrons"];
-  /** Subheading or description for the carousel that appears below the heading-- only displays if heading is set. */
-  "prop:description"?: CuiCarousel["description"];
-  /** Descriptive heading for the carousel that appears above the carousel content. */
-  "prop:heading"?: CuiCarousel["heading"];
-  /** Whether the carousel should loop back to the first slide after reaching the last slide. */
-  "prop:loop"?: CuiCarousel["loop"];
-  /** Whether the navigation controls should be overlaid on the carousel content. */
-  "bool:nav-overlay"?: CuiCarousel["navOverlay"];
-  /** Whether the navigation controls should be overlaid on the carousel content. */
-  "prop:navOverlay"?: CuiCarousel["navOverlay"];
-  /** Whether the navigation controls should be on top of the carousel content. */
-  "bool:nav-top"?: CuiCarousel["navTop"];
-  /** Whether the navigation controls should be on top of the carousel content. */
-  "prop:navTop"?: CuiCarousel["navTop"];
-  /** Whether the carousel should peek at the next slide. */
-  "prop:peek"?: CuiCarousel["peek"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiCarousel["dir"];
   /** when slides change, regardless of source; includes the new activeSlide value */
   "on:navigation"?: (e: CuiCarouselElementEvent) => void;
   /** when the user pauses the slideshow, if it was being auto played */
   "on:paused"?: (e: CuiCarouselElementEvent) => void;
   /** when the user plays the slideshow, if autoplay was previously active */
   "on:played"?: (e: CuiCarouselElementEvent) => void;
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiCarouselElementEvent) => void;
 
   /** Set the innerHTML of the element */
   innerHTML?: string;
@@ -1228,142 +1093,27 @@ export type CuiCarouselSolidJsProps = {
   textContent?: string | number;
 };
 
-/** `CuiChainOfThoughtIndicator` component event */
-export type CuiChainOfThoughtIndicatorElementEvent<E = Event> = TypedEvent<
-  CuiChainOfThoughtIndicator,
-  E
->;
-
-export type CuiChainOfThoughtIndicatorProps = {
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiChainOfThoughtIndicator["dir"];
-
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiChainOfThoughtIndicatorElementEvent) => void;
-};
+export type CuiChainOfThoughtIndicatorProps = {};
 
 export type CuiChainOfThoughtIndicatorSolidJsProps = {
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiChainOfThoughtIndicator["dir"];
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiChainOfThoughtIndicatorElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
   textContent?: string | number;
 };
 
-/** `CuiChainOfThoughtItem` component event */
-export type CuiChainOfThoughtItemElementEvent<E = Event> = TypedEvent<
-  CuiChainOfThoughtItem,
-  E
->;
-
-export type CuiChainOfThoughtItemProps = {
-  /** Whether this item is in progress and should display the progress indicator */
-  active?: CuiChainOfThoughtItem["active"];
-  /** The content/step description for this item */
-  content?: CuiChainOfThoughtItem["content"];
-  /** The header text for this step */
-  "header-text"?: CuiChainOfThoughtItem["headerText"];
-  /** The header text for this step */
-  headerText?: CuiChainOfThoughtItem["headerText"];
-  /** Text that will show inside a muted container below the content after a search icon */
-  "interstitial-text"?: CuiChainOfThoughtItem["interstitialText"];
-  /** Text that will show inside a muted container below the content after a search icon */
-  interstitialText?: CuiChainOfThoughtItem["interstitialText"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiChainOfThoughtItem["dir"];
-
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiChainOfThoughtItemElementEvent) => void;
-};
+export type CuiChainOfThoughtItemProps = {};
 
 export type CuiChainOfThoughtItemSolidJsProps = {
-  /** Whether this item is in progress and should display the progress indicator */
-  "prop:active"?: CuiChainOfThoughtItem["active"];
-  /** The content/step description for this item */
-  "prop:content"?: CuiChainOfThoughtItem["content"];
-  /** The header text for this step */
-  "attr:header-text"?: CuiChainOfThoughtItem["headerText"];
-  /** The header text for this step */
-  "prop:headerText"?: CuiChainOfThoughtItem["headerText"];
-  /** Text that will show inside a muted container below the content after a search icon */
-  "attr:interstitial-text"?: CuiChainOfThoughtItem["interstitialText"];
-  /** Text that will show inside a muted container below the content after a search icon */
-  "prop:interstitialText"?: CuiChainOfThoughtItem["interstitialText"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiChainOfThoughtItem["dir"];
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiChainOfThoughtItemElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
   textContent?: string | number;
 };
 
-/** `CuiChainOfThought` component event */
-export type CuiChainOfThoughtElementEvent<E = Event> = TypedEvent<
-  CuiChainOfThought,
-  E
->;
-
-export type CuiChainOfThoughtProps = {
-  /** The description of the current step (shown when collapsed) */
-  "current-step"?: CuiChainOfThought["currentStep"];
-  /** The description of the current step (shown when collapsed) */
-  currentStep?: CuiChainOfThought["currentStep"];
-  /** Controls whether the chain of thought list is visible */
-  expanded?: CuiChainOfThought["expanded"];
-  /** The header text describing the current step or activity */
-  "header-text"?: CuiChainOfThought["headerText"];
-  /** The header text describing the current step or activity */
-  headerText?: CuiChainOfThought["headerText"];
-  /** The message to announce to screen readers indicating the current progress */
-  "progress-message"?: CuiChainOfThought["progressMessage"];
-  /** The message to announce to screen readers indicating the current progress */
-  progressMessage?: CuiChainOfThought["progressMessage"];
-  /** Determines whether the Chain of Thought is currently in progress or finished */
-  "progress-state"?: CuiChainOfThought["progressState"];
-  /** Determines whether the Chain of Thought is currently in progress or finished */
-  progressState?: CuiChainOfThought["progressState"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiChainOfThought["dir"];
-
-  /** Triggered when the expanded value changes */
-  "onexpand-change"?: (e: CuiChainOfThoughtElementEvent) => void;
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiChainOfThoughtElementEvent) => void;
-};
+export type CuiChainOfThoughtProps = {};
 
 export type CuiChainOfThoughtSolidJsProps = {
-  /** The description of the current step (shown when collapsed) */
-  "attr:current-step"?: CuiChainOfThought["currentStep"];
-  /** The description of the current step (shown when collapsed) */
-  "prop:currentStep"?: CuiChainOfThought["currentStep"];
-  /** Controls whether the chain of thought list is visible */
-  "prop:expanded"?: CuiChainOfThought["expanded"];
-  /** The header text describing the current step or activity */
-  "attr:header-text"?: CuiChainOfThought["headerText"];
-  /** The header text describing the current step or activity */
-  "prop:headerText"?: CuiChainOfThought["headerText"];
-  /** The message to announce to screen readers indicating the current progress */
-  "attr:progress-message"?: CuiChainOfThought["progressMessage"];
-  /** The message to announce to screen readers indicating the current progress */
-  "prop:progressMessage"?: CuiChainOfThought["progressMessage"];
-  /** Determines whether the Chain of Thought is currently in progress or finished */
-  "attr:progress-state"?: CuiChainOfThought["progressState"];
-  /** Determines whether the Chain of Thought is currently in progress or finished */
-  "prop:progressState"?: CuiChainOfThought["progressState"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiChainOfThought["dir"];
-  /** Triggered when the expanded value changes */
-  "on:expand-change"?: (e: CuiChainOfThoughtElementEvent) => void;
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiChainOfThoughtElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
@@ -1379,9 +1129,7 @@ export type CuiCheckboxProps = {
   /** The size of the checkbox. */
   size?: CuiCheckbox["size"];
   /** Focus on the input on page load. */
-  autofocus?: CuiCheckbox["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiCheckbox["autoFocus"];
+  autofocus?: CuiCheckbox["autofocus"];
   /** Draws the checkbox in a checked state. */
   checked?: CuiCheckbox["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -1413,9 +1161,7 @@ export type CuiCheckboxProps = {
   /** The input's name attribute. */
   name?: CuiCheckbox["name"];
   /** Makes the input readonly. */
-  readonly?: CuiCheckbox["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiCheckbox["readOnly"];
+  readonly?: CuiCheckbox["readonly"];
   /** Makes the input a required field. */
   required?: CuiCheckbox["required"];
   /** The input's value attribute. */
@@ -1439,9 +1185,7 @@ export type CuiCheckboxSolidJsProps = {
   /** The size of the checkbox. */
   "prop:size"?: CuiCheckbox["size"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiCheckbox["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiCheckbox["autoFocus"];
+  "prop:autofocus"?: CuiCheckbox["autofocus"];
   /** Draws the checkbox in a checked state. */
   "prop:checked"?: CuiCheckbox["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -1473,9 +1217,7 @@ export type CuiCheckboxSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiCheckbox["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiCheckbox["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiCheckbox["readOnly"];
+  "prop:readonly"?: CuiCheckbox["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiCheckbox["required"];
   /** The input's value attribute. */
@@ -1497,143 +1239,27 @@ export type CuiCheckboxSolidJsProps = {
   textContent?: string | number;
 };
 
-/** `CuiComboboxOptionGroup` component event */
-export type CuiComboboxOptionGroupElementEvent<E = Event> = TypedEvent<
-  CuiComboboxOptionGroup,
-  E
->;
-
-export type CuiComboboxOptionGroupProps = {
-  /** Whether the option group is disabled */
-  disabled?: CuiComboboxOptionGroup["disabled"];
-  /** The label for the option group */
-  label?: CuiComboboxOptionGroup["label"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiComboboxOptionGroup["dir"];
-
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiComboboxOptionGroupElementEvent) => void;
-};
+export type CuiComboboxOptionGroupProps = {};
 
 export type CuiComboboxOptionGroupSolidJsProps = {
-  /** Whether the option group is disabled */
-  "prop:disabled"?: CuiComboboxOptionGroup["disabled"];
-  /** The label for the option group */
-  "prop:label"?: CuiComboboxOptionGroup["label"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiComboboxOptionGroup["dir"];
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiComboboxOptionGroupElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
   textContent?: string | number;
 };
 
-/** `CuiComboboxOption` component event */
-export type CuiComboboxOptionElementEvent<E = Event> = TypedEvent<
-  CuiComboboxOption,
-  E
->;
-
-export type CuiComboboxOptionProps = {
-  /** Whether the option is disabled */
-  disabled?: CuiComboboxOption["disabled"];
-  /** Whether the parent combobox is in multiselect mode (set by parent) */
-  multiple?: CuiComboboxOption["multiple"];
-  /** Optional text label when not using slot content */
-  text?: CuiComboboxOption["text"];
-  /** The value of the option (what gets selected) */
-  value?: CuiComboboxOption["_internalValue"];
-  /** The value of the option (what gets selected) */
-  _internalValue?: CuiComboboxOption["_internalValue"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  dir?: CuiComboboxOption["dir"];
-
-  /** Emitted when the component is ready. */
-  onready?: (e: CuiComboboxOptionElementEvent) => void;
-};
+export type CuiComboboxOptionProps = {};
 
 export type CuiComboboxOptionSolidJsProps = {
-  /** Whether the option is disabled */
-  "prop:disabled"?: CuiComboboxOption["disabled"];
-  /** Whether the parent combobox is in multiselect mode (set by parent) */
-  "prop:multiple"?: CuiComboboxOption["multiple"];
-  /** Optional text label when not using slot content */
-  "prop:text"?: CuiComboboxOption["text"];
-  /** The value of the option (what gets selected) */
-  "attr:value"?: CuiComboboxOption["_internalValue"];
-  /** The value of the option (what gets selected) */
-  "prop:_internalValue"?: CuiComboboxOption["_internalValue"];
-  /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
-  "prop:dir"?: CuiComboboxOption["dir"];
-  /** Emitted when the component is ready. */
-  "on:ready"?: (e: CuiComboboxOptionElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
   textContent?: string | number;
 };
 
-/** `CuiCombobox` component event */
-export type CuiComboboxElementEvent<E = Event> = TypedEvent<CuiCombobox, E>;
-
-export type CuiComboboxProps = {
-  /** Whether the combobox shows a clear button */
-  clearable?: CuiCombobox["clearable"];
-  /** Allows users to enter their own value rather than selecting from available options */
-  freeform?: CuiCombobox["freeform"];
-  /** The combo box's label. If you need to display HTML, you can use the `label` slot instead. */
-  label?: CuiCombobox["label"];
-  /** The number of options visible in the list at one time */
-  "list-size"?: CuiCombobox["listSize"];
-  /** The number of options visible in the list at one time */
-  listSize?: CuiCombobox["listSize"];
-  /** Indicates that multiple options can be selected in the list */
-  multiple?: CuiCombobox["multiple"];
-  /** Whether the dropdown is open */
-  open?: CuiCombobox["open"];
-  /** Array of selected option values (only used in multiple mode) */
-  selectedOptions?: CuiCombobox["selectedOptions"];
-  /**  */
-  autocomplete?: CuiCombobox["autocomplete"];
-  /**  */
-  type?: CuiCombobox["type"];
-
-  /** Dispatched when the clear button is activated */
-  onclear?: (e: CuiComboboxElementEvent) => void;
-  /** Dispatched when the user types to filter the options */
-  onfilter?: (e: CuiComboboxElementEvent) => void;
-};
+export type CuiComboboxProps = {};
 
 export type CuiComboboxSolidJsProps = {
-  /** Whether the combobox shows a clear button */
-  "prop:clearable"?: CuiCombobox["clearable"];
-  /** Allows users to enter their own value rather than selecting from available options */
-  "prop:freeform"?: CuiCombobox["freeform"];
-  /** The combo box's label. If you need to display HTML, you can use the `label` slot instead. */
-  "prop:label"?: CuiCombobox["label"];
-  /** The number of options visible in the list at one time */
-  "attr:list-size"?: CuiCombobox["listSize"];
-  /** The number of options visible in the list at one time */
-  "prop:listSize"?: CuiCombobox["listSize"];
-  /** Indicates that multiple options can be selected in the list */
-  "prop:multiple"?: CuiCombobox["multiple"];
-  /** Whether the dropdown is open */
-  "prop:open"?: CuiCombobox["open"];
-  /** Array of selected option values (only used in multiple mode) */
-  "prop:selectedOptions"?: CuiCombobox["selectedOptions"];
-  /**  */
-  "prop:autocomplete"?: CuiCombobox["autocomplete"];
-  /**  */
-  "prop:type"?: CuiCombobox["type"];
-  /** Dispatched when the clear button is activated */
-  "on:clear"?: (e: CuiComboboxElementEvent) => void;
-  /** Dispatched when the user types to filter the options */
-  "on:filter"?: (e: CuiComboboxElementEvent) => void;
-
   /** Set the innerHTML of the element */
   innerHTML?: string;
   /** Set the textContent of the element */
@@ -1925,10 +1551,6 @@ export type CuiDialogDialogRequestCloseElementEvent =
 export type CuiDialogProps = {
   /** The size of the dialog when the `position` is not center. */
   size?: CuiDialog["size"];
-  /** Keeps keyboard focus within the dialog while it is open. */
-  "trap-focus"?: CuiDialog["trapFocus"];
-  /** Keeps keyboard focus within the dialog while it is open. */
-  trapFocus?: CuiDialog["trapFocus"];
   /** Indicates whether the dialog can only be closed programmatically or by clicking the close button. */
   alert?: CuiDialog["alert"];
   /** The label for the close button. */
@@ -1971,10 +1593,6 @@ export type CuiDialogProps = {
 export type CuiDialogSolidJsProps = {
   /** The size of the dialog when the `position` is not center. */
   "prop:size"?: CuiDialog["size"];
-  /** Keeps keyboard focus within the dialog while it is open. */
-  "bool:trap-focus"?: CuiDialog["trapFocus"];
-  /** Keeps keyboard focus within the dialog while it is open. */
-  "prop:trapFocus"?: CuiDialog["trapFocus"];
   /** Indicates whether the dialog can only be closed programmatically or by clicking the close button. */
   "prop:alert"?: CuiDialog["alert"];
   /** The label for the close button. */
@@ -2229,6 +1847,8 @@ export type CuiFeedbackButtonsProps = {
   "dislike-label"?: CuiFeedbackButtons["dislikeLabel"];
   /** Label for the "dislike" button for assistive devices. Defaults to text for "Dislike". */
   dislikeLabel?: CuiFeedbackButtons["dislikeLabel"];
+  /** Stores the hover state of each button. */
+  hoverState?: CuiFeedbackButtons["hoverState"];
   /** Label for the feedback buttons group for assistive devices. */
   label?: CuiFeedbackButtons["label"];
   /** Label for the "like" button for assistive devices. Defaults to text for "Like". */
@@ -2255,6 +1875,8 @@ export type CuiFeedbackButtonsSolidJsProps = {
   "attr:dislike-label"?: CuiFeedbackButtons["dislikeLabel"];
   /** Label for the "dislike" button for assistive devices. Defaults to text for "Dislike". */
   "prop:dislikeLabel"?: CuiFeedbackButtons["dislikeLabel"];
+  /** Stores the hover state of each button. */
+  "prop:hoverState"?: CuiFeedbackButtons["hoverState"];
   /** Label for the feedback buttons group for assistive devices. */
   "prop:label"?: CuiFeedbackButtons["label"];
   /** Label for the "like" button for assistive devices. Defaults to text for "Like". */
@@ -2337,11 +1959,11 @@ export type CuiIconElementEvent<E = Event> = TypedEvent<CuiIcon, E>;
 export type CuiIconIconErrorElementEvent = CuiIconElementEvent<IconErrorEvent>;
 
 export type CuiIconProps = {
-  /** Determines if selected icon is displayed - requires slotted `selected` slot or `selectedUrl` to be set */
+  /** Determines if selected icon is displayed - requires slotted `selected-icon` or `selectedUrl` to be set */
   selected?: CuiIcon["selected"];
-  /** The name of the selected icon to draw */
+  /** the name of the selected icon to draw */
   "selected-name"?: CuiIcon["selectedName"];
-  /** The name of the selected icon to draw */
+  /** the name of the selected icon to draw */
   selectedName?: CuiIcon["selectedName"];
   /** A string that points to a selected icon URL */
   "selected-url"?: CuiIcon["selectedUrl"];
@@ -2365,11 +1987,11 @@ export type CuiIconProps = {
 };
 
 export type CuiIconSolidJsProps = {
-  /** Determines if selected icon is displayed - requires slotted `selected` slot or `selectedUrl` to be set */
+  /** Determines if selected icon is displayed - requires slotted `selected-icon` or `selectedUrl` to be set */
   "prop:selected"?: CuiIcon["selected"];
-  /** The name of the selected icon to draw */
+  /** the name of the selected icon to draw */
   "attr:selected-name"?: CuiIcon["selectedName"];
-  /** The name of the selected icon to draw */
+  /** the name of the selected icon to draw */
   "prop:selectedName"?: CuiIcon["selectedName"];
   /** A string that points to a selected icon URL */
   "attr:selected-url"?: CuiIcon["selectedUrl"];
@@ -2400,32 +2022,23 @@ export type CuiIconSolidJsProps = {
 export type CuiInputElementEvent<E = Event> = TypedEvent<CuiInput, E>;
 
 export type CuiInputProps = {
-  /** Controls the appearance of the input. */
+  /** Controls the appearance of the input */
   appearance?: CuiInput["appearance"];
-  /** Controls the size of the input. */
+  /** Controls the size of the input */
   size?: CuiInput["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiInput["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiInput["autoCapitalize"];
+  autocapitalize?: CuiInput["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  autocomplete?: CuiInput["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  autoComplete?: CuiInput["autoComplete"];
+  autocomplete?: CuiInput["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiInput["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiInput["autoFocus"];
+  autofocus?: CuiInput["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiInput["dir"];
   /** Disables the input. */
   disabled?: CuiInput["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiInput["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiInput["enterKeyHint"];
+  enterkeyhint?: CuiInput["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiInput["errorMessage"];
   /** The input's error message. */
@@ -2439,9 +2052,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   hideLabel?: CuiInput["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiInput["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiInput["inputMode"];
+  inputmode?: CuiInput["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiInput["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -2453,15 +2064,11 @@ information expected in the field. */
   /** The input's max attribute. */
   max?: CuiInput["max"];
   /** The input's maxlength attribute. */
-  maxlength?: CuiInput["maxLength"];
-  /** The input's maxlength attribute. */
-  maxLength?: CuiInput["maxLength"];
+  maxlength?: CuiInput["maxlength"];
   /** The input's min attribute. */
   min?: CuiInput["min"];
   /** The input's minlength attribute. */
-  minlength?: CuiInput["minLength"];
-  /** The input's minlength attribute. */
-  minLength?: CuiInput["minLength"];
+  minlength?: CuiInput["minlength"];
   /** The input's name attribute. */
   name?: CuiInput["name"];
   /** A pattern to validate input against. */
@@ -2469,15 +2076,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   placeholder?: CuiInput["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiInput["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiInput["readOnly"];
+  readonly?: CuiInput["readonly"];
   /** Makes the input a required field. */
   required?: CuiInput["required"];
   /** Enables spell checking on the input. */
-  spellcheck?: CuiInput["spellCheck"];
-  /** Enables spell checking on the input. */
-  spellCheck?: CuiInput["spellCheck"];
+  spellcheck?: CuiInput["spellcheck"];
   /** The input's step attribute. */
   step?: CuiInput["step"];
   /**  */
@@ -2498,32 +2101,23 @@ information expected in the field. */
 };
 
 export type CuiInputSolidJsProps = {
-  /** Controls the appearance of the input. */
+  /** Controls the appearance of the input */
   "prop:appearance"?: CuiInput["appearance"];
-  /** Controls the size of the input. */
+  /** Controls the size of the input */
   "prop:size"?: CuiInput["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiInput["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiInput["autoCapitalize"];
+  "prop:autocapitalize"?: CuiInput["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  "attr:autocomplete"?: CuiInput["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  "prop:autoComplete"?: CuiInput["autoComplete"];
+  "prop:autocomplete"?: CuiInput["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiInput["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiInput["autoFocus"];
+  "prop:autofocus"?: CuiInput["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiInput["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiInput["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiInput["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiInput["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiInput["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiInput["errorMessage"];
   /** The input's error message. */
@@ -2537,9 +2131,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiInput["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiInput["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiInput["inputMode"];
+  "prop:inputmode"?: CuiInput["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiInput["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -2551,15 +2143,11 @@ information expected in the field. */
   /** The input's max attribute. */
   "prop:max"?: CuiInput["max"];
   /** The input's maxlength attribute. */
-  "attr:maxlength"?: CuiInput["maxLength"];
-  /** The input's maxlength attribute. */
-  "prop:maxLength"?: CuiInput["maxLength"];
+  "prop:maxlength"?: CuiInput["maxlength"];
   /** The input's min attribute. */
   "prop:min"?: CuiInput["min"];
   /** The input's minlength attribute. */
-  "attr:minlength"?: CuiInput["minLength"];
-  /** The input's minlength attribute. */
-  "prop:minLength"?: CuiInput["minLength"];
+  "prop:minlength"?: CuiInput["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiInput["name"];
   /** A pattern to validate input against. */
@@ -2567,15 +2155,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   "prop:placeholder"?: CuiInput["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiInput["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiInput["readOnly"];
+  "prop:readonly"?: CuiInput["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiInput["required"];
   /** Enables spell checking on the input. */
-  "bool:spellcheck"?: CuiInput["spellCheck"];
-  /** Enables spell checking on the input. */
-  "prop:spellCheck"?: CuiInput["spellCheck"];
+  "prop:spellcheck"?: CuiInput["spellcheck"];
   /** The input's step attribute. */
   "prop:step"?: CuiInput["step"];
   /**  */
@@ -2601,6 +2185,9 @@ information expected in the field. */
 
 /** `CuiMenuGroup` component event */
 export type CuiMenuGroupElementEvent<E = Event> = TypedEvent<CuiMenuGroup, E>;
+/** `menu-group-select` event type */
+export type CuiMenuGroupMenuGroupSelectElementEvent =
+  CuiMenuGroupElementEvent<SelectedMenuItem>;
 
 export type CuiMenuGroupProps = {
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -2610,8 +2197,8 @@ export type CuiMenuGroupProps = {
   /** Determines if the elements inside the group are selectable as "single" (only one selected at a time) or "multiple" (checkbox behavior). */
   select?: CuiMenuGroup["select"];
 
-  /** Emitted when a menu item is selected within the group. */
-  "onmenu-group-select"?: (e: CuiMenuGroupElementEvent) => void;
+  /** Emitted when a menu item is selected in a group. */
+  "onmenu-group-select"?: (e: CuiMenuGroupMenuGroupSelectElementEvent) => void;
   /** Emitted when the component is ready. */
   onready?: (e: CuiMenuGroupElementEvent) => void;
 };
@@ -2623,8 +2210,8 @@ export type CuiMenuGroupSolidJsProps = {
   "prop:heading"?: CuiMenuGroup["heading"];
   /** Determines if the elements inside the group are selectable as "single" (only one selected at a time) or "multiple" (checkbox behavior). */
   "prop:select"?: CuiMenuGroup["select"];
-  /** Emitted when a menu item is selected within the group. */
-  "on:menu-group-select"?: (e: CuiMenuGroupElementEvent) => void;
+  /** Emitted when a menu item is selected in a group. */
+  "on:menu-group-select"?: (e: CuiMenuGroupMenuGroupSelectElementEvent) => void;
   /** Emitted when the component is ready. */
   "on:ready"?: (e: CuiMenuGroupElementEvent) => void;
 
@@ -3234,25 +2821,25 @@ export type CuiPaginationSolidJsProps = {
 export type CuiPersonaElementEvent<E = Event> = TypedEvent<CuiPersona, E>;
 
 export type CuiPersonaProps = {
-  /** Specifies whether the persona is out of office. */
+  /**  */
   "out-of-office"?: CuiPersona["outOfOffice"];
-  /** Specifies whether the persona is out of office. */
+  /**  */
   outOfOffice?: CuiPersona["outOfOffice"];
-  /** Specifies the presence of the persona. */
+  /**  */
   presence?: CuiPersona["presence"];
-  /** Specifies whether the persona should only display the presence icon. */
+  /**  */
   "presence-only"?: CuiPersona["presenceOnly"];
-  /** Specifies whether the persona should only display the presence icon. */
+  /**  */
   presenceOnly?: CuiPersona["presenceOnly"];
-  /** Specifies the size of the persona. */
+  /**  */
   size?: CuiPersona["size"];
-  /** Specifies the text alignment of the persona. */
+  /**  */
   "text-alignment"?: CuiPersona["textAlignment"];
-  /** Specifies the text alignment of the persona. */
+  /**  */
   textAlignment?: CuiPersona["textAlignment"];
-  /** Specifies the text position of the persona. */
+  /**  */
   "text-position"?: CuiPersona["textPosition"];
-  /** Specifies the text position of the persona. */
+  /**  */
   textPosition?: CuiPersona["textPosition"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiPersona["dir"];
@@ -3262,25 +2849,25 @@ export type CuiPersonaProps = {
 };
 
 export type CuiPersonaSolidJsProps = {
-  /** Specifies whether the persona is out of office. */
+  /**  */
   "bool:out-of-office"?: CuiPersona["outOfOffice"];
-  /** Specifies whether the persona is out of office. */
+  /**  */
   "prop:outOfOffice"?: CuiPersona["outOfOffice"];
-  /** Specifies the presence of the persona. */
+  /**  */
   "prop:presence"?: CuiPersona["presence"];
-  /** Specifies whether the persona should only display the presence icon. */
+  /**  */
   "bool:presence-only"?: CuiPersona["presenceOnly"];
-  /** Specifies whether the persona should only display the presence icon. */
+  /**  */
   "prop:presenceOnly"?: CuiPersona["presenceOnly"];
-  /** Specifies the size of the persona. */
+  /**  */
   "prop:size"?: CuiPersona["size"];
-  /** Specifies the text alignment of the persona. */
+  /**  */
   "attr:text-alignment"?: CuiPersona["textAlignment"];
-  /** Specifies the text alignment of the persona. */
+  /**  */
   "prop:textAlignment"?: CuiPersona["textAlignment"];
-  /** Specifies the text position of the persona. */
+  /**  */
   "attr:text-position"?: CuiPersona["textPosition"];
-  /** Specifies the text position of the persona. */
+  /**  */
   "prop:textPosition"?: CuiPersona["textPosition"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiPersona["dir"];
@@ -3311,7 +2898,7 @@ export type CuiPopOverProps = {
   "fixed-placement"?: CuiPopOver["fixedPlacement"];
   /** Set the popup to use a fixed position strategy. The default strategy works well in most cases, but if overflow is clipped, using a fixed position strategy can often workaround it. */
   fixedPlacement?: CuiPopOver["fixedPlacement"];
-  /** The heading text. Alternatively, you can use the `heading` slot. */
+  /** The heading text. Alternatively, you can use the `he ading` slot. */
   heading?: CuiPopOver["heading"];
   /** Hides the arrow. */
   "hide-arrow"?: CuiPopOver["hideArrow"];
@@ -3429,7 +3016,7 @@ export type CuiPopOverSolidJsProps = {
   "bool:fixed-placement"?: CuiPopOver["fixedPlacement"];
   /** Set the popup to use a fixed position strategy. The default strategy works well in most cases, but if overflow is clipped, using a fixed position strategy can often workaround it. */
   "prop:fixedPlacement"?: CuiPopOver["fixedPlacement"];
-  /** The heading text. Alternatively, you can use the `heading` slot. */
+  /** The heading text. Alternatively, you can use the `he ading` slot. */
   "prop:heading"?: CuiPopOver["heading"];
   /** Hides the arrow. */
   "bool:hide-arrow"?: CuiPopOver["hideArrow"];
@@ -3709,9 +3296,7 @@ export type CuiRadioGroupElementEvent<E = Event> = TypedEvent<CuiRadioGroup, E>;
 
 export type CuiRadioGroupProps = {
   /** Focus on the input on page load. */
-  autofocus?: CuiRadioGroup["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiRadioGroup["autoFocus"];
+  autofocus?: CuiRadioGroup["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiRadioGroup["dir"];
   /** Disables the input. */
@@ -3741,9 +3326,7 @@ export type CuiRadioGroupProps = {
   /** The input's name attribute. */
   name?: CuiRadioGroup["name"];
   /** Makes the input readonly. */
-  readonly?: CuiRadioGroup["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiRadioGroup["readOnly"];
+  readonly?: CuiRadioGroup["readonly"];
   /** Makes the input a required field. */
   required?: CuiRadioGroup["required"];
   /** The input's value attribute. */
@@ -3763,9 +3346,7 @@ export type CuiRadioGroupProps = {
 
 export type CuiRadioGroupSolidJsProps = {
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiRadioGroup["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiRadioGroup["autoFocus"];
+  "prop:autofocus"?: CuiRadioGroup["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiRadioGroup["dir"];
   /** Disables the input. */
@@ -3795,9 +3376,7 @@ export type CuiRadioGroupSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiRadioGroup["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiRadioGroup["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiRadioGroup["readOnly"];
+  "prop:readonly"?: CuiRadioGroup["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiRadioGroup["required"];
   /** The input's value attribute. */
@@ -3824,9 +3403,7 @@ export type CuiRadioElementEvent<E = Event> = TypedEvent<CuiRadio, E>;
 
 export type CuiRadioProps = {
   /** Focus on the radio on page load. */
-  autofocus?: CuiRadio["autoFocus"];
-  /** Focus on the radio on page load. */
-  autoFocus?: CuiRadio["autoFocus"];
+  autofocus?: CuiRadio["autofocus"];
   /** This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value. */
   checked?: CuiRadio["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -3840,9 +3417,7 @@ export type CuiRadioProps = {
   /** The input's label. Alternatively, you can use the default slot. */
   label?: CuiRadio["label"];
   /** Makes the input readonly. */
-  readonly?: CuiRadio["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiRadio["readOnly"];
+  readonly?: CuiRadio["readonly"];
   /** The radio's value attribute. */
   value?: CuiRadio["value"];
   /** The layout direction of the radio. */
@@ -3860,9 +3435,7 @@ export type CuiRadioProps = {
 
 export type CuiRadioSolidJsProps = {
   /** Focus on the radio on page load. */
-  "bool:autofocus"?: CuiRadio["autoFocus"];
-  /** Focus on the radio on page load. */
-  "prop:autoFocus"?: CuiRadio["autoFocus"];
+  "prop:autofocus"?: CuiRadio["autofocus"];
   /** This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value. */
   "prop:checked"?: CuiRadio["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -3876,9 +3449,7 @@ export type CuiRadioSolidJsProps = {
   /** The input's label. Alternatively, you can use the default slot. */
   "prop:label"?: CuiRadio["label"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiRadio["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiRadio["readOnly"];
+  "prop:readonly"?: CuiRadio["readonly"];
   /** The radio's value attribute. */
   "prop:value"?: CuiRadio["value"];
   /** The layout direction of the radio. */
@@ -4183,28 +3754,20 @@ export type CuiRichTextEditorProps = {
   value?: CuiRichTextEditor["value"];
   /** The `appearance` prop can change how the text area is filled */
   appearance?: CuiRichTextEditor["appearance"];
-  /** Controls the size of the text area. */
+  /**  */
   size?: CuiRichTextEditor["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiRichTextEditor["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiRichTextEditor["autoCapitalize"];
+  autocapitalize?: CuiRichTextEditor["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autocomplete?: CuiRichTextEditor["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autoComplete?: CuiRichTextEditor["autoComplete"];
+  autocomplete?: CuiRichTextEditor["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiRichTextEditor["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiRichTextEditor["autoFocus"];
+  autofocus?: CuiRichTextEditor["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiRichTextEditor["dir"];
   /** Disables the input. */
   disabled?: CuiRichTextEditor["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiRichTextEditor["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiRichTextEditor["enterKeyHint"];
+  enterkeyhint?: CuiRichTextEditor["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiRichTextEditor["errorMessage"];
   /** The input's error message. */
@@ -4218,9 +3781,7 @@ export type CuiRichTextEditorProps = {
   /** Hides the input label and help text. */
   hideLabel?: CuiRichTextEditor["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiRichTextEditor["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiRichTextEditor["inputMode"];
+  inputmode?: CuiRichTextEditor["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiRichTextEditor["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4230,21 +3791,15 @@ export type CuiRichTextEditorProps = {
   /** The position of the label */
   labelPosition?: CuiRichTextEditor["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  maxlength?: CuiRichTextEditor["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  maxLength?: CuiRichTextEditor["maxLength"];
+  maxlength?: CuiRichTextEditor["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  minlength?: CuiRichTextEditor["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  minLength?: CuiRichTextEditor["minLength"];
+  minlength?: CuiRichTextEditor["minlength"];
   /** The input's name attribute. */
   name?: CuiRichTextEditor["name"];
   /** The textarea's placeholder text. */
   placeholder?: CuiRichTextEditor["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiRichTextEditor["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiRichTextEditor["readOnly"];
+  readonly?: CuiRichTextEditor["readonly"];
   /** Makes the input a required field. */
   required?: CuiRichTextEditor["required"];
   /** Controls how the textarea can be resized. */
@@ -4547,28 +4102,20 @@ export type CuiRichTextEditorSolidJsProps = {
   "prop:value"?: CuiRichTextEditor["value"];
   /** The `appearance` prop can change how the text area is filled */
   "prop:appearance"?: CuiRichTextEditor["appearance"];
-  /** Controls the size of the text area. */
+  /**  */
   "prop:size"?: CuiRichTextEditor["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiRichTextEditor["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiRichTextEditor["autoCapitalize"];
+  "prop:autocapitalize"?: CuiRichTextEditor["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "attr:autocomplete"?: CuiRichTextEditor["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "prop:autoComplete"?: CuiRichTextEditor["autoComplete"];
+  "prop:autocomplete"?: CuiRichTextEditor["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiRichTextEditor["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiRichTextEditor["autoFocus"];
+  "prop:autofocus"?: CuiRichTextEditor["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiRichTextEditor["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiRichTextEditor["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiRichTextEditor["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiRichTextEditor["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiRichTextEditor["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiRichTextEditor["errorMessage"];
   /** The input's error message. */
@@ -4582,9 +4129,7 @@ export type CuiRichTextEditorSolidJsProps = {
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiRichTextEditor["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiRichTextEditor["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiRichTextEditor["inputMode"];
+  "prop:inputmode"?: CuiRichTextEditor["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiRichTextEditor["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4594,21 +4139,15 @@ export type CuiRichTextEditorSolidJsProps = {
   /** The position of the label */
   "prop:labelPosition"?: CuiRichTextEditor["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  "attr:maxlength"?: CuiRichTextEditor["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  "prop:maxLength"?: CuiRichTextEditor["maxLength"];
+  "prop:maxlength"?: CuiRichTextEditor["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  "attr:minlength"?: CuiRichTextEditor["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  "prop:minLength"?: CuiRichTextEditor["minLength"];
+  "prop:minlength"?: CuiRichTextEditor["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiRichTextEditor["name"];
   /** The textarea's placeholder text. */
   "prop:placeholder"?: CuiRichTextEditor["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiRichTextEditor["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiRichTextEditor["readOnly"];
+  "prop:readonly"?: CuiRichTextEditor["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiRichTextEditor["required"];
   /** Controls how the textarea can be resized. */
@@ -4640,32 +4179,23 @@ export type CuiRichTextEditorSolidJsProps = {
 export type CuiSearchBoxElementEvent<E = Event> = TypedEvent<CuiSearchBox, E>;
 
 export type CuiSearchBoxProps = {
-  /** Controls the appearance of the input. */
+  /** Controls the appearance of the input */
   appearance?: CuiSearchBox["appearance"];
-  /** Controls the size of the input. */
+  /** Controls the size of the input */
   size?: CuiSearchBox["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiSearchBox["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiSearchBox["autoCapitalize"];
+  autocapitalize?: CuiSearchBox["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  autocomplete?: CuiSearchBox["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  autoComplete?: CuiSearchBox["autoComplete"];
+  autocomplete?: CuiSearchBox["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiSearchBox["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSearchBox["autoFocus"];
+  autofocus?: CuiSearchBox["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSearchBox["dir"];
   /** Disables the input. */
   disabled?: CuiSearchBox["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiSearchBox["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiSearchBox["enterKeyHint"];
+  enterkeyhint?: CuiSearchBox["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiSearchBox["errorMessage"];
   /** The input's error message. */
@@ -4679,9 +4209,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   hideLabel?: CuiSearchBox["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiSearchBox["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiSearchBox["inputMode"];
+  inputmode?: CuiSearchBox["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiSearchBox["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4693,15 +4221,11 @@ information expected in the field. */
   /** The input's max attribute. */
   max?: CuiSearchBox["max"];
   /** The input's maxlength attribute. */
-  maxlength?: CuiSearchBox["maxLength"];
-  /** The input's maxlength attribute. */
-  maxLength?: CuiSearchBox["maxLength"];
+  maxlength?: CuiSearchBox["maxlength"];
   /** The input's min attribute. */
   min?: CuiSearchBox["min"];
   /** The input's minlength attribute. */
-  minlength?: CuiSearchBox["minLength"];
-  /** The input's minlength attribute. */
-  minLength?: CuiSearchBox["minLength"];
+  minlength?: CuiSearchBox["minlength"];
   /** The input's name attribute. */
   name?: CuiSearchBox["name"];
   /** A pattern to validate input against. */
@@ -4709,15 +4233,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   placeholder?: CuiSearchBox["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiSearchBox["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSearchBox["readOnly"];
+  readonly?: CuiSearchBox["readonly"];
   /** Makes the input a required field. */
   required?: CuiSearchBox["required"];
   /** Enables spell checking on the input. */
-  spellcheck?: CuiSearchBox["spellCheck"];
-  /** Enables spell checking on the input. */
-  spellCheck?: CuiSearchBox["spellCheck"];
+  spellcheck?: CuiSearchBox["spellcheck"];
   /** The input's step attribute. */
   step?: CuiSearchBox["step"];
   /**  */
@@ -4742,32 +4262,23 @@ information expected in the field. */
 };
 
 export type CuiSearchBoxSolidJsProps = {
-  /** Controls the appearance of the input. */
+  /** Controls the appearance of the input */
   "prop:appearance"?: CuiSearchBox["appearance"];
-  /** Controls the size of the input. */
+  /** Controls the size of the input */
   "prop:size"?: CuiSearchBox["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiSearchBox["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiSearchBox["autoCapitalize"];
+  "prop:autocapitalize"?: CuiSearchBox["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  "attr:autocomplete"?: CuiSearchBox["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  "prop:autoComplete"?: CuiSearchBox["autoComplete"];
+  "prop:autocomplete"?: CuiSearchBox["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSearchBox["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSearchBox["autoFocus"];
+  "prop:autofocus"?: CuiSearchBox["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSearchBox["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiSearchBox["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiSearchBox["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiSearchBox["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiSearchBox["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiSearchBox["errorMessage"];
   /** The input's error message. */
@@ -4781,9 +4292,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiSearchBox["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiSearchBox["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiSearchBox["inputMode"];
+  "prop:inputmode"?: CuiSearchBox["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiSearchBox["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4795,15 +4304,11 @@ information expected in the field. */
   /** The input's max attribute. */
   "prop:max"?: CuiSearchBox["max"];
   /** The input's maxlength attribute. */
-  "attr:maxlength"?: CuiSearchBox["maxLength"];
-  /** The input's maxlength attribute. */
-  "prop:maxLength"?: CuiSearchBox["maxLength"];
+  "prop:maxlength"?: CuiSearchBox["maxlength"];
   /** The input's min attribute. */
   "prop:min"?: CuiSearchBox["min"];
   /** The input's minlength attribute. */
-  "attr:minlength"?: CuiSearchBox["minLength"];
-  /** The input's minlength attribute. */
-  "prop:minLength"?: CuiSearchBox["minLength"];
+  "prop:minlength"?: CuiSearchBox["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiSearchBox["name"];
   /** A pattern to validate input against. */
@@ -4811,15 +4316,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   "prop:placeholder"?: CuiSearchBox["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSearchBox["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSearchBox["readOnly"];
+  "prop:readonly"?: CuiSearchBox["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSearchBox["required"];
   /** Enables spell checking on the input. */
-  "bool:spellcheck"?: CuiSearchBox["spellCheck"];
-  /** Enables spell checking on the input. */
-  "prop:spellCheck"?: CuiSearchBox["spellCheck"];
+  "prop:spellcheck"?: CuiSearchBox["spellcheck"];
   /** The input's step attribute. */
   "prop:step"?: CuiSearchBox["step"];
   /**  */
@@ -4851,18 +4352,16 @@ information expected in the field. */
 export type CuiSelectElementEvent<E = Event> = TypedEvent<CuiSelect, E>;
 
 export type CuiSelectProps = {
-  /** Controls the appearance of the select. */
+  /**  */
   appearance?: CuiSelect["appearance"];
-  /** Placeholder text displayed when no option is selected. */
+  /**  */
   placeholder?: CuiSelect["placeholder"];
-  /** Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute. */
+  /**  */
   "select-size"?: CuiSelect["selectSize"];
-  /** Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute. */
+  /**  */
   selectSize?: CuiSelect["selectSize"];
   /** Focus on the input on page load. */
-  autofocus?: CuiSelect["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSelect["autoFocus"];
+  autofocus?: CuiSelect["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSelect["dir"];
   /** Disables the input. */
@@ -4892,9 +4391,7 @@ export type CuiSelectProps = {
   /** The input's name attribute. */
   name?: CuiSelect["name"];
   /** Makes the input readonly. */
-  readonly?: CuiSelect["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSelect["readOnly"];
+  readonly?: CuiSelect["readonly"];
   /** Makes the input a required field. */
   required?: CuiSelect["required"];
   /** This attribute represents the number of rows in the list that should be visible at one time * */
@@ -4911,18 +4408,16 @@ export type CuiSelectProps = {
 };
 
 export type CuiSelectSolidJsProps = {
-  /** Controls the appearance of the select. */
+  /**  */
   "prop:appearance"?: CuiSelect["appearance"];
-  /** Placeholder text displayed when no option is selected. */
+  /**  */
   "prop:placeholder"?: CuiSelect["placeholder"];
-  /** Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute. */
+  /**  */
   "attr:select-size"?: CuiSelect["selectSize"];
-  /** Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute. */
+  /**  */
   "prop:selectSize"?: CuiSelect["selectSize"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSelect["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSelect["autoFocus"];
+  "prop:autofocus"?: CuiSelect["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSelect["dir"];
   /** Disables the input. */
@@ -4952,9 +4447,7 @@ export type CuiSelectSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiSelect["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSelect["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSelect["readOnly"];
+  "prop:readonly"?: CuiSelect["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSelect["required"];
   /** This attribute represents the number of rows in the list that should be visible at one time * */
@@ -5017,9 +4510,9 @@ export type CuiSideNavSolidJsProps = {
 export type CuiSkeletonElementEvent<E = Event> = TypedEvent<CuiSkeleton, E>;
 
 export type CuiSkeletonProps = {
-  /** The animation type of the skeleton. */
+  /**  */
   animation?: CuiSkeleton["animation"];
-  /** The appearance of the skeleton. */
+  /**  */
   appearance?: CuiSkeleton["appearance"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSkeleton["dir"];
@@ -5031,9 +4524,9 @@ export type CuiSkeletonProps = {
 };
 
 export type CuiSkeletonSolidJsProps = {
-  /** The animation type of the skeleton. */
+  /**  */
   "prop:animation"?: CuiSkeleton["animation"];
-  /** The appearance of the skeleton. */
+  /**  */
   "prop:appearance"?: CuiSkeleton["appearance"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSkeleton["dir"];
@@ -5074,27 +4567,18 @@ export type CuiSliderProps = {
   /**  */
   type?: CuiSlider["type"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiSlider["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiSlider["autoCapitalize"];
+  autocapitalize?: CuiSlider["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  autocomplete?: CuiSlider["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  autoComplete?: CuiSlider["autoComplete"];
+  autocomplete?: CuiSlider["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiSlider["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSlider["autoFocus"];
+  autofocus?: CuiSlider["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSlider["dir"];
   /** Disables the input. */
   disabled?: CuiSlider["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiSlider["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiSlider["enterKeyHint"];
+  enterkeyhint?: CuiSlider["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiSlider["errorMessage"];
   /** The input's error message. */
@@ -5108,9 +4592,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   hideLabel?: CuiSlider["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiSlider["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiSlider["inputMode"];
+  inputmode?: CuiSlider["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiSlider["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -5120,13 +4602,9 @@ information expected in the field. */
   /** The position of the label */
   labelPosition?: CuiSlider["labelPosition"];
   /** The input's maxlength attribute. */
-  maxlength?: CuiSlider["maxLength"];
-  /** The input's maxlength attribute. */
-  maxLength?: CuiSlider["maxLength"];
+  maxlength?: CuiSlider["maxlength"];
   /** The input's minlength attribute. */
-  minlength?: CuiSlider["minLength"];
-  /** The input's minlength attribute. */
-  minLength?: CuiSlider["minLength"];
+  minlength?: CuiSlider["minlength"];
   /** The input's name attribute. */
   name?: CuiSlider["name"];
   /** A pattern to validate input against. */
@@ -5134,15 +4612,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   placeholder?: CuiSlider["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiSlider["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSlider["readOnly"];
+  readonly?: CuiSlider["readonly"];
   /** Makes the input a required field. */
   required?: CuiSlider["required"];
   /** Enables spell checking on the input. */
-  spellcheck?: CuiSlider["spellCheck"];
-  /** Enables spell checking on the input. */
-  spellCheck?: CuiSlider["spellCheck"];
+  spellcheck?: CuiSlider["spellcheck"];
   /** The input's value attribute. */
   value?: CuiSlider["value"];
   /** Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. */
@@ -5172,27 +4646,18 @@ export type CuiSliderSolidJsProps = {
   /**  */
   "prop:type"?: CuiSlider["type"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiSlider["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiSlider["autoCapitalize"];
+  "prop:autocapitalize"?: CuiSlider["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  "attr:autocomplete"?: CuiSlider["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  "prop:autoComplete"?: CuiSlider["autoComplete"];
+  "prop:autocomplete"?: CuiSlider["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSlider["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSlider["autoFocus"];
+  "prop:autofocus"?: CuiSlider["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSlider["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiSlider["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiSlider["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiSlider["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiSlider["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiSlider["errorMessage"];
   /** The input's error message. */
@@ -5206,9 +4671,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiSlider["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiSlider["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiSlider["inputMode"];
+  "prop:inputmode"?: CuiSlider["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiSlider["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -5218,13 +4681,9 @@ information expected in the field. */
   /** The position of the label */
   "prop:labelPosition"?: CuiSlider["labelPosition"];
   /** The input's maxlength attribute. */
-  "attr:maxlength"?: CuiSlider["maxLength"];
-  /** The input's maxlength attribute. */
-  "prop:maxLength"?: CuiSlider["maxLength"];
+  "prop:maxlength"?: CuiSlider["maxlength"];
   /** The input's minlength attribute. */
-  "attr:minlength"?: CuiSlider["minLength"];
-  /** The input's minlength attribute. */
-  "prop:minLength"?: CuiSlider["minLength"];
+  "prop:minlength"?: CuiSlider["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiSlider["name"];
   /** A pattern to validate input against. */
@@ -5232,15 +4691,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   "prop:placeholder"?: CuiSlider["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSlider["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSlider["readOnly"];
+  "prop:readonly"?: CuiSlider["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSlider["required"];
   /** Enables spell checking on the input. */
-  "bool:spellcheck"?: CuiSlider["spellCheck"];
-  /** Enables spell checking on the input. */
-  "prop:spellCheck"?: CuiSlider["spellCheck"];
+  "prop:spellcheck"?: CuiSlider["spellcheck"];
   /** The input's value attribute. */
   "prop:value"?: CuiSlider["value"];
   /** Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. */
@@ -5264,9 +4719,9 @@ information expected in the field. */
 export type CuiSpinnerElementEvent<E = Event> = TypedEvent<CuiSpinner, E>;
 
 export type CuiSpinnerProps = {
-  /** Controls the appearance of the spinner. */
+  /** Controls the appearance of the input */
   appearance?: CuiSpinner["appearance"];
-  /** Controls the size of the spinner. */
+  /** Controls the size of the input */
   size?: CuiSpinner["size"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSpinner["dir"];
@@ -5282,9 +4737,9 @@ export type CuiSpinnerProps = {
 };
 
 export type CuiSpinnerSolidJsProps = {
-  /** Controls the appearance of the spinner. */
+  /** Controls the appearance of the input */
   "prop:appearance"?: CuiSpinner["appearance"];
-  /** Controls the size of the spinner. */
+  /** Controls the size of the input */
   "prop:size"?: CuiSpinner["size"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSpinner["dir"];
@@ -5308,9 +4763,7 @@ export type CuiSwitchElementEvent<E = Event> = TypedEvent<CuiSwitch, E>;
 
 export type CuiSwitchProps = {
   /** Focus on the input on page load. */
-  autofocus?: CuiSwitch["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSwitch["autoFocus"];
+  autofocus?: CuiSwitch["autofocus"];
   /** Draws the switch in a checked state. */
   checked?: CuiSwitch["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -5340,9 +4793,7 @@ export type CuiSwitchProps = {
   /** The input's name attribute. */
   name?: CuiSwitch["name"];
   /** Makes the input readonly. */
-  readonly?: CuiSwitch["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSwitch["readOnly"];
+  readonly?: CuiSwitch["readonly"];
   /** Makes the input a required field. */
   required?: CuiSwitch["required"];
   /** The input's value attribute. */
@@ -5362,9 +4813,7 @@ export type CuiSwitchProps = {
 
 export type CuiSwitchSolidJsProps = {
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSwitch["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSwitch["autoFocus"];
+  "prop:autofocus"?: CuiSwitch["autofocus"];
   /** Draws the switch in a checked state. */
   "prop:checked"?: CuiSwitch["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -5394,9 +4843,7 @@ export type CuiSwitchSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiSwitch["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSwitch["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSwitch["readOnly"];
+  "prop:readonly"?: CuiSwitch["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSwitch["required"];
   /** The input's value attribute. */
@@ -5581,9 +5028,7 @@ export type CuiTagProps = {
   /** A Tag has three sizes */
   size?: CuiTag["size"];
   /** Auto focuses the component on page load. */
-  autofocus?: CuiTag["autoFocus"];
-  /** Auto focuses the component on page load. */
-  autoFocus?: CuiTag["autoFocus"];
+  autofocus?: CuiTag["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiTag["dir"];
 
@@ -5613,9 +5058,7 @@ export type CuiTagSolidJsProps = {
   /** A Tag has three sizes */
   "prop:size"?: CuiTag["size"];
   /** Auto focuses the component on page load. */
-  "bool:autofocus"?: CuiTag["autoFocus"];
-  /** Auto focuses the component on page load. */
-  "prop:autoFocus"?: CuiTag["autoFocus"];
+  "prop:autofocus"?: CuiTag["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiTag["dir"];
   /** custom event that indicates when the dismiss icon has been clicked */
@@ -5655,7 +5098,7 @@ export type CuiTeachingPopoverProps = {
   "header-text"?: CuiTeachingPopover["headerText"];
   /** The header text. Displays a string like "Tips" in caption1 strong style. */
   headerText?: CuiTeachingPopover["headerText"];
-  /** The heading text. Alternatively, you can use the `heading` slot. */
+  /** The heading text. Alternatively, you can use the `he ading` slot. */
   heading?: CuiTeachingPopover["heading"];
   /** Hides the arrow. */
   "hide-arrow"?: CuiTeachingPopover["hideArrow"];
@@ -5789,7 +5232,7 @@ export type CuiTeachingPopoverSolidJsProps = {
   "attr:header-text"?: CuiTeachingPopover["headerText"];
   /** The header text. Displays a string like "Tips" in caption1 strong style. */
   "prop:headerText"?: CuiTeachingPopover["headerText"];
-  /** The heading text. Alternatively, you can use the `heading` slot. */
+  /** The heading text. Alternatively, you can use the `he ading` slot. */
   "prop:heading"?: CuiTeachingPopover["heading"];
   /** Hides the arrow. */
   "bool:hide-arrow"?: CuiTeachingPopover["hideArrow"];
@@ -5922,28 +5365,20 @@ export type CuiTextAreaElementEvent<E = Event> = TypedEvent<CuiTextArea, E>;
 export type CuiTextAreaProps = {
   /** The `appearance` prop can change how the text area is filled */
   appearance?: CuiTextArea["appearance"];
-  /** Controls the size of the text area. */
+  /**  */
   size?: CuiTextArea["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiTextArea["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiTextArea["autoCapitalize"];
+  autocapitalize?: CuiTextArea["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autocomplete?: CuiTextArea["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autoComplete?: CuiTextArea["autoComplete"];
+  autocomplete?: CuiTextArea["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiTextArea["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiTextArea["autoFocus"];
+  autofocus?: CuiTextArea["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiTextArea["dir"];
   /** Disables the input. */
   disabled?: CuiTextArea["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiTextArea["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiTextArea["enterKeyHint"];
+  enterkeyhint?: CuiTextArea["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiTextArea["errorMessage"];
   /** The input's error message. */
@@ -5957,9 +5392,7 @@ export type CuiTextAreaProps = {
   /** Hides the input label and help text. */
   hideLabel?: CuiTextArea["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiTextArea["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiTextArea["inputMode"];
+  inputmode?: CuiTextArea["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiTextArea["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -5969,21 +5402,15 @@ export type CuiTextAreaProps = {
   /** The position of the label */
   labelPosition?: CuiTextArea["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  maxlength?: CuiTextArea["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  maxLength?: CuiTextArea["maxLength"];
+  maxlength?: CuiTextArea["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  minlength?: CuiTextArea["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  minLength?: CuiTextArea["minLength"];
+  minlength?: CuiTextArea["minlength"];
   /** The input's name attribute. */
   name?: CuiTextArea["name"];
   /** The textarea's placeholder text. */
   placeholder?: CuiTextArea["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiTextArea["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiTextArea["readOnly"];
+  readonly?: CuiTextArea["readonly"];
   /** Makes the input a required field. */
   required?: CuiTextArea["required"];
   /** Controls how the textarea can be resized. */
@@ -6010,28 +5437,20 @@ export type CuiTextAreaProps = {
 export type CuiTextAreaSolidJsProps = {
   /** The `appearance` prop can change how the text area is filled */
   "prop:appearance"?: CuiTextArea["appearance"];
-  /** Controls the size of the text area. */
+  /**  */
   "prop:size"?: CuiTextArea["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiTextArea["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiTextArea["autoCapitalize"];
+  "prop:autocapitalize"?: CuiTextArea["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "attr:autocomplete"?: CuiTextArea["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "prop:autoComplete"?: CuiTextArea["autoComplete"];
+  "prop:autocomplete"?: CuiTextArea["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiTextArea["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiTextArea["autoFocus"];
+  "prop:autofocus"?: CuiTextArea["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiTextArea["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiTextArea["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiTextArea["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiTextArea["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiTextArea["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiTextArea["errorMessage"];
   /** The input's error message. */
@@ -6045,9 +5464,7 @@ export type CuiTextAreaSolidJsProps = {
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiTextArea["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiTextArea["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiTextArea["inputMode"];
+  "prop:inputmode"?: CuiTextArea["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiTextArea["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -6057,21 +5474,15 @@ export type CuiTextAreaSolidJsProps = {
   /** The position of the label */
   "prop:labelPosition"?: CuiTextArea["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  "attr:maxlength"?: CuiTextArea["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  "prop:maxLength"?: CuiTextArea["maxLength"];
+  "prop:maxlength"?: CuiTextArea["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  "attr:minlength"?: CuiTextArea["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  "prop:minLength"?: CuiTextArea["minLength"];
+  "prop:minlength"?: CuiTextArea["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiTextArea["name"];
   /** The textarea's placeholder text. */
   "prop:placeholder"?: CuiTextArea["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiTextArea["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiTextArea["readOnly"];
+  "prop:readonly"?: CuiTextArea["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiTextArea["required"];
   /** Controls how the textarea can be resized. */
@@ -6430,10 +5841,6 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--accordion-item-disabled-fg-color`: The foreground color when the accordion item is disabled. (default: `undefined`)
-   * - `--accordion-item-fg-color`: The foreground color of the accordion item. (default: `undefined`)
-   * - `--accordion-item-focus-border-color`: The border color when the accordion item is focused. (default: `undefined`)
-   * - `--accordion-item-icon-down-start-transform`: The transform applied to the expand/collapse icon. (default: `undefined`)
    * - `--accordion-item-border-width`: Sets border width. (default: `undefined`)
    * - `--accordion-item-focus-width`: Sets focus width. (default: `undefined`)
    * - `--accordion-item-font-size`: Sets font size. (default: `undefined`)
@@ -6443,12 +5850,15 @@ export type CustomElements = {
    * - `--accordion-item-padding-x`: Sets horizontal padding. (default: `undefined`)
    * - `--accordion-item-bg-color`: Sets background color. (default: `undefined`)
    * - `--accordion-item-border-color`: Sets border color. (default: `undefined`)
+   * - `--accordion-item-fg-color`: Sets foreground color. (default: `undefined`)
    * - `--accordion-item-disabled-bg-color`: Sets background color of accordion-item when disabled. (default: `undefined`)
    * - `--accordion-item-disabled-border-color`: Sets border color of accordion-item when disabled. (default: `undefined`)
+   * - `--accordion-item-disabled-fg-color`: Sets foreground color of accordion-item when disabled. (default: `undefined`)
    * - `--accordion-item-hover-bg-color`: Sets background color of accordion-item when hovered. (default: `undefined`)
    * - `--accordion-item-hover-border-color`: Sets border color of accordion-item when hovered. (default: `undefined`)
    * - `--accordion-item-hover-fg-color`: Sets foreground color of accordion-item when hovered. (default: `undefined`)
    * - `--accordion-item-focus-bg-color`: Sets background color of accordion-item when focused. (default: `undefined`)
+   * - `--accordion-item-focus-border-color`: the border color of accordion-item when focused. (default: `undefined`)
    * - `--accordion-item-focus-fg-color`: Sets foreground color of accordion-item when focused. (default: `undefined`)
    * - `--accordion-item-active-bg-color`: Sets background color of accordion-item when active. (default: `undefined`)
    * - `--accordion-item-active-border-color`: Sets border color of accordion-item when active. (default: `undefined`)
@@ -6463,6 +5873,7 @@ export type CustomElements = {
    * - `--accordion-item-animation-duration`: The duration of the accordion item animation. (default: `undefined`)
    * - `--accordion-item-animation-timing-function`: The timing function of the accordion item animation. (default: `undefined`)
    * - `--accordion-item-icon-transition`: The transition for the icon when the state changes. (default: `undefined`)
+   * - `--accordion-item-icon-down-start-transform`: The starting transform for the down icon when the icon position is 'start'. (default: `undefined`)
    * - `--accordion-item-icon-down-end-transform`: The starting transform for the down icon when the icon position is 'end'. (default: `undefined`)
    *
    * ## CSS Parts
@@ -6539,7 +5950,7 @@ export type CustomElements = {
    * - `loading-label`/`loadingLabel`: The default progress text in loading.
    * - `loading-stop-generation-button-label`/`stopGenerationButtonLabel`: The label of the stop generation button in the loading state.
    * - `max-response-count`/`maxResponseCount`: The maximum number of responses in the conversation.
-   * - `maxlength`/`maxLength`: The maximum number of characters allowed for the input.
+   * - `maxlength`: The maximum number of characters allowed for the input.
    * - `message-label`/`messageLabel`: The label for the AI Chat messages for assistive technologies before reading the content of the message.
    * - `placeholder`: The placeholder text for the input.
    * - `prompt-guide`/`promptGuide`: Show the prompt guide button. This will also hide the refresh button.
@@ -6549,7 +5960,6 @@ export type CustomElements = {
    * - `suggestions-label`/`suggestionsLabel`: The label for the suggestions for assistive technologies before reading the content of the suggestions.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `inputCount`: The number of user inputs that have occurred in this conversation. (property only) (readonly)
-   * - `maxlength`: The maximum number of characters allowed for the input. (property only)
    * - `responseCount`: The number of responses that have occurred in this conversation. (property only) (readonly)
    * - `suggestions`: The placeholder text for the input. (property only)
    * - `transcript`: A record of the conversation. (property only)
@@ -6631,7 +6041,7 @@ export type CustomElements = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `active`: Indicates whether the avatar is in an active state.
-   * - `active-appearance`/`activeAppearance`: Indicates the appearance of the active state.
+   * - `active-appearance`/`activeAppearance`: undefined
    * - `color`: Defines the color theme of the avatar.
    * - `id-for-color`/`idForColor`: Property to determine the color based on an ID
    * - `name`: The name of the avatar user
@@ -6660,17 +6070,14 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--avatar-font-size`: Determines the avatar font size. (default: `undefined`)
-   * - `--avatar-active-color`: The color used for the active state indicator. (default: `undefined`)
-   * - `--avatar-active-ring-color`: The color of the active ring around the avatar. (default: `undefined`)
-   * - `--avatar-indicator-background-color`: The background color of the status indicator. (default: `undefined`)
-   * - `--avatar-indicator-border-width`: The border width of the status indicator. (default: `undefined`)
-   * - `--avatar-indicator-border-color`: The border color of the status indicator. (default: `undefined`)
-   * - `--avatar-indicator-border-radius`: The border radius of the status indicator. (default: `undefined`)
+   * - `--avatar-font-size`: determine the avatar font size. (default: `undefined`)
    * - `--avatar-bg-color`: determine the background color. (default: `undefined`)
    * - `--avatar-size`: determine the avatar size. (default: `undefined`)
    * - `--avatar-border-radius`: determine a round or square shape of the avatar. (default: `undefined`)
    * - `--avatar-indicator-bg-color`: determine the background color of the status indicator. (default: `undefined`)
+   * - `--avatar-indicator-border-width`: determine the border width of the status indicator. (default: `undefined`)
+   * - `--avatar-indicator-border-color`: determine the border color of the status indicator. (default: `undefined`)
+   * - `--avatar-indicator-border-radius`: determine the border radius of the status indicator. (default: `undefined`)
    * - `--avatar-indicator-color`: determine the color of the status indicator. (default: `undefined`)
    * - `--avatar-indicator-size`: determine the size of the status indicator. (default: `undefined`)
    * - `--avatar-indicator-padding`: determine the padding of the status indicator. (default: `undefined`)
@@ -6745,7 +6152,7 @@ export type CustomElements = {
    *
    * - `active`: Defines active state of the breadcrumb.
    * - `size`: The size of the breadcrumb.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets `aria-current` on the div.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `href`: When set, the underlying button will be rendered as an `<a>` with this `href`
@@ -6754,7 +6161,6 @@ export type CustomElements = {
    * Only applies to links.
    * - `separator`: When true, will render the separator content.
    * - `target`: Tells the browser where to open the link. Only used when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -6775,27 +6181,25 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--breadcrumb-item-font-size`: The font size of the breadcrumb item. (default: `undefined`)
-   * - `--breadcrumb-item-font-weight`: The font weight of the breadcrumb item. (default: `undefined`)
-   * - `--breadcrumb-item-fg-color`: The foreground color of the breadcrumb item. (default: `undefined`)
-   * - `--breadcrumb-item-hover-bg-color`: The background color when hovered. (default: `undefined`)
-   * - `--breadcrumb-item-hover-fg-color`: The foreground color when hovered. (default: `undefined`)
-   * - `--breadcrumb-item-active-bg-color`: The background color when active. (default: `undefined`)
-   * - `--breadcrumb-item-active-fg-color`: The foreground color when active. (default: `undefined`)
-   * - `--breadcrumb-item-disabled-fg-color`: The foreground color when disabled. (default: `undefined`)
    * - `--breadcrumb-item-control-width`: Determines the width of the control. (default: `undefined`)
    * - `--breadcrumb-item-gap`: Determines margin around start/end slot and separator. (default: `undefined`)
    * - `--breadcrumb-item-padding`: Determines the padding of the breadcrumb item. (default: `undefined`)
    * - `--breadcrumb-item-border-width`: Determines the width of the breadcrumb item border. (default: `undefined`)
    * - `--breadcrumb-item-bg-color`: Set the background color of the breadcrumb item. (default: `undefined`)
    * - `--breadcrumb-item-border-color`: Set the border color of the breadcrumb item. (default: `undefined`)
+   * - `--breadcrumb-item-fg-color`: Set the foreground color of the breadcrumb item. (default: `undefined`)
+   * - `--breadcrumb-item-hover-bg-color`: Set the background color of the breadcrumb item when hover. (default: `undefined`)
    * - `--breadcrumb-item-hover-border-color`: Set the border color of the breadcrumb item when hover. (default: `undefined`)
+   * - `--breadcrumb-item-hover-fg-color`: Set the foreground color of the breadcrumb item when hover. (default: `undefined`)
+   * - `--breadcrumb-item-active-bg-color`: Set the background color of the breadcrumb item when active. (default: `undefined`)
    * - `--breadcrumb-item-active-border-color`: Set the border color of the breadcrumb item when active. (default: `undefined`)
+   * - `--breadcrumb-item-active-fg-color`: Set the foreground color of the breadcrumb item when active. (default: `undefined`)
    * - `--breadcrumb-item-focus-bg-color`: Set the background color of the breadcrumb item when focus. (default: `undefined`)
    * - `--breadcrumb-item-focus-border-color`: Set the border color of the breadcrumb item when focus. (default: `undefined`)
    * - `--breadcrumb-item-focus-fg-color`: Set the foreground color of the breadcrumb item when focus. (default: `undefined`)
    * - `--breadcrumb-item-disabled-bg-color`: Set the background color of the breadcrumb item when disabled. (default: `undefined`)
    * - `--breadcrumb-item-disabled-border-color`: Set the border color of the breadcrumb item when disabled. (default: `undefined`)
+   * - `--breadcrumb-item-disabled-fg-color`: Set the foreground color of the breadcrumb item when disabled. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -6937,7 +6341,7 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--button-group-divider-color`: The color of dividers between buttons in the group. (default: `undefined`)
+   * - `--button-group-divider-color`: Sets the divider color when the button is in a button group, defaults to --button-fg-color. (default: `undefined`)
    * - `--button-group-divider-height`: Sets the divider height when the button is in a button group, defaults to 100% for horizontal button groups, 1px for vertical groups. (default: `undefined`)
    * - `--button-group-divider-width`: Sets the divider width when the button is in a button group, defaults to 100% for vertical button groups, 1px for horizontal groups. (default: `undefined`)
    * - `--button-group-gap`: Sets the gap between each button. (default: `undefined`)
@@ -6973,7 +6377,7 @@ export type CustomElements = {
    * - `shape`: Shape of the button
    * - `size`: Size of the button
    * - `allow-wrap`/`allowWrap`: An optional toggle that allows text to wrap. Helper for longer text scenarios.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets "aria-current" on the internal button or link.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the component on page load.
@@ -6998,7 +6402,6 @@ export type CustomElements = {
    * The type of button. When the type is `submit`, the button will submit the surrounding form. Note that the default
    * value is `button` instead of `submit`, which is opposite of how native `<button>` elements behave.
    * - `value`: An optional value for the button. Ignored when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -7076,7 +6479,7 @@ export type CustomElements = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `appearance`: The appearance property defines the visual style of the component.
-   * - `size`: The size property defines the size of the card.
+   * - `size`: undefined
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `heading`: Provides a heading for the card.
    * - `media-position`/`mediaPosition`: A flag used to change visual positioning of any media (default 'top').
@@ -7103,25 +6506,25 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--card-bg-color`: The background color of the card. (default: `undefined`)
-   * - `--card-border-radius`: The border radius of the card. (default: `undefined`)
-   * - `--card-box-shadow`: The box shadow of the card. (default: `undefined`)
-   * - `--card-content-gap`: The gap between content sections in the card. (default: `undefined`)
-   * - `--card-heading-size`: The font size of the card heading. (default: `undefined`)
-   * - `--card-heading-weight`: The font weight of the card heading. (default: `undefined`)
-   * - `--card-padding`: The padding of the card. (default: `undefined`)
-   * - `--card-subheading-size`: The font size of the card subheading. (default: `undefined`)
+   * - `--card-bg-color`: Sets the background color for the card. (default: `undefined`)
    * - `--card-body-padding-x`: Controls the horizontal padding of the card body. (default: `undefined`)
    * - `--card-body-padding-y`: Controls the vertical padding of the card body. (default: `undefined`)
    * - `--card-border-color`: Sets the border color for the card. (default: `undefined`)
+   * - `--card-border-radius`: Sets border-radius for the card. (default: `undefined`)
    * - `--card-border-size`: Sets the border width for the card. (default: `undefined`)
    * - `--card-border-style`: Sets the border style for the card. (default: `undefined`)
+   * - `--card-box-shadow`: Sets the style of the shadowing for the card. (default: `undefined`)
+   * - `--card-content-gap`: Determines the spacing between the slots. (default: `undefined`)
    * - `--card-fg-color`: Sets the foreground color (text color) for the card. (default: `undefined`)
    * - `--card-footer-padding-x`: Controls the horizontal padding of the card footer. (default: `undefined`)
    * - `--card-footer-padding-y`: Controls the vertical padding of the card footer. (default: `undefined`)
    * - `--card-heading-gap`: Controls the gap between the heading and subheading. (default: `undefined`)
    * - `--card-heading-padding-x`: Controls the horizontal padding of the card heading. (default: `undefined`)
    * - `--card-heading-padding-y`: Controls the vertical padding of the card heading. (default: `undefined`)
+   * - `--card-heading-size`: Controls the font size of the heading. (default: `undefined`)
+   * - `--card-heading-weight`: Controls the font weight of the heading. (default: `undefined`)
+   * - `--card-padding`: Sets the padding for the card. (default: `undefined`)
+   * - `--card-subheading-size`: Controls the font size of the subheading. (default: `undefined`)
    * - `--card-subheading-weight`: Controls the font weight of the subheading. (default: `undefined`)
    *
    * ## CSS Parts
@@ -7140,19 +6543,6 @@ export type CustomElements = {
 
   /**
    * A Carousel item component contains the content for a single item within a carousel, including an optional thumbnail for image navigation.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `active`: Whether the carousel item is currently active.
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
    *
@@ -7180,22 +6570,6 @@ export type CustomElements = {
 
   /**
    * A Carousel navigation component contains the controls for navigating through carousel items.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `activeIndex`: undefined
-   * - `goTo`: undefined
-   * - `items`: undefined
-   * - `nav-type`/`navType`: The type of navigation for the carousel.
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
    *
    * ## CSS Custom Properties
    *
@@ -7225,25 +6599,6 @@ export type CustomElements = {
   /**
    * A Carousel component is a sliding window of elements controlled by previous, next, and direct pagination buttons.
    *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `active-slide`/`activeSlide`: The index of the currently active slide (0-based, real slides only — does not include loop clones).
-   * - `autoplay`: If set, slides will autoplay with the specified delay in milliseconds, and a play/pause button will be added to navigation controls.
-   * - `chevrons`: Chevron placement for carousel navigation:
-   * - `grouped`: Both chevrons are grouped together on the left and right edges of the carousel.
-   * - `edges`: Chevrons are placed on the far left and right edges of the carousel  (default).
-   * - `center`: Both chevrons are centered vertically on the left and right sides of the carousel.
-   * - `center-overlay`: Both chevrons are centered vertically and horizontally in an overlay on top of the carousel content.
-   * - `description`: Subheading or description for the carousel that appears below the heading-- only displays if heading is set.
-   * - `heading`: Descriptive heading for the carousel that appears above the carousel content.
-   * - `loop`: Whether the carousel should loop back to the first slide after reaching the last slide.
-   * - `nav-overlay`/`navOverlay`: Whether the navigation controls should be overlaid on the carousel content.
-   * - `nav-top`/`navTop`: Whether the navigation controls should be on top of the carousel content.
-   * - `peek`: Whether the carousel should peek at the next slide.
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
    * ## Events
    *
    * Events that will be emitted by the component.
@@ -7251,7 +6606,6 @@ export type CustomElements = {
    * - `navigation`: when slides change, regardless of source; includes the new activeSlide value
    * - `paused`: when the user pauses the slideshow, if it was being auto played
    * - `played`: when the user plays the slideshow, if autoplay was previously active
-   * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
    *
@@ -7293,18 +6647,6 @@ export type CustomElements = {
 
   /**
    * Small animated activity indicator used by chain-of-thought and other components.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
    */
   "cui-chain-of-thought-indicator": Partial<
     CuiChainOfThoughtIndicatorProps &
@@ -7315,41 +6657,6 @@ export type CustomElements = {
   /**
    * A chain of thought item represents a single step in a chain of thought sequence.
    * It displays an activity icon, header text, content description, and optionally interstitial text.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `active`: Whether this item is in progress and should display the progress indicator
-   * - `content`: The content/step description for this item
-   * - `header-text`/`headerText`: The header text for this step
-   * - `interstitial-text`/`interstitialText`: Text that will show inside a muted container below the content after a search icon
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `content`: To optionally use instead of the content attribute
-   * - `header-text`: To optionally use instead of the header-text attribute
-   * - `interstitial-text`: To optionally use instead of the interstitial-text attribute
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `item-content`: The main content/step description
-   * - `item-header-icon`: The activity icon
-   * - `item-header-text`: The header text
-   * - `item-interstitial-container`: The container for interstitial text
-   * - `item-interstitial-icon`: The search/magnifying glass icon
-   * - `item-interstitial-text`: The interstitial text content
    */
   "cui-chain-of-thought-item": Partial<
     CuiChainOfThoughtItemProps & BaseProps<CuiChainOfThoughtItem> & BaseEvents
@@ -7358,51 +6665,6 @@ export type CustomElements = {
   /**
    * A chain of thought component that displays a sequence of steps or thoughts.
    * It can be collapsed to show only the current step, or expanded to show all steps.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `current-step`/`currentStep`: The description of the current step (shown when collapsed)
-   * - `expanded`: Controls whether the chain of thought list is visible
-   * - `header-text`/`headerText`: The header text describing the current step or activity
-   * - `progress-message`/`progressMessage`: The message to announce to screen readers indicating the current progress
-   * - `progress-state`/`progressState`: Determines whether the Chain of Thought is currently in progress or finished
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `expand-change`: Triggered when the expanded value changes
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Intended for instances of fui-chain-of-thought-item
-   * - `current-step`: To optionally use instead of the current-step attribute
-   * - `header-text`: To optionally use instead of the header-text attribute
-   *
-   * ## Methods
-   *
-   * Methods that can be called to access component functionality.
-   *
-   * - `collapse() => void`: Collapse the chain of thought
-   * - `expand() => void`: Expand the chain of thought
-   * - `toggle() => void`: Toggle the expanded state
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `chain-caret`: The caret icon
-   * - `chain-current-step`: The current step description text
-   * - `chain-expanded-panel`: The panel containing chain items when expanded
-   * - `chain-header`: The header row of the collapsed chain
-   * - `chain-header-icon`: The activity icon in the header
-   * - `chain-header-text`: The header text
    */
   "cui-chain-of-thought": Partial<
     CuiChainOfThoughtProps & BaseProps<CuiChainOfThought> & BaseEvents
@@ -7417,7 +6679,7 @@ export type CustomElements = {
    *
    * - `shape`: The shape of the checkbox.
    * - `size`: The size of the checkbox.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the checkbox in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -7429,11 +6691,9 @@ export type CustomElements = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -7465,31 +6725,30 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--checkbox-active-bg-color-checked`: The background color when checked and active. (default: `undefined`)
-   * - `--checkbox-active-border-color-checked`: The border color when checked and active. (default: `undefined`)
-   * - `--checkbox-active-border-color-unchecked`: The border color when unchecked and active. (default: `undefined`)
-   * - `--checkbox-active-fg-color`: The foreground color when active. (default: `undefined`)
-   * - `--checkbox-bg-color`: The background color of the checkbox. (default: `undefined`)
-   * - `--checkbox-bg-color-checked`: The background color when checked. (default: `undefined`)
-   * - `--checkbox-border-color-checked`: The border color when checked. (default: `undefined`)
-   * - `--checkbox-border-radius`: The border radius of the checkbox. (default: `undefined`)
-   * - `--checkbox-disabled-border-color`: The border color when disabled. (default: `undefined`)
-   * - `--checkbox-disabled-fg-color`: The foreground color when disabled. (default: `undefined`)
-   * - `--checkbox-fg-color`: The foreground color of the checkbox. (default: `undefined`)
-   * - `--checkbox-fg-color-checked`: The foreground color when checked. (default: `undefined`)
-   * - `--checkbox-hover-bg-color-checked`: The background color when checked and hovered. (default: `undefined`)
-   * - `--checkbox-hover-border-color-checked`: The border color when checked and hovered. (default: `undefined`)
-   * - `--checkbox-hover-border-color-unchecked`: The border color when unchecked and hovered. (default: `undefined`)
-   * - `--checkbox-hover-fg-color`: The foreground color when hovered. (default: `undefined`)
-   * - `--checkbox-icon-size`: The size of the checkbox icon. (default: `undefined`)
-   * - `--checkbox-size`: The size of the checkbox control. (default: `undefined`)
+   * - `--checkbox-active-bg-color-checked`: Background color when checked and active. (default: `undefined`)
    * - `--checkbox-active-bg-color-unchecked`: Background color when unchecked and active. (default: `undefined`)
    * - `--checkbox-active-border-color`: Border color of checkbox when active. (default: `undefined`)
+   * - `--checkbox-active-border-color-checked`: Border color of checkbox when checked and active. (default: `undefined`)
+   * - `--checkbox-active-border-color-unchecked`: Border color of checkbox when unchecked and active. (default: `undefined`)
+   * - `--checkbox-active-fg-color`: Font color of checkbox when active. (default: `undefined`)
+   * - `--checkbox-bg-color-checked`: The background color of the checkbox when checked. (default: `undefined`)
    * - `--checkbox-bg-color-unchecked`: The background color of the checkbox when unchecked. (default: `undefined`)
+   * - `--checkbox-border-color-checked`: Border color of checkbox when checked. (default: `undefined`)
+   * - `--checkbox-border-radius`: The border radius of the checkbox. (default: `undefined`)
    * - `--checkbox-disabled-bg-color-checked`: Background color of checkbox when checked and disabled. (default: `undefined`)
    * - `--checkbox-disabled-bg-color-unchecked`: Background color of checkbox when unchecked and disabled. (default: `undefined`)
+   * - `--checkbox-disabled-border-color`: Border color of checkbox when disabled. (default: `undefined`)
+   * - `--checkbox-disabled-fg-color`: Font color of checkbox when disabled. (default: `undefined`)
+   * - `--checkbox-fg-color`: Font color of checkbox. (default: `undefined`)
+   * - `--checkbox-fg-color-checked`: Font color of checkbox when checked. (default: `undefined`)
+   * - `--checkbox-hover-bg-color-checked`: Background color when checked and hovered over. (default: `undefined`)
    * - `--checkbox-hover-bg-color-unchecked`: Background color when unchecked and hovered over. (default: `undefined`)
    * - `--checkbox-hover-border-color`: Border color of checkbox while being hovered over. (default: `undefined`)
+   * - `--checkbox-hover-border-color-checked`: Border color of checkbox when checked and hovered over. (default: `undefined`)
+   * - `--checkbox-hover-border-color-unchecked`: Border color of checkbox when unchecked and hovered over. (default: `undefined`)
+   * - `--checkbox-hover-fg-color`: Font color of checkbox when being hovered over. (default: `undefined`)
+   * - `--checkbox-icon-size`: The size of the checkbox's icon. (default: `undefined`)
+   * - `--checkbox-size`: The size of the checkbox. (default: `undefined`)
    * - `--default-border`: Determines the border of the control. (default: `undefined`)
    * - `--form-control-bg-color`: Determines the background color for the control. (default: `undefined`)
    * - `--form-control-border-radius`: Determines the border radius of the control. (default: `undefined`)
@@ -7542,33 +6801,6 @@ export type CustomElements = {
   /**
    * Combobox option group is a child component of combobox that groups related options together.
    * It functions like the HTML <optgroup> element.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `disabled`: Whether the option group is disabled
-   * - `label`: The label for the option group
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for combobox-option children
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `group`: The option group container
-   * - `label`: The group label
    */
   "cui-combobox-option-group": Partial<
     CuiComboboxOptionGroupProps & BaseProps<CuiComboboxOptionGroup> & BaseEvents
@@ -7577,42 +6809,6 @@ export type CustomElements = {
   /**
    * Combobox option is a child component of combobox that represents a single selectable option.
    * It allows arbitrary HTML/component children for rich option content.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `disabled`: Whether the option is disabled
-   * - `multiple`: Whether the parent combobox is in multiselect mode (set by parent)
-   * - `text`: Optional text label when not using slot content
-   * - `value`/`_internalValue`: The value of the option (what gets selected)
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   * - `value`: Set the value explicitly (property only)
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for option content (rich HTML/components)
-   *
-   * ## CSS Custom Properties
-   *
-   * CSS variables available for styling the component.
-   *
-   * - `--combobox-option-height`: Height of the option (default: 32px) (default: `undefined`)
-   * - `--combobox-option-hover-bg`: Background color on hover (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `option`: The option container
    */
   "cui-combobox-option": Partial<
     CuiComboboxOptionProps & BaseProps<CuiComboboxOption> & BaseEvents
@@ -7620,75 +6816,6 @@ export type CustomElements = {
 
   /**
    * A combobox combines a text field with a dropdown list, allowing users to select from a list of options or enter a custom value.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `clearable`: Whether the combobox shows a clear button
-   * - `freeform`: Allows users to enter their own value rather than selecting from available options
-   * - `label`: The combo box's label. If you need to display HTML, you can use the `label` slot instead.
-   * - `list-size`/`listSize`: The number of options visible in the list at one time
-   * - `multiple`: Indicates that multiple options can be selected in the list
-   * - `open`: Whether the dropdown is open
-   * - `selectedOptions`: Array of selected option values (only used in multiple mode)
-   * - `autocomplete`: undefined (property only)
-   * - `type`: undefined (property only)
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `clear`: Dispatched when the clear button is activated
-   * - `filter`: Dispatched when the user types to filter the options
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for combobox options
-   * - `end`: Content to be placed at the end of the combobox
-   * - `help-text`: The combobox's help text. Alternatively, you can use the help-text prop.
-   * - `label`: The combobox's label. Alternatively, you can use the label prop.
-   * - `start`: Content to be placed at the start of the combobox
-   *
-   * ## Methods
-   *
-   * Methods that can be called to access component functionality.
-   *
-   * - `hide() => void`: Hide the dropdown
-   * - `show() => void`: Show the dropdown
-   * - `toggle() => void`: Toggle the dropdown visibility
-   *
-   * ## CSS Custom Properties
-   *
-   * CSS variables available for styling the component.
-   *
-   * - `--combobox-listbox-max-height`: Maximum height of the dropdown listbox (default: 300px) (default: `undefined`)
-   * - `--combobox-listbox-bg-color`: Background color of the listbox (default: `undefined`)
-   * - `--combobox-listbox-border-color`: Border color of the listbox (default: `undefined`)
-   * - `--combobox-option-padding`: Padding of each option (default: `undefined`)
-   * - `--combobox-option-height`: Height of each option (default: 32px) (default: `undefined`)
-   * - `--combobox-option-hover-bg`: Background color of hovered option (default: `undefined`)
-   * - `--combobox-option-selected-bg`: Background color of selected option (default: `undefined`)
-   * - `--combobox-option-highlighted-bg`: Background color of highlighted option (keyboard navigation) (default: `undefined`)
-   * - `--combobox-option-fg-color`: Text color of options (default: `undefined`)
-   * - `--combobox-option-selected-fg-color`: Text color of selected options (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `clear-button`: The clear button
-   * - `combobox-chevron`: The dropdown chevron icon
-   * - `combobox-listbox`: The listbox container
-   * - `dismiss-icon`: The dismiss icon
-   * - `end`: Container for end slot.
-   * - `input`: The native input element.
-   * - `input-base`: The component's base wrapper.
-   * - `input-control`: The wrapper for start, input, and end.
-   * - `input-label`: The label.
-   * - `start`: Container for start slot.
    */
   "cui-combobox": Partial<
     CuiComboboxProps & BaseProps<CuiCombobox> & BaseEvents
@@ -7776,7 +6903,6 @@ export type CustomElements = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `size`: The size of the dialog when the `position` is not center.
-   * - `trap-focus`/`trapFocus`: Keeps keyboard focus within the dialog while it is open.
    * - `alert`: Indicates whether the dialog can only be closed programmatically or by clicking the close button.
    * - `close-button-label`/`closeButtonLabel`: The label for the close button.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
@@ -7818,42 +6944,42 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--dialog-backdrop-color`: The backdrop overlay color. (default: `undefined`)
-   * - `--dialog-bg-color`: The background color of the dialog. (default: `undefined`)
-   * - `--dialog-border-color`: The border color of the dialog. (default: `undefined`)
-   * - `--dialog-border-radius`: The border radius of the dialog. (default: `undefined`)
-   * - `--dialog-close-button-active-bg-color`: The close button background color when active. (default: `undefined`)
-   * - `--dialog-close-button-active-fg-color`: The close button foreground color when active. (default: `undefined`)
-   * - `--dialog-close-button-bg-color`: The close button background color. (default: `undefined`)
-   * - `--dialog-close-button-border-color`: The close button border color. (default: `undefined`)
-   * - `--dialog-close-button-border-radius`: The close button border radius. (default: `undefined`)
-   * - `--dialog-close-button-fg-color`: The close button foreground color. (default: `undefined`)
-   * - `--dialog-close-button-focus-bg-color`: The close button background color when focused. (default: `undefined`)
-   * - `--dialog-close-button-focus-fg-color`: The close button foreground color when focused. (default: `undefined`)
-   * - `--dialog-close-button-hover-bg-color`: The close button background color when hovered. (default: `undefined`)
-   * - `--dialog-close-button-hover-fg-color`: The close button foreground color when hovered. (default: `undefined`)
-   * - `--dialog-fg-color`: The foreground color of the dialog. (default: `undefined`)
-   * - `--dialog-max-width`: The maximum width of the dialog. (default: `undefined`)
-   * - `--dialog-padding-x`: The horizontal padding of the dialog. (default: `undefined`)
-   * - `--dialog-padding-y`: The vertical padding of the dialog. (default: `undefined`)
-   * - `--dialog-shadow`: The box shadow of the dialog. (default: `undefined`)
-   * - `--dialog-size`: The current size of the dialog. (default: `undefined`)
-   * - `--dialog-size-full`: The size of the dialog when the `size` is full. (default: `undefined`)
-   * - `--dialog-size-large`: The size of the dialog when the `size` is large. (default: `undefined`)
-   * - `--dialog-size-medium`: The size of the dialog when the `size` is medium. (default: `undefined`)
    * - `--dialog-size-small`: The size of the dialog when the `size` is small. (default: `undefined`)
-   * - `--dialog-transition`: The transition applied to the dialog. (default: `undefined`)
+   * - `--dialog-size-medium`: The size of the dialog when the `size` is medium. (default: `undefined`)
+   * - `--dialog-size-large`: The size of the dialog when the `size` is large. (default: `undefined`)
+   * - `--dialog-size-full`: The size of the dialog when the `size` is full. (default: `undefined`)
+   * - `--dialog-backdrop-color`: determines dialog's backdrop background. (default: `undefined`)
+   * - `--dialog-bg-color`: determines dialog's background color. (default: `undefined`)
+   * - `--dialog-border-color`: border color of the dialog element. (default: `undefined`)
+   * - `--dialog-border-radius`: determines dialog's radius. (default: `undefined`)
    * - `--dialog-border-width`: border width of the dialog element. (default: `undefined`)
+   * - `--dialog-close-button-active-bg-color`: determines close button active background color. (default: `undefined`)
    * - `--dialog-close-button-active-border-color`: determines close button active border color. (default: `undefined`)
+   * - `--dialog-close-button-active-fg-color`: determines close button active foreground color. (default: `undefined`)
+   * - `--dialog-close-button-bg-color`: determines close button background color. (default: `undefined`)
+   * - `--dialog-close-button-border-color`: determines close button border color. (default: `undefined`)
+   * - `--dialog-close-button-border-radius`: determines close button's border radius. (default: `undefined`)
    * - `--dialog-close-button-border-width`: determines close button border width. (default: `undefined`)
+   * - `--dialog-close-button-fg-color`: determines close button foreground color. (default: `undefined`)
+   * - `--dialog-close-button-focus-bg-color`: determines close button focus background color. (default: `undefined`)
    * - `--dialog-close-button-focus-border-color`: determines close button focus border color. (default: `undefined`)
+   * - `--dialog-close-button-focus-fg-color`: determines close button focus foreground color. (default: `undefined`)
+   * - `--dialog-close-button-hover-bg-color`: determines close button hover background color. (default: `undefined`)
    * - `--dialog-close-button-hover-border-color`: determines close button hover border color. (default: `undefined`)
+   * - `--dialog-close-button-hover-fg-color`: determines close button hover foreground color. (default: `undefined`)
    * - `--dialog-close-button-padding`: determines close X button padding. (default: `undefined`)
+   * - `--dialog-fg-color`: determines dialog's foreground color. (default: `undefined`)
    * - `--dialog-footer-button-gap`: determines gap between buttons in the footer slot. (default: `undefined`)
    * - `--dialog-header-toolbar-gap`: determines gap between dialog header items. (default: `undefined`)
    * - `--dialog-margin-top`: determines dialog's top margin when it has a header or footer. (default: `undefined`)
    * - `--dialog-max-height`: determines dialog's max height. (default: `undefined`)
+   * - `--dialog-max-width`: determines dialog's max width. (default: `undefined`)
+   * - `--dialog-padding-x`: determines dialog's inline padding. (default: `undefined`)
+   * - `--dialog-padding-y`: determines dialog's block padding. (default: `undefined`)
+   * - `--dialog-shadow`: determines dialog's shadow. (default: `undefined`)
+   * - `--dialog-size`: determines dialog's size. (default: `undefined`)
    * - `--dialog-toolbar-button-gap`: determines gap between buttons in the actions slot. (default: `undefined`)
+   * - `--dialog-transition`: determines dialog's transform. (default: `undefined`)
    * - `--dialog-position-transition`: determines dialog's transform when position is set. (default: `undefined`)
    *
    * ## CSS Parts
@@ -7957,12 +7083,10 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--fui-divider-border`: The border style of the divider (overrides --divider-border). (default: `undefined`)
-   * - `--divider-border`: The border style of the divider. (default: `undefined`)
-   * - `--divider-padding`: The padding of the divider. (default: `undefined`)
-   * - `--divider-text-gap`: The gap between the divider line and text content. (default: `undefined`)
-   * - `--divider-text-offset`: The offset of the text content from center. (default: `undefined`)
+   * - `--divider-border`: The border of the divider line. (default: `undefined`)
    * - `--divider-inset`: The padding of the divider in the direction of the inset. (default: `undefined`)
+   * - `--divider-text-gap`: The gap between the divider and the text. (default: `undefined`)
+   * - `--divider-text-offset`: The amount of space to offset the text in the divider when it is aligned. (default: `undefined`)
    * - `--divider-vertical-min-height`: The minimum height of the divider when it is vertical. (default: `undefined`)
    *
    * ## CSS Parts
@@ -8025,7 +7149,7 @@ export type CustomElements = {
    * - `--drawer-body-height`: The height of the drawer body. (default: `undefined`)
    * - `--drawer-body-line-height`: The line height of the drawer body. (default: `undefined`)
    * - `--drawer-header-font-size`: The font size of the drawer header. (default: `undefined`)
-   * - `--drawer-header-font-weight`: The font weight of the drawer header. (default: `undefined`)
+   * - `--drawer-header-font-weight`: -The font weight of the drawer header. (default: `undefined`)
    * - `--drawer-header-line-height`: The line height of the drawer header. (default: `undefined`)
    * - `--drawer-body-spacing-top`: Spacing between drawer header and body. (default: `undefined`)
    * - `--drawer-dialog-toolbar-height`: The height of the dialog toolbar. (default: `undefined`)
@@ -8052,6 +7176,7 @@ export type CustomElements = {
    * - `buttons`: Which buttons to include.
    * - `disabled`: Disables the feedback-buttons.
    * - `dislike-label`/`dislikeLabel`: Label for the "dislike" button for assistive devices. Defaults to text for "Dislike".
+   * - `hoverState`: Stores the hover state of each button.
    * - `label`: Label for the feedback buttons group for assistive devices.
    * - `like-label`/`likeLabel`: Label for the "like" button for assistive devices. Defaults to text for "Like".
    * - `value`: Current feedback-buttons value.
@@ -8153,8 +7278,8 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `selected`: Determines if selected icon is displayed - requires slotted `selected` slot or `selectedUrl` to be set
-   * - `selected-name`/`selectedName`: The name of the selected icon to draw
+   * - `selected`: Determines if selected icon is displayed - requires slotted `selected-icon` or `selectedUrl` to be set
+   * - `selected-name`/`selectedName`: the name of the selected icon to draw
    * - `selected-url`/`selectedUrl`: A string that points to a selected icon URL
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `label`: Label of the icon for assertive technologies. This is required for accessibility.
@@ -8169,18 +7294,11 @@ export type CustomElements = {
    * - `icon-load`: Emitted when the icon has loaded.
    * - `ready`: Emitted when the component is ready.
    *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for inline SVG content.
-   * - `selected`: Slot for a selected-state icon element.
-   *
    * ## CSS Parts
    *
    * Custom selectors for styling elements within the component.
    *
-   * - `icon-base`: The base wrapper of the icon.
+   * - `icon-base`: The base of the icon.
    */
   "cui-icon": Partial<CuiIconProps & BaseProps<CuiIcon> & BaseEvents>;
 
@@ -8191,45 +7309,35 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the input.
-   * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `appearance`: Controls the appearance of the input
+   * - `size`: Controls the size of the input
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -8264,8 +7372,7 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused. (default: `undefined`)
-   * - `--input-border-bottom-radius`: The border radius of the bottom corners of the input. (default: `undefined`)
+   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused (default: `undefined`)
    * - `--input-range-active-bg-color`: The background color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-active-fg-color`: The foreground color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-disabled-bg-color`: The background color of the progress track and thumb when the input is disabled and the input type is `range`. (default: `undefined`)
@@ -8338,7 +7445,7 @@ export type CustomElements = {
    *
    * Events that will be emitted by the component.
    *
-   * - `menu-group-select`: Emitted when a menu item is selected within the group.
+   * - `menu-group-select`: Emitted when a menu item is selected in a group.
    * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
@@ -8352,14 +7459,12 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--menu-group-heading-padding-x`: The horizontal padding of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-padding-y`: The vertical padding of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-size`: The font size of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-weight`: The font weight of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-line-height`: The line height of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-margin`: The margin of the menu group heading. (default: `undefined`)
-   * - `--menu-group-base-padding-x`: The horizontal padding of the menu group base. (default: `undefined`)
-   * - `--menu-group-base-padding-y`: The vertical padding of the menu group base. (default: `undefined`)
+   * - `--menu-group-heading-padding-x`: The x padding for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-padding-y`: The y padding for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-weight`: The font weight for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-size`: The font size for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-line-height`: The line height for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-margin`: The margin for the menu group header. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -8424,19 +7529,9 @@ export type CustomElements = {
    * - `--menu-sub-item-padding-x`: Inline padding inside submenu items. (default: `undefined`)
    * - `--menu-sub-item-padding-y`: Block padding inside submenu items. (default: `undefined`)
    * - `--menu-sub-item-hover-bg-color`: Background color for submenu items on hover. (default: `undefined`)
-   * - `--menu-item-active-bg-color`: The background color when active. (default: `undefined`)
-   * - `--menu-item-active-fg-color`: The foreground color when active. (default: `undefined`)
-   * - `--menu-item-bg-color`: The background color of the menu item. (default: `undefined`)
-   * - `--menu-item-border-radius`: The border radius of the menu item. (default: `undefined`)
-   * - `--menu-item-disabled-bg-color`: The background color when disabled. (default: `undefined`)
-   * - `--menu-item-disabled-fg-color`: The foreground color when disabled. (default: `undefined`)
-   * - `--menu-item-fg-color`: The foreground color of the menu item. (default: `undefined`)
-   * - `--menu-item-focus-outline-color`: The outline color when focused. (default: `undefined`)
-   * - `--menu-item-focus-outline-offset`: The outline offset when focused. (default: `undefined`)
-   * - `--menu-item-hover-bg-color`: The background color when hovered. (default: `undefined`)
-   * - `--menu-item-hover-fg-color`: The foreground color when hovered. (default: `undefined`)
-   * - `--menu-item-padding-x`: The horizontal padding of the menu item. (default: `undefined`)
-   * - `--menu-item-padding-y`: The vertical padding of the menu item. (default: `undefined`)
+   * - `--menu-item-border-radius`: Determines the border radius of the menu item. (default: `undefined`)
+   * - `--menu-item-padding-x`: Determines list item's inline padding. (default: `undefined`)
+   * - `--menu-item-padding-y`: Determines list item's block padding. (default: `undefined`)
    * - `--menu-item-submenu-item-icon-size`: Determines the size of the submenu icon. (default: `undefined`)
    * - `--menu-item-submenu-item-icon-rotation`: Determines the rotation of the submenu icon on expanded. (default: `undefined`)
    * - `--menu-item-margin-x`: Determines the inline margin of the menu item. (default: `undefined`)
@@ -8447,10 +7542,20 @@ export type CustomElements = {
    * - `--menu-item-radio-hover-border-color`: Determines the border color of the radio indicator when hovered. (default: `undefined`)
    * - `--menu-item-radio-active`: Determines the background color of the radio indicator when active. (default: `undefined`)
    * - `--menu-item-radio-active-border-color`: Determines the border color of the radio indicator when active. (default: `undefined`)
+   * - `--menu-item-bg-color`: Determines the background color. (default: `undefined`)
    * - `--menu-item-border-color`: -Determines the border color. (default: `undefined`)
+   * - `--menu-item-fg-color`: Determines the foreground color. (default: `undefined`)
+   * - `--menu-item-hover-bg-color`: Determines the background color when hovered. (default: `undefined`)
    * - `--menu-item-hover-border-color`: Determines the border color when hovered. (default: `undefined`)
+   * - `--menu-item-hover-fg-color`: Determines the foreground color when hovered. (default: `undefined`)
+   * - `--menu-item-active-bg-color`: Determines the background color when active. (default: `undefined`)
    * - `--menu-item-active-border-color`: Determines the border color when active. (default: `undefined`)
+   * - `--menu-item-active-fg-color`: Determines the foreground color when active. (default: `undefined`)
+   * - `--menu-item-disabled-bg-color`: Determines the background color when disabled. (default: `undefined`)
    * - `--menu-item-disabled-border-color`: Determines the border color when disabled. (default: `undefined`)
+   * - `--menu-item-disabled-fg-color`: Determines the foreground color when disabled. (default: `undefined`)
+   * - `--menu-item-focus-outline-color`: Determines the outline color when focused. (default: `undefined`)
+   * - `--menu-item-focus-outline-offset`: Determines the outline offset when focused. (default: `undefined`)
    * - `--menu-item-checkbox-icon-size`: Determines the size of the checkbox icon. (default: `undefined`)
    * - `--menu-item-input-size`: Determines the size of the input (checkbox or radio). (default: `undefined`)
    * - `--menu-item-input-hover-bg-color`: Determines the background color of the input container when hovered. (default: `undefined`)
@@ -8518,14 +7623,14 @@ export type CustomElements = {
    * CSS variables available for styling the component.
    *
    * - `--menu-bg-color`: The background color of the menu. (default: `undefined`)
+   * - `--menu-border-color`: The border color of the menu. (default: `undefined`)
    * - `--menu-border-radius`: The border radius of the menu. (default: `undefined`)
    * - `--menu-border-style`: The border style of the menu. (default: `undefined`)
-   * - `--menu-min-width`: The minimum width of the menu. (default: `undefined`)
-   * - `--menu-max-width`: The maximum width of the menu. (default: `undefined`)
-   * - `--menu-popup-padding`: The padding inside the menu popup. (default: `undefined`)
-   * - `--menu-shadow`: The box shadow of the menu. (default: `undefined`)
-   * - `--menu-border-color`: The border color of the menu. (default: `undefined`)
    * - `--menu-border-width`: The border width of the menu. (default: `undefined`)
+   * - `--menu-max-width`: The maximum width of the menu. (default: `undefined`)
+   * - `--menu-min-width`: The minimum width of the menu. (default: `undefined`)
+   * - `--menu-popup-padding`: The padding to apply to the menu popup. (default: `undefined`)
+   * - `--menu-shadow`: The shadow of the menu. (default: `undefined`)
    * - `--menu-transition`: The transition of the menu. (default: `undefined`)
    * - `--menu-width`: The width of the menu. (default: `undefined`)
    * - `--menu-z-index`: The z-index of the menu. (default: `undefined`)
@@ -8574,10 +7679,10 @@ export type CustomElements = {
    *
    * Areas where markup can be added to the component.
    *
-   * - `(default)`: The default slot for the message content.
-   * - `action`: Action buttons displayed in the message bar.
-   * - `heading`: The heading text of the message bar.
-   * - `icon`: The icon displayed at the start of the message bar.
+   * - `(default)`: The message content of the alert.
+   * - `action`: Optional action button to display for the alert.
+   * - `heading`: Optional heading for the alert.
+   * - `icon`: Optional icon.
    *
    * ## Methods
    *
@@ -8595,8 +7700,6 @@ export type CustomElements = {
    * - `--message-bar-bg-color`: The background color of the message bar. (default: `undefined`)
    * - `--message-bar-border`: The border of the message bar. (default: `undefined`)
    * - `--message-bar-button-bg-color`: The background color of the message bar button. (default: `undefined`)
-   * - `--message-bar-button-hover-bg-color`: The background color of the message bar button on hover. (default: `undefined`)
-   * - `--message-bar-button-active-bg-color`: The background color of the message bar button when active. (default: `undefined`)
    * - `--message-bar-button-border`: The border of the message bar button. (default: `undefined`)
    * - `--message-bar-button-font-size`: The font size of the message bar button. (default: `undefined`)
    * - `--message-bar-button-padding`: The padding of the message bar button. (default: `undefined`)
@@ -8638,12 +7741,6 @@ export type CustomElements = {
    *
    * Custom selectors for styling elements within the component.
    *
-   * - `message-bar-actions`: The actions container.
-   * - `message-bar-base`: The base wrapper of the message bar.
-   * - `message-bar-content`: The content wrapper.
-   * - `message-bar-dismiss-button`: The dismiss button.
-   * - `message-bar-icon`: The icon container.
-   * - `message-bar-message`: The message text container.
    * - `alert-actions`: The container for the action slot.
    * - `alert-base`: The component's base wrapper.
    * - `alert-content`: The content container of the alert.
@@ -8689,7 +7786,7 @@ export type CustomElements = {
    *
    * Custom selectors for styling elements within the component.
    *
-   * - `nav-heading-label`: The label element of the nav heading.
+   * - `nav-heading-base`: The base of the nav heading.
    */
   "cui-nav-heading": Partial<
     CuiNavHeadingProps & BaseProps<CuiNavHeading> & BaseEvents
@@ -8894,12 +7991,12 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `out-of-office`/`outOfOffice`: Specifies whether the persona is out of office.
-   * - `presence`: Specifies the presence of the persona.
-   * - `presence-only`/`presenceOnly`: Specifies whether the persona should only display the presence icon.
-   * - `size`: Specifies the size of the persona.
-   * - `text-alignment`/`textAlignment`: Specifies the text alignment of the persona.
-   * - `text-position`/`textPosition`: Specifies the text position of the persona.
+   * - `out-of-office`/`outOfOffice`: undefined
+   * - `presence`: undefined
+   * - `presence-only`/`presenceOnly`: undefined
+   * - `size`: undefined
+   * - `text-alignment`/`textAlignment`: undefined
+   * - `text-position`/`textPosition`: undefined
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    *
    * ## Events
@@ -8924,15 +8021,6 @@ export type CustomElements = {
    *
    * - `--persona-image-spacing-x`: The horizontal spacing between the persona image and the text. (default: `undefined`)
    * - `--persona-image-spacing-y`: The vertical spacing between the persona image and the text. (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `persona-base`: The root container of the persona.
-   * - `persona-image`: The image/avatar container.
-   * - `persona-text`: The text container.
-   * - `presence-status-icon`: The presence status icon.
    */
   "cui-persona": Partial<CuiPersonaProps & BaseProps<CuiPersona> & BaseEvents>;
 
@@ -8946,7 +8034,7 @@ export type CustomElements = {
    * - `appearance`: Appearance of the pop over.
    * - `arrow-offset`/`arrowOffset`: The amount of space between the arrow and the edges of the dialog.
    * - `fixed-placement`/`fixedPlacement`: Set the popup to use a fixed position strategy. The default strategy works well in most cases, but if overflow is clipped, using a fixed position strategy can often workaround it.
-   * - `heading`: The heading text. Alternatively, you can use the `heading` slot.
+   * - `heading`: The heading text. Alternatively, you can use the `he ading` slot.
    * - `hide-arrow`/`hideArrow`: Hides the arrow.
    * - `viewport-threshold`/`viewportThreshold`: The minimum amount of space allowed between the edge of the dialog and the edge of the viewport.
    * - `anchor`: The element the popup will be anchored to. If the anchor lives outside of the popup, you can provide its `id` or a reference to it here. If the anchor lives inside the popup, use the `anchor` slot instead.
@@ -9020,7 +8108,7 @@ export type CustomElements = {
    * - `--pop-over-padding`: Padding of pop-over. (default: `undefined`)
    * - `--pop-over-max-height`: Maximum height of pop-over. (default: `undefined`)
    * - `--pop-over-hide-transition`: Transition for hiding the pop-over. (default: `undefined`)
-   * - `--pop-over-show-transition`: Transition for showing the pop-over. (default: `undefined`)
+   * - `--pop-over-show-transition:`: Transition for showing the pop-over. (default: `undefined`)
    * - `--pop-over-width`: Width of pop-over. (default: `undefined`)
    * - `--popup-arrow-color`: The color of the arrow. (default: `undefined`)
    * - `--popup-arrow-size`: The size of the arrow. Note that an arrow won't be shown unless the `arrow` attribute is used. (default: `undefined`)
@@ -9084,12 +8172,6 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--progress-bar-animation`: The animation for the indeterminate state. (default: `undefined`)
-   * - `--progress-bar-border-radius`: The border radius of the progress bar. (default: `undefined`)
-   * - `--progress-bar-height`: The height of the progress bar. (default: `undefined`)
-   * - `--progress-bar-icon-color`: The color of the validation icon. (default: `undefined`)
-   * - `--progress-bar-indicator-color`: The color of the progress indicator. (default: `undefined`)
-   * - `--progress-bar-track-color`: The color of the progress track. (default: `undefined`)
    * - `--form-control-invalid-border-color`: Determines the error border color. (default: `undefined`)
    * - `--form-control-invalid-message-fg-color`: Determines the error text color. (default: `undefined`)
    * - `--form-control-invalid-message-font-size`: Determines the error message font size. (default: `undefined`)
@@ -9097,6 +8179,12 @@ export type CustomElements = {
    * - `--form-control-label-font-size`: Determines the label font size. (default: `undefined`)
    * - `--form-control-label-font-weight`: Determines the label font weight. (default: `undefined`)
    * - `--form-control-label-gap`: Determines the margin between label and the control. (default: `undefined`)
+   * - `--progress-bar-animation`: The animation for the indeterminate state. (default: `undefined`)
+   * - `--progress-bar-border-radius`: The border radius of the track. (default: `undefined`)
+   * - `--progress-bar-height`: The progress bar's track's height. (default: `undefined`)
+   * - `--progress-bar-icon-color`: The color of the icon in the default slot. (default: `undefined`)
+   * - `--progress-bar-indicator-color`: The background color of the indicator. (default: `undefined`)
+   * - `--progress-bar-track-color`: The track color. (default: `undefined`)
    * - `--progress-bar-transition`: The transition for the indicator. (default: `undefined`)
    *
    * ## CSS Parts
@@ -9161,44 +8249,39 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--push-pane-body-margin-bottom`: The bottom margin of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-margin-inline`: The inline margin of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-margin-top`: The top margin of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-padding-x`: The horizontal padding of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-padding-y`: The vertical padding of the push pane body. (default: `undefined`)
-   * - `--push-pane-close-button-active-bg-color`: The close button background color when active. (default: `undefined`)
-   * - `--push-pane-close-button-active-fg-color`: The close button foreground color when active. (default: `undefined`)
-   * - `--push-pane-close-button-bg-color`: The close button background color. (default: `undefined`)
-   * - `--push-pane-close-button-border-color`: The close button border color. (default: `undefined`)
-   * - `--push-pane-close-button-fg-color`: The close button foreground color. (default: `undefined`)
-   * - `--push-pane-close-button-focus-bg-color`: The close button background color when focused. (default: `undefined`)
-   * - `--push-pane-close-button-focus-fg-color`: The close button foreground color when focused. (default: `undefined`)
-   * - `--push-pane-close-button-hover-bg-color`: The close button background color when hovered. (default: `undefined`)
-   * - `--push-pane-close-button-hover-fg-color`: The close button foreground color when hovered. (default: `undefined`)
-   * - `--push-pane-content-margin-top`: The top margin of the push pane content. (default: `undefined`)
-   * - `--push-pane-fg-color`: The foreground color of the push pane. (default: `undefined`)
-   * - `--push-pane-footer-button-gap`: The gap between footer buttons. (default: `undefined`)
-   * - `--push-pane-size`: The current size of the push pane. (default: `undefined`)
-   * - `--push-pane-size-full`: The push pane size when `size` is full. (default: `undefined`)
-   * - `--push-pane-size-large`: The push pane size when `size` is large. (default: `undefined`)
-   * - `--push-pane-size-medium`: The push pane size when `size` is medium. (default: `undefined`)
-   * - `--push-pane-size-small`: The push pane size when `size` is small. (default: `undefined`)
-   * - `--push-pane-toolbar-button-gap`: The gap between toolbar buttons. (default: `undefined`)
-   * - `--push-pane-transition`: The transition applied to the push pane. (default: `undefined`)
    * - `--push-pane-bg-color`: The background color of the push pane. (default: `undefined`)
+   * - `--push-pane-body-margin-top`: sets margin top for pane body. (default: `undefined`)
+   * - `--push-pane-body-margin-bottom`: sets margin bottom for pane body. (default: `undefined`)
+   * - `--push-pane-body-margin-inline`: sets margin inline for pane body. (default: `undefined`)
+   * - `--push-pane-body-padding-x`: sets block padding for pane body. (default: `undefined`)
+   * - `--push-pane-body-padding-y`: sets inline padding for pane body. (default: `undefined`)
+   * - `--push-pane-close-button-active-bg-color`: sets close button active background color. (default: `undefined`)
    * - `--push-pane-close-button-active-border-color`: sets close button active border color. (default: `undefined`)
+   * - `--push-pane-close-button-active-fg-color`:  sets close button active foreground (text) color. (default: `undefined`)
+   * - `--push-pane-close-button-bg-color`: sets close button background color. (default: `undefined`)
+   * - `--push-pane-close-button-border-color`: sets close button border color. (default: `undefined`)
    * - `--push-pane-close-button-border-radius`: sets close button border radius. (default: `undefined`)
    * - `--push-pane-close-button-border-width`: sets close button border width. (default: `undefined`)
+   * - `--push-pane-close-button-fg-color`: sets close button foreground (text) color. (default: `undefined`)
+   * - `--push-pane-close-button-focus-bg-color`: sets close button focus background color. (default: `undefined`)
+   * - `--push-pane-close-button-focus-fg-color`: sets close button focus foreground (text) color. (default: `undefined`)
    * - `--push-pane-close-button-focus-border-color`: sets close button focus border color. (default: `undefined`)
+   * - `--push-pane-close-button-hover-bg-color`: sets close button hover background color. (default: `undefined`)
    * - `--push-pane-close-button-hover-border-color`: sets close button hover border color. (default: `undefined`)
+   * - `--push-pane-close-button-hover-fg-color`:  sets close button hover foreground (text) color. (default: `undefined`)
    * - `--push-pane-close-button-padding`: sets close button padding. (default: `undefined`)
    * - `--push-pane-divider-color`: sets the color of the divider. (default: `undefined`)
+   * - `--push-pane-fg-color`: The foreground color of the push pane. (default: `undefined`)
+   * - `--push-pane-footer-button-gap`: The gap between buttons in the footer. (default: `undefined`)
    * - `--push-pane-footer-padding-x`: sets block padding for pane footer. (default: `undefined`)
    * - `--push-pane-footer-padding-y`: sets inline padding for pane footer. (default: `undefined`)
    * - `--push-pane-header-padding-x`: sets block padding for pane header. (default: `undefined`)
    * - `--push-pane-header-padding-y`: sets inline padding for pane header. (default: `undefined`)
    * - `--push-pane-padding-x`: sets block padding for pane component. (default: `undefined`)
    * - `--push-pane-padding-y`: sets inline padding for pane component. (default: `undefined`)
+   * - `--push-pane-size`: sets the width of the pane. (default: `undefined`)
+   * - `--push-pane-toolbar-button-gap`: The gap between buttons in the toolbar. (default: `undefined`)
+   * - `--push-pane-transition`: sets transition for pane. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -9224,7 +8307,7 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -9235,11 +8318,9 @@ export type CustomElements = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `layout`: How the radio items are laid out in the group.
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -9273,7 +8354,7 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--radio-group-radio-gap`: The gap between radio buttons in the group. (default: `undefined`)
+   * - `--radio-group-radio-gap`: The gap between radio buttons. (default: `undefined`)
    * - `--default-border`: Determines the border of the control. (default: `undefined`)
    * - `--form-control-bg-color`: Determines the background color for the control. (default: `undefined`)
    * - `--form-control-border-radius`: Determines the border radius of the control. (default: `undefined`)
@@ -9329,17 +8410,15 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the radio on page load.
+   * - `autofocus`: Focus on the radio on page load.
    * - `checked`: This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the radio.
    * - `hide-label`/`hideLabel`: Hides the input label.
    * - `label`: The input's label. Alternatively, you can use the default slot.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `value`: The radio's value attribute.
    * - `vertical`: The layout direction of the radio.
-   * - `autofocus`: Focus on the radio on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    *
    * ## Events
    *
@@ -9360,24 +8439,24 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--radio-active-border-color-checked`: The border color when checked and active. (default: `undefined`)
-   * - `--radio-active-border-color-unchecked`: The border color when unchecked and active. (default: `undefined`)
-   * - `--radio-bg-color`: The background color of the radio indicator. (default: `undefined`)
-   * - `--radio-border-color`: The border color of the radio control. (default: `undefined`)
-   * - `--radio-checked-border-color`: The border color when checked. (default: `undefined`)
-   * - `--radio-control-size`: The size of the radio control. (default: `undefined`)
-   * - `--radio-disabled-bg-color`: The background color when disabled. (default: `undefined`)
-   * - `--radio-disabled-border-color`: The border color when disabled. (default: `undefined`)
-   * - `--radio-hover-bg-color`: The background color when hovered. (default: `undefined`)
-   * - `--radio-hover-border-color-checked`: The border color when checked and hovered. (default: `undefined`)
-   * - `--radio-hover-border-color-unchecked`: The border color when unchecked and hovered. (default: `undefined`)
-   * - `--radio-indicator-size`: The size of the radio indicator dot. (default: `undefined`)
-   * - `--radio-label-active-fg-color`: The label foreground color when active. (default: `undefined`)
-   * - `--radio-label-checked-fg-color`: The label foreground color when checked. (default: `undefined`)
-   * - `--radio-label-checked-hover-fg-color`: The label foreground color when checked and hovered. (default: `undefined`)
-   * - `--radio-label-disabled-color`: The label color when disabled. (default: `undefined`)
-   * - `--radio-label-unchecked-hover-fg-color`: The label foreground color when unchecked and hovered. (default: `undefined`)
    * - `--radio-active-bg-color`: The background color of the radio control when active. (default: `undefined`)
+   * - `--radio-active-border-color-checked`: The border color of the checked radio control when active. (default: `undefined`)
+   * - `--radio-active-border-color-unchecked`: The border color of the unchecked radio control when active. (default: `undefined`)
+   * - `--radio-bg-color`: The color of the icon inside radio control when the radio is checked. (default: `undefined`)
+   * - `--radio-border-color`: The border color of the radio control. (default: `undefined`)
+   * - `--radio-checked-border-color`: The border color of the radio control when the radio is checked. (default: `undefined`)
+   * - `--radio-control-size`: The size of the radio button. (default: `undefined`)
+   * - `--radio-disabled-bg-color`: The background color of the radio control when disabled. (default: `undefined`)
+   * - `--radio-disabled-border-color`: The border color of the radio control when disabled. (default: `undefined`)
+   * - `--radio-hover-bg-color`: The background color of the radio control when hovered. (default: `undefined`)
+   * - `--radio-hover-border-color-checked`: The border color of the checked radio control when hovered. (default: `undefined`)
+   * - `--radio-hover-border-color-unchecked`: The border color of the unchecked radio control when hovered. (default: `undefined`)
+   * - `--radio-indicator-size`: The size of the checked indicator inside radio control. (default: `undefined`)
+   * - `--radio-label-active-fg-color`: The color of the radio label when active. (default: `undefined`)
+   * - `--radio-label-checked-fg-color`: The color of the radio label when the radio is checked. (default: `undefined`)
+   * - `--radio-label-checked-hover-fg-color`: The color of the radio label when the radio is checked and hovered. (default: `undefined`)
+   * - `--radio-label-disabled-color`: The color of the radio label when disabled. (default: `undefined`)
+   * - `--radio-label-unchecked-hover-fg-color`: The color of the radio label when the radio is unchecked and hovered. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -9470,37 +8549,29 @@ export type CustomElements = {
    * - `themeColors`: Set of available theme colors in the built-in font color tool menu.
    * - `value`: Replaces editor content with the provided HTML.
    * - `appearance`: The `appearance` prop can change how the text area is filled
-   * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `size`: undefined
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `textValue`: Returns the text content in the editor. (property only) (readonly)
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -9546,8 +8617,6 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--text-area-min-height`: The minimum height of the text area. (default: `undefined`)
-   * - `--text-area-max-height`: The maximum height of the text area. (default: `undefined`)
    * - `--textarea-control-input-line-height`: The line-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-height`: The min-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-width`: The min-width of the textarea control input. (default: `undefined`)
@@ -9610,45 +8679,35 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the input.
-   * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `appearance`: Controls the appearance of the input
+   * - `size`: Controls the size of the input
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -9685,8 +8744,7 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused. (default: `undefined`)
-   * - `--input-border-bottom-radius`: The border radius of the bottom corners of the input. (default: `undefined`)
+   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused (default: `undefined`)
    * - `--input-range-active-bg-color`: The background color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-active-fg-color`: The foreground color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-disabled-bg-color`: The background color of the progress track and thumb when the input is disabled and the input type is `range`. (default: `undefined`)
@@ -9758,10 +8816,10 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the select.
-   * - `placeholder`: Placeholder text displayed when no option is selected.
-   * - `select-size`/`selectSize`: Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `appearance`: undefined
+   * - `placeholder`: undefined
+   * - `select-size`/`selectSize`: undefined
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -9772,12 +8830,10 @@ export type CustomElements = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `multiple`: This Boolean attribute indicates that multiple options can be selected in the list. *
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `size`: This attribute represents the number of rows in the list that should be visible at one time *
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -9896,14 +8952,6 @@ export type CustomElements = {
    * - `--side-nav-bg-color`: The background color of the side nav component. (default: `undefined`)
    * - `--side-nav-fg-color`: The foreground color of the side nav component. (default: `undefined`)
    * - `--side-nav-padding`: The padding of the side nav component. (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `side-nav-base`: The root container of the side nav.
-   * - `side-nav-content`: The content wrapper.
-   * - `side-nav-list-items`: The list items container.
    */
   "cui-side-nav": Partial<CuiSideNavProps & BaseProps<CuiSideNav> & BaseEvents>;
 
@@ -9914,8 +8962,8 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `animation`: The animation type of the skeleton.
-   * - `appearance`: The appearance of the skeleton.
+   * - `animation`: undefined
+   * - `appearance`: undefined
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `shape`: The shape of the Skeleton.
    *
@@ -9929,12 +8977,12 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--skeleton-bg-color`: The background color of the skeleton. (default: `undefined`)
-   * - `--skeleton-sheen-color`: The color of the skeleton sheen effect. (default: `undefined`)
    * - `--skeleton-animation`: the animation for the skeleton. (default: `undefined`)
+   * - `--skeleton-bg-color`: the background color for the skeleton. (default: `undefined`)
    * - `--skeleton-bg-size`: the background image size for pulse or wave animations. (default: `undefined`)
    * - `--skeleton-border-radius`: the border radius for the skeleton. (default: `undefined`)
    * - `--skeleton-min-height`: minimum height of the skeleton. (default: `undefined`)
+   * - `--skeleton-sheen-color`: the background color for the skeleton when there is animation. (default: `undefined`)
    * - `--skeleton-width`: the width of the skeleton. (default: `undefined`)
    *
    * ## CSS Parts
@@ -9980,39 +9028,29 @@ export type CustomElements = {
    * - `size`: The size of the slider.
    * - `step`: Stepping interval to specify the level of granularity allowed for value.
    * - `type`: undefined
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -10115,8 +9153,8 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the spinner.
-   * - `size`: Controls the size of the spinner.
+   * - `appearance`: Controls the appearance of the input
+   * - `size`: Controls the size of the input
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `label`: A custom label rendered under the progress ring.
    * - `label-position`/`labelPosition`: The position of the progress label.
@@ -10137,19 +9175,19 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--spinner-gap`: The gap between the spinner and its label. (default: `undefined`)
-   * - `--spinner-image-animation`: The animation for the spinner image. (default: `undefined`)
-   * - `--spinner-indicator-animation`: The animation for the spinner indicator. (default: `undefined`)
-   * - `--spinner-indicator-color`: The color of the spinner indicator. (default: `undefined`)
-   * - `--spinner-label-color`: The color of the spinner label. (default: `undefined`)
-   * - `--spinner-label-font-size`: The font size of the spinner label. (default: `undefined`)
-   * - `--spinner-label-font-weight`: The font weight of the spinner label. (default: `undefined`)
-   * - `--spinner-ring-size`: The size of the spinner ring. (default: `undefined`)
    * - `--spinner-stroke-dasharray`: The stroke dash array of the spinner. (default: `undefined`)
    * - `--spinner-stroke-dashoffset`: The stroke dash offset of the spinner. (default: `undefined`)
-   * - `--spinner-track-color`: The color of the spinner track. (default: `undefined`)
-   * - `--spinner-track-width`: The width of the spinner track. (default: `undefined`)
+   * - `--spinner-gap`: Gap between the ring and the label. (default: `undefined`)
+   * - `--spinner-image-animation`: Animation for the spinner ring. (default: `undefined`)
+   * - `--spinner-indicator-animation`: Animation for the spinner indicator. (default: `undefined`)
+   * - `--spinner-indicator-color`: Color of the shaded in track. (default: `undefined`)
+   * - `--spinner-label-color`: Font color of the label text. (default: `undefined`)
+   * - `--spinner-label-font-size`:  Font size of the label text. (default: `undefined`)
+   * - `--spinner-label-font-weight`: Font weight of the label text. (default: `undefined`)
    * - `--spinner-label-line-height`: Line height of the label text. (default: `undefined`)
+   * - `--spinner-ring-size`: Spinner ring's width and height. (default: `undefined`)
+   * - `--spinner-track-color`: Color of the unshaded track. (default: `undefined`)
+   * - `--spinner-track-width`: Width of the progress ring indicator. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -10171,7 +9209,7 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the switch in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -10182,11 +9220,9 @@ export type CustomElements = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -10221,32 +9257,30 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--switch-control-active-border-color`: The control border color when active. (default: `undefined`)
+   * - `--switch-control-active-bg-color`: The background color of the switch control when active. (default: `undefined`)
+   * - `--switch-control-active-border-color`: The border color of the switch control when active. (default: `undefined`)
    * - `--switch-control-bg-color`: The background color of the switch control. (default: `undefined`)
    * - `--switch-control-border-color`: The border color of the switch control. (default: `undefined`)
-   * - `--switch-control-checked-active-bg-color`: The control background color when checked and active. (default: `undefined`)
-   * - `--switch-control-checked-bg-color`: The control background color when checked. (default: `undefined`)
-   * - `--switch-control-checked-border-color`: The control border color when checked. (default: `undefined`)
-   * - `--switch-control-checked-hover-bg-color`: The control background color when checked and hovered. (default: `undefined`)
-   * - `--switch-control-checked-hover-border-color`: The control border color when checked and hovered. (default: `undefined`)
-   * - `--switch-control-hover-border-color`: The control border color when hovered. (default: `undefined`)
-   * - `--switch-control-transition`: The transition applied to the switch control. (default: `undefined`)
-   * - `--switch-height`: The height of the switch. (default: `undefined`)
-   * - `--switch-thumb-active-bg-color`: The thumb background color when active. (default: `undefined`)
-   * - `--switch-thumb-bg-color`: The background color of the switch thumb. (default: `undefined`)
-   * - `--switch-thumb-checked-active-bg-color`: The thumb background color when checked and active. (default: `undefined`)
-   * - `--switch-thumb-checked-bg-color`: The thumb background color when checked. (default: `undefined`)
-   * - `--switch-thumb-checked-hover-bg-color`: The thumb background color when checked and hovered. (default: `undefined`)
-   * - `--switch-thumb-hover-bg-color`: The thumb background color when hovered. (default: `undefined`)
-   * - `--switch-thumb-size`: The size of the switch thumb. (default: `undefined`)
-   * - `--switch-thumb-transition`: The transition applied to the switch thumb. (default: `undefined`)
-   * - `--switch-transition-duration`: The duration of switch transitions. (default: `undefined`)
-   * - `--switch-transition-function`: The timing function for switch transitions. (default: `undefined`)
-   * - `--switch-control-active-bg-color`: The background color of the switch control when active. (default: `undefined`)
+   * - `--switch-control-checked-active-bg-color`: The background color of the switch control when checked and active. (default: `undefined`)
    * - `--switch-control-checked-active-border-color`: The border color of the switch control when checked and active. (default: `undefined`)
+   * - `--switch-control-checked-bg-color`: The background color of the switch control when checked. (default: `undefined`)
+   * - `--switch-control-checked-border-color`: The border color of the switch control when checked. (default: `undefined`)
+   * - `--switch-control-checked-hover-bg-color`: The background color of the switch control when checked and hovered. (default: `undefined`)
+   * - `--switch-control-checked-hover-border-color`: The border color of the switch control when checked and hovered. (default: `undefined`)
    * - `--switch-control-hover-bg-color`: The background color of the switch control when hovered. (default: `undefined`)
+   * - `--switch-control-hover-border-color`: The border color of the switch control when hovered. (default: `undefined`)
+   * - `--switch-control-transition`: The transition effect of the switch control. (default: `undefined`)
    * - `--switch-focused-outline`: The outline style of the switch wrapper when the switch is focused. (default: `undefined`)
+   * - `--switch-height`: The height of the switch. (default: `undefined`)
+   * - `--switch-thumb-active-bg-color`: The background color of the switch thumb when active. (default: `undefined`)
+   * - `--switch-thumb-bg-color`: The background color of the switch thumb. (default: `undefined`)
+   * - `--switch-thumb-checked-active-bg-color`: The background color of the switch thumb when checked and active. (default: `undefined`)
+   * - `--switch-thumb-checked-bg-color`: The background color of the switch thumb when checked. (default: `undefined`)
+   * - `--switch-thumb-checked-hover-bg-color`: The background color of the switch thumb when checked and hovered. (default: `undefined`)
+   * - `--switch-thumb-hover-bg-color`: The background color of the switch thumb when hovered. (default: `undefined`)
+   * - `--switch-thumb-size`: The size of the thumb. (default: `undefined`)
    * - `--switch-thumb-transform`: The shift of the thumb along the x-axis. (default: `undefined`)
+   * - `--switch-thumb-transition`: The transition effect of the switch thumb. (default: `undefined`)
    * - `--switch-width`: The width of the switch. (default: `undefined`)
    * - `--default-border`: Determines the border of the control. (default: `undefined`)
    * - `--form-control-bg-color`: Determines the background color for the control. (default: `undefined`)
@@ -10325,9 +9359,9 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--tab-panel-transition`: The transition applied to the tab panel. (default: `undefined`)
    * - `--tab-panel-padding-x`: The component's inline padding. (default: `undefined`)
    * - `--tab-panel-padding-y`: The component's block padding. (default: `undefined`)
+   * - `--tab-panel-transition`: The transition when showing/hiding. (default: `undefined`)
    * - `--tab-panel-border-color`: The border color of the tab panel. (default: `undefined`)
    * - `--tab-panel-border-width`: The border width of the tab panel. (default: `undefined`)
    * - `--tab-panel-border-style`: The border style of the tab panel. (default: `undefined`)
@@ -10380,12 +9414,9 @@ export type CustomElements = {
    * - `--tab-hover-indicator-bg-color`: The background color of the hover indicator when the tab is hovered. (default: `undefined`)
    * - `--tab-hover-indicator-border-radius`: The border radius of the hover indicator. (default: `undefined`)
    * - `--tab-hover-indicator-thickness`: The thickness of the hover indicator. (default: `undefined`)
-   * - `--tab-fg-color`: The foreground color of the tab. (default: `undefined`)
-   * - `--tab-active-fg-color`: The foreground color when the tab is active. (default: `undefined`)
-   * - `--tab-disabled-fg-color`: The foreground color when the tab is disabled. (default: `undefined`)
-   * - `--tab-hover-fg-color`: The foreground color when the tab is hovered. (default: `undefined`)
    * - `--tab-active-bg-color`: The background color of the tab when active. (default: `undefined`)
    * - `--tab-active-border-color`: The border color of the tab when active. (default: `undefined`)
+   * - `--tab-active-fg-color`: The foreground color of the tab when active. (default: `undefined`)
    * - `--tab-active-font-weight`: The font weight of the tab when active. (default: `undefined`)
    * - `--tab-bg-color`: The background color of the tab. (default: `undefined`)
    * - `--tab-border-color`: The border color of the tab. (default: `undefined`)
@@ -10394,7 +9425,9 @@ export type CustomElements = {
    * - `--tab-border-style`: The style of the tab's border. (default: `undefined`)
    * - `--tab-disabled-bg-color`: The background color of the tab when disabled. (default: `undefined`)
    * - `--tab-disabled-border-color`: The border color of the tab when disabled. (default: `undefined`)
+   * - `--tab-disabled-fg-color`: The foreground color of the tab when disabled. (default: `undefined`)
    * - `--tab-disabled-opacity`: The opacity of the tab when disabled. (default: `undefined`)
+   * - `--tab-fg-color`: The foreground color of the tab. (default: `undefined`)
    * - `--tab-focus-bg-color`: The background color of the tab when focused. (default: `undefined`)
    * - `--tab-focus-border-color`: The border color of the tab when focused. (default: `undefined`)
    * - `--tab-focus-fg-color`: The foreground color of the tab when focused. (default: `undefined`)
@@ -10403,6 +9436,7 @@ export type CustomElements = {
    * - `--tab-gap`: The gap between elements inside the tab. (default: `undefined`)
    * - `--tab-hover-bg-color`: The background color of the tab when hovered. (default: `undefined`)
    * - `--tab-hover-border-color`: The border color of the tab when hovered. (default: `undefined`)
+   * - `--tab-hover-fg-color`: The foreground color of the tab when hovered. (default: `undefined`)
    * - `--tab-icon-gap`: The gap between an icon and text in the tab. (default: `undefined`)
    * - `--tab-icon-size`: The size of icons in the tab. (default: `undefined`)
    * - `--tab-padding-x`: The component's inline padding. (default: `undefined`)
@@ -10459,7 +9493,7 @@ export type CustomElements = {
    * - `--tabs-active-indicator-hover-bg-color`: The active indicator's background when the tab is hovered. (default: `undefined`)
    * - `--tabs-active-indicator-length`: The active's indicator size depending on the tabs orientation. (default: `undefined`)
    * - `--tabs-active-indicator-thickness`: The height or width of the active indicator depending on the tabs orientation. (default: `undefined`)
-   * - `--tabs-active-indicator-transition`: The active indicator's CSS transition. (default: `undefined`)
+   * - `--tabs-active-indicator-transition`: The active's indicator css transition. (default: `undefined`)
    * - `--tabs-align`: The alignment of the tabs ('start', 'center', or 'end'). (default: `undefined`)
    * - `--tabs-bg-color`: The background color of the tabs container. (default: `undefined`)
    * - `--tabs-border-color`: The border color of the tabs container. (default: `undefined`)
@@ -10495,9 +9529,8 @@ export type CustomElements = {
    * - `secondary-text`/`secondaryText`: A tag can have secondary text
    * - `shape`: A Tag can have rounded or circular shape
    * - `size`: A Tag has three sizes
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -10538,8 +9571,8 @@ export type CustomElements = {
    * - `--tag-active-bg-color`: determines the background color when active. (default: `undefined`)
    * - `--tag-active-border-color`: determines the border color when active. (default: `undefined`)
    * - `--tag-active-fg-color`: determines the foreground color when active. (default: `undefined`)
-   * - `--tag-dismiss-fg-hover-color`: determines the dismiss icon foreground color when hovered. (default: `undefined`)
-   * - `--tag-dismiss-fg-active-color`: determines the dismiss icon foreground color when active. (default: `undefined`)
+   * - `--tag-dismiss-fg-hover-color`: determines the border radius. (default: `undefined`)
+   * - `--tag-dismiss-fg-active-color`: determines the border radius. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -10565,7 +9598,7 @@ export type CustomElements = {
    * - `arrow-offset`/`arrowOffset`: The amount of space between the arrow and the edges of the dialog.
    * - `fixed-placement`/`fixedPlacement`: Set the popup to use a fixed position strategy. The default strategy works well in most cases, but if overflow is clipped, using a fixed position strategy can often workaround it.
    * - `header-text`/`headerText`: The header text. Displays a string like "Tips" in caption1 strong style.
-   * - `heading`: The heading text. Alternatively, you can use the `heading` slot.
+   * - `heading`: The heading text. Alternatively, you can use the `he ading` slot.
    * - `hide-arrow`/`hideArrow`: Hides the arrow.
    * - `viewport-threshold`/`viewportThreshold`: The minimum amount of space allowed between the edge of the dialog and the edge of the viewport.
    * - `anchor`: The element the popup will be anchored to. If the anchor lives outside of the popup, you can provide its `id` or a reference to it here. If the anchor lives inside the popup, use the `anchor` slot instead.
@@ -10663,7 +9696,7 @@ export type CustomElements = {
    * - `--pop-over-padding`: Padding of pop-over. (default: `undefined`)
    * - `--pop-over-max-height`: Maximum height of pop-over. (default: `undefined`)
    * - `--pop-over-hide-transition`: Transition for hiding the pop-over. (default: `undefined`)
-   * - `--pop-over-show-transition`: Transition for showing the pop-over. (default: `undefined`)
+   * - `--pop-over-show-transition:`: Transition for showing the pop-over. (default: `undefined`)
    * - `--pop-over-width`: Width of pop-over. (default: `undefined`)
    * - `--popup-arrow-color`: The color of the arrow. (default: `undefined`)
    * - `--popup-arrow-size`: The size of the arrow. Note that an arrow won't be shown unless the `arrow` attribute is used. (default: `undefined`)
@@ -10687,7 +9720,6 @@ export type CustomElements = {
    * - `pop-over-heading`: Container of the heading text.
    * - `pop-over-overlay`: The overlay that covers the screen when the pop-over is open.
    * - `teaching-popover-body-text`: Wraps the body copy.
-   * - `teaching-popover-body-wrapper`: Wraps the entire teaching popover content.
    * - `teaching-popover-footer`: Wraps footer layout and buttons.
    * - `teaching-popover-header`: Wraps icon + header text + dismiss button.
    * - `teaching-popover-heading`: Wraps the title text.
@@ -10707,37 +9739,29 @@ export type CustomElements = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `appearance`: The `appearance` prop can change how the text area is filled
-   * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `size`: undefined
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -10764,8 +9788,6 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--text-area-min-height`: The minimum height of the text area. (default: `undefined`)
-   * - `--text-area-max-height`: The maximum height of the text area. (default: `undefined`)
    * - `--textarea-control-input-line-height`: The line-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-height`: The min-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-width`: The min-width of the textarea control input. (default: `undefined`)
@@ -10854,18 +9876,18 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--toolbar-bg-color`: background color of the toolbar (default: `undefined`)
-   * - `--toolbar-button-pressed-bg-color`: background color of selected toolbar buttons (default: `undefined`)
-   * - `--toolbar-button-pressed-fg-color`: foreground color of selected toolbar buttons (default: `undefined`)
-   * - `--toolbar-divider-color`: color of toolbar dividers (default: `undefined`)
-   * - `--toolbar-divider-height`: height of toolbar dividers (default: `undefined`)
-   * - `--toolbar-fg-color`: foreground color of the toolbar (default: `undefined`)
-   * - `--toolbar-group-gap`: space between child button groups (default: `undefined`)
-   * - `--toolbar-padding-x`: toolbar horizontal padding (default: `undefined`)
-   * - `--toolbar-padding-y`: toolbar vertical padding (default: `undefined`)
-   * - `--toolbar-transition-in`: for floating toolbars, the enter transition (default: `undefined`)
-   * - `--toolbar-transition-out`: for floating toolbars, the exit transition (default: `undefined`)
-   * - `--button-group-divider-color`: The color of dividers between buttons in the group. (default: `undefined`)
+   * - `toolbar-bg-color`: background color of the toolbar (default: `undefined`)
+   * - `toolbar-button-pressed-bg-color`: background color of selected toolbar buttons (default: `undefined`)
+   * - `toolbar-button-pressed-fg-color`: foreground color of selected toolbar buttons (default: `undefined`)
+   * - `toolbar-divider-color`: color of toolbar dividers (default: `undefined`)
+   * - `toolbar-divider-height`: height of toolbar dividers (default: `undefined`)
+   * - `toolbar-fg-color`: foreground color of the toolbar (default: `undefined`)
+   * - `toolbar-group-gap`: space between child button groups (default: `undefined`)
+   * - `toolbar-padding-x`: toolbar horizontal padding (default: `undefined`)
+   * - `toolbar-padding-y`: toolbar vertical padding (default: `undefined`)
+   * - `toolbar-transition-in`: for floating toolbars, the enter transition (default: `undefined`)
+   * - `toolbar-transition-out`: for floating toolbars, the exit transition (default: `undefined`)
+   * - `--button-group-divider-color`: Sets the divider color when the button is in a button group, defaults to --button-fg-color. (default: `undefined`)
    * - `--button-group-divider-height`: Sets the divider height when the button is in a button group, defaults to 100% for horizontal button groups, 1px for vertical groups. (default: `undefined`)
    * - `--button-group-divider-width`: Sets the divider width when the button is in a button group, defaults to 100% for vertical button groups, 1px for horizontal groups. (default: `undefined`)
    * - `--button-group-gap`: Sets the gap between each button. (default: `undefined`)
@@ -10938,24 +9960,19 @@ export type CustomElements = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--tooltip-arrow-border-color`: The border color of the tooltip arrow. (default: `undefined`)
-   * - `--tooltip-arrow-size`: The size of the tooltip arrow. (default: `undefined`)
-   * - `--tooltip-bg-color`: The background color of the tooltip. (default: `undefined`)
-   * - `--tooltip-border-color`: The border color of the tooltip. (default: `undefined`)
-   * - `--tooltip-border-radius`: The border radius of the tooltip. (default: `undefined`)
-   * - `--tooltip-drop-shadow`: The drop shadow of the tooltip. (default: `undefined`)
-   * - `--tooltip-fg-color`: The foreground color of the tooltip. (default: `undefined`)
-   * - `--tooltip-hide-delay`: The delay before the tooltip hides. (default: `undefined`)
-   * - `--tooltip-max-width`: The maximum width of the tooltip. (default: `undefined`)
-   * - `--tooltip-padding`: The padding of the tooltip. (default: `undefined`)
-   * - `--tooltip-padding-x`: The horizontal padding of the tooltip. (default: `undefined`)
-   * - `--tooltip-padding-y`: The vertical padding of the tooltip. (default: `undefined`)
-   * - `--tooltip-show-delay`: The delay before the tooltip shows. (default: `undefined`)
-   * - `--tooltip-transition-in`: The transition for showing the tooltip. (default: `undefined`)
-   * - `--tooltip-transition-out`: The transition for hiding the tooltip. (default: `undefined`)
+   * - `--tooltip-arrow-border-color`: The border color of the tooltip arrow (default: `undefined`)
+   * - `--tooltip-arrow-size`: The size of the tooltip arrow (default: `undefined`)
+   * - `--tooltip-bg-color`: The background color of the tooltip (default: `undefined`)
+   * - `--tooltip-border-color`: The border color of the tooltip (default: `undefined`)
+   * - `--tooltip-border-radius`: The border radius of the tooltip (default: `undefined`)
    * - `--tooltip-border-style`: The border style of the tooltip (default: `undefined`)
    * - `--tooltip-border-width`: The border width of the tooltip (default: `undefined`)
    * - `--tooltip-box-shadow`: The box shadow of the tooltip (default: `undefined`)
+   * - `--tooltip-fg-color`: The foreground color of the tooltip (default: `undefined`)
+   * - `--tooltip-hide-delay`: The amount of time to wait before hiding the tooltip when hovering. (default: `undefined`)
+   * - `--tooltip-max-width`: The maximum width of the tooltip. (default: `undefined`)
+   * - `--tooltip-padding`: The padding of the tooltip (default: `undefined`)
+   * - `--tooltip-show-delay`: The amount of time to wait before showing the tooltip when hovering. (default: `undefined`)
    * - `--tooltip-show-transition`: The transition effect when opening the tooltip (default: `undefined`)
    *
    * ## CSS Parts
@@ -11105,12 +10122,6 @@ export type CustomElements = {
    * - `--tree-vertical-spacing`: Vertical spacing between adjacent tree items and nested groups. (default: `undefined`)
    * - `--tree-indentation`: Horizontal indentation applied per nesting level for child items. (default: `undefined`)
    * - `--tree-background-color`: Background color of the tree container. (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `tree-base`: The root container of the tree.
    */
   "cui-tree": Partial<CuiTreeProps & BaseProps<CuiTree> & BaseEvents>;
 };
@@ -11160,10 +10171,6 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--accordion-item-disabled-fg-color`: The foreground color when the accordion item is disabled. (default: `undefined`)
-   * - `--accordion-item-fg-color`: The foreground color of the accordion item. (default: `undefined`)
-   * - `--accordion-item-focus-border-color`: The border color when the accordion item is focused. (default: `undefined`)
-   * - `--accordion-item-icon-down-start-transform`: The transform applied to the expand/collapse icon. (default: `undefined`)
    * - `--accordion-item-border-width`: Sets border width. (default: `undefined`)
    * - `--accordion-item-focus-width`: Sets focus width. (default: `undefined`)
    * - `--accordion-item-font-size`: Sets font size. (default: `undefined`)
@@ -11173,12 +10180,15 @@ export type CustomElementsSolidJs = {
    * - `--accordion-item-padding-x`: Sets horizontal padding. (default: `undefined`)
    * - `--accordion-item-bg-color`: Sets background color. (default: `undefined`)
    * - `--accordion-item-border-color`: Sets border color. (default: `undefined`)
+   * - `--accordion-item-fg-color`: Sets foreground color. (default: `undefined`)
    * - `--accordion-item-disabled-bg-color`: Sets background color of accordion-item when disabled. (default: `undefined`)
    * - `--accordion-item-disabled-border-color`: Sets border color of accordion-item when disabled. (default: `undefined`)
+   * - `--accordion-item-disabled-fg-color`: Sets foreground color of accordion-item when disabled. (default: `undefined`)
    * - `--accordion-item-hover-bg-color`: Sets background color of accordion-item when hovered. (default: `undefined`)
    * - `--accordion-item-hover-border-color`: Sets border color of accordion-item when hovered. (default: `undefined`)
    * - `--accordion-item-hover-fg-color`: Sets foreground color of accordion-item when hovered. (default: `undefined`)
    * - `--accordion-item-focus-bg-color`: Sets background color of accordion-item when focused. (default: `undefined`)
+   * - `--accordion-item-focus-border-color`: the border color of accordion-item when focused. (default: `undefined`)
    * - `--accordion-item-focus-fg-color`: Sets foreground color of accordion-item when focused. (default: `undefined`)
    * - `--accordion-item-active-bg-color`: Sets background color of accordion-item when active. (default: `undefined`)
    * - `--accordion-item-active-border-color`: Sets border color of accordion-item when active. (default: `undefined`)
@@ -11193,6 +10203,7 @@ export type CustomElementsSolidJs = {
    * - `--accordion-item-animation-duration`: The duration of the accordion item animation. (default: `undefined`)
    * - `--accordion-item-animation-timing-function`: The timing function of the accordion item animation. (default: `undefined`)
    * - `--accordion-item-icon-transition`: The transition for the icon when the state changes. (default: `undefined`)
+   * - `--accordion-item-icon-down-start-transform`: The starting transform for the down icon when the icon position is 'start'. (default: `undefined`)
    * - `--accordion-item-icon-down-end-transform`: The starting transform for the down icon when the icon position is 'end'. (default: `undefined`)
    *
    * ## CSS Parts
@@ -11275,7 +10286,7 @@ export type CustomElementsSolidJs = {
    * - `loading-label`/`loadingLabel`: The default progress text in loading.
    * - `loading-stop-generation-button-label`/`stopGenerationButtonLabel`: The label of the stop generation button in the loading state.
    * - `max-response-count`/`maxResponseCount`: The maximum number of responses in the conversation.
-   * - `maxlength`/`maxLength`: The maximum number of characters allowed for the input.
+   * - `maxlength`: The maximum number of characters allowed for the input.
    * - `message-label`/`messageLabel`: The label for the AI Chat messages for assistive technologies before reading the content of the message.
    * - `placeholder`: The placeholder text for the input.
    * - `prompt-guide`/`promptGuide`: Show the prompt guide button. This will also hide the refresh button.
@@ -11285,7 +10296,6 @@ export type CustomElementsSolidJs = {
    * - `suggestions-label`/`suggestionsLabel`: The label for the suggestions for assistive technologies before reading the content of the suggestions.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `inputCount`: The number of user inputs that have occurred in this conversation. (property only) (readonly)
-   * - `maxlength`: The maximum number of characters allowed for the input. (property only)
    * - `responseCount`: The number of responses that have occurred in this conversation. (property only) (readonly)
    * - `suggestions`: The placeholder text for the input. (property only)
    * - `transcript`: A record of the conversation. (property only)
@@ -11372,7 +10382,7 @@ export type CustomElementsSolidJs = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `active`: Indicates whether the avatar is in an active state.
-   * - `active-appearance`/`activeAppearance`: Indicates the appearance of the active state.
+   * - `active-appearance`/`activeAppearance`: undefined
    * - `color`: Defines the color theme of the avatar.
    * - `id-for-color`/`idForColor`: Property to determine the color based on an ID
    * - `name`: The name of the avatar user
@@ -11401,17 +10411,14 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--avatar-font-size`: Determines the avatar font size. (default: `undefined`)
-   * - `--avatar-active-color`: The color used for the active state indicator. (default: `undefined`)
-   * - `--avatar-active-ring-color`: The color of the active ring around the avatar. (default: `undefined`)
-   * - `--avatar-indicator-background-color`: The background color of the status indicator. (default: `undefined`)
-   * - `--avatar-indicator-border-width`: The border width of the status indicator. (default: `undefined`)
-   * - `--avatar-indicator-border-color`: The border color of the status indicator. (default: `undefined`)
-   * - `--avatar-indicator-border-radius`: The border radius of the status indicator. (default: `undefined`)
+   * - `--avatar-font-size`: determine the avatar font size. (default: `undefined`)
    * - `--avatar-bg-color`: determine the background color. (default: `undefined`)
    * - `--avatar-size`: determine the avatar size. (default: `undefined`)
    * - `--avatar-border-radius`: determine a round or square shape of the avatar. (default: `undefined`)
    * - `--avatar-indicator-bg-color`: determine the background color of the status indicator. (default: `undefined`)
+   * - `--avatar-indicator-border-width`: determine the border width of the status indicator. (default: `undefined`)
+   * - `--avatar-indicator-border-color`: determine the border color of the status indicator. (default: `undefined`)
+   * - `--avatar-indicator-border-radius`: determine the border radius of the status indicator. (default: `undefined`)
    * - `--avatar-indicator-color`: determine the color of the status indicator. (default: `undefined`)
    * - `--avatar-indicator-size`: determine the size of the status indicator. (default: `undefined`)
    * - `--avatar-indicator-padding`: determine the padding of the status indicator. (default: `undefined`)
@@ -11490,7 +10497,7 @@ export type CustomElementsSolidJs = {
    *
    * - `active`: Defines active state of the breadcrumb.
    * - `size`: The size of the breadcrumb.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets `aria-current` on the div.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `href`: When set, the underlying button will be rendered as an `<a>` with this `href`
@@ -11499,7 +10506,6 @@ export type CustomElementsSolidJs = {
    * Only applies to links.
    * - `separator`: When true, will render the separator content.
    * - `target`: Tells the browser where to open the link. Only used when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -11520,27 +10526,25 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--breadcrumb-item-font-size`: The font size of the breadcrumb item. (default: `undefined`)
-   * - `--breadcrumb-item-font-weight`: The font weight of the breadcrumb item. (default: `undefined`)
-   * - `--breadcrumb-item-fg-color`: The foreground color of the breadcrumb item. (default: `undefined`)
-   * - `--breadcrumb-item-hover-bg-color`: The background color when hovered. (default: `undefined`)
-   * - `--breadcrumb-item-hover-fg-color`: The foreground color when hovered. (default: `undefined`)
-   * - `--breadcrumb-item-active-bg-color`: The background color when active. (default: `undefined`)
-   * - `--breadcrumb-item-active-fg-color`: The foreground color when active. (default: `undefined`)
-   * - `--breadcrumb-item-disabled-fg-color`: The foreground color when disabled. (default: `undefined`)
    * - `--breadcrumb-item-control-width`: Determines the width of the control. (default: `undefined`)
    * - `--breadcrumb-item-gap`: Determines margin around start/end slot and separator. (default: `undefined`)
    * - `--breadcrumb-item-padding`: Determines the padding of the breadcrumb item. (default: `undefined`)
    * - `--breadcrumb-item-border-width`: Determines the width of the breadcrumb item border. (default: `undefined`)
    * - `--breadcrumb-item-bg-color`: Set the background color of the breadcrumb item. (default: `undefined`)
    * - `--breadcrumb-item-border-color`: Set the border color of the breadcrumb item. (default: `undefined`)
+   * - `--breadcrumb-item-fg-color`: Set the foreground color of the breadcrumb item. (default: `undefined`)
+   * - `--breadcrumb-item-hover-bg-color`: Set the background color of the breadcrumb item when hover. (default: `undefined`)
    * - `--breadcrumb-item-hover-border-color`: Set the border color of the breadcrumb item when hover. (default: `undefined`)
+   * - `--breadcrumb-item-hover-fg-color`: Set the foreground color of the breadcrumb item when hover. (default: `undefined`)
+   * - `--breadcrumb-item-active-bg-color`: Set the background color of the breadcrumb item when active. (default: `undefined`)
    * - `--breadcrumb-item-active-border-color`: Set the border color of the breadcrumb item when active. (default: `undefined`)
+   * - `--breadcrumb-item-active-fg-color`: Set the foreground color of the breadcrumb item when active. (default: `undefined`)
    * - `--breadcrumb-item-focus-bg-color`: Set the background color of the breadcrumb item when focus. (default: `undefined`)
    * - `--breadcrumb-item-focus-border-color`: Set the border color of the breadcrumb item when focus. (default: `undefined`)
    * - `--breadcrumb-item-focus-fg-color`: Set the foreground color of the breadcrumb item when focus. (default: `undefined`)
    * - `--breadcrumb-item-disabled-bg-color`: Set the background color of the breadcrumb item when disabled. (default: `undefined`)
    * - `--breadcrumb-item-disabled-border-color`: Set the border color of the breadcrumb item when disabled. (default: `undefined`)
+   * - `--breadcrumb-item-disabled-fg-color`: Set the foreground color of the breadcrumb item when disabled. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -11691,7 +10695,7 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--button-group-divider-color`: The color of dividers between buttons in the group. (default: `undefined`)
+   * - `--button-group-divider-color`: Sets the divider color when the button is in a button group, defaults to --button-fg-color. (default: `undefined`)
    * - `--button-group-divider-height`: Sets the divider height when the button is in a button group, defaults to 100% for horizontal button groups, 1px for vertical groups. (default: `undefined`)
    * - `--button-group-divider-width`: Sets the divider width when the button is in a button group, defaults to 100% for vertical button groups, 1px for horizontal groups. (default: `undefined`)
    * - `--button-group-gap`: Sets the gap between each button. (default: `undefined`)
@@ -11730,7 +10734,7 @@ export type CustomElementsSolidJs = {
    * - `shape`: Shape of the button
    * - `size`: Size of the button
    * - `allow-wrap`/`allowWrap`: An optional toggle that allows text to wrap. Helper for longer text scenarios.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets "aria-current" on the internal button or link.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the component on page load.
@@ -11755,7 +10759,6 @@ export type CustomElementsSolidJs = {
    * The type of button. When the type is `submit`, the button will submit the surrounding form. Note that the default
    * value is `button` instead of `submit`, which is opposite of how native `<button>` elements behave.
    * - `value`: An optional value for the button. Ignored when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -11835,7 +10838,7 @@ export type CustomElementsSolidJs = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `appearance`: The appearance property defines the visual style of the component.
-   * - `size`: The size property defines the size of the card.
+   * - `size`: undefined
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `heading`: Provides a heading for the card.
    * - `media-position`/`mediaPosition`: A flag used to change visual positioning of any media (default 'top').
@@ -11862,25 +10865,25 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--card-bg-color`: The background color of the card. (default: `undefined`)
-   * - `--card-border-radius`: The border radius of the card. (default: `undefined`)
-   * - `--card-box-shadow`: The box shadow of the card. (default: `undefined`)
-   * - `--card-content-gap`: The gap between content sections in the card. (default: `undefined`)
-   * - `--card-heading-size`: The font size of the card heading. (default: `undefined`)
-   * - `--card-heading-weight`: The font weight of the card heading. (default: `undefined`)
-   * - `--card-padding`: The padding of the card. (default: `undefined`)
-   * - `--card-subheading-size`: The font size of the card subheading. (default: `undefined`)
+   * - `--card-bg-color`: Sets the background color for the card. (default: `undefined`)
    * - `--card-body-padding-x`: Controls the horizontal padding of the card body. (default: `undefined`)
    * - `--card-body-padding-y`: Controls the vertical padding of the card body. (default: `undefined`)
    * - `--card-border-color`: Sets the border color for the card. (default: `undefined`)
+   * - `--card-border-radius`: Sets border-radius for the card. (default: `undefined`)
    * - `--card-border-size`: Sets the border width for the card. (default: `undefined`)
    * - `--card-border-style`: Sets the border style for the card. (default: `undefined`)
+   * - `--card-box-shadow`: Sets the style of the shadowing for the card. (default: `undefined`)
+   * - `--card-content-gap`: Determines the spacing between the slots. (default: `undefined`)
    * - `--card-fg-color`: Sets the foreground color (text color) for the card. (default: `undefined`)
    * - `--card-footer-padding-x`: Controls the horizontal padding of the card footer. (default: `undefined`)
    * - `--card-footer-padding-y`: Controls the vertical padding of the card footer. (default: `undefined`)
    * - `--card-heading-gap`: Controls the gap between the heading and subheading. (default: `undefined`)
    * - `--card-heading-padding-x`: Controls the horizontal padding of the card heading. (default: `undefined`)
    * - `--card-heading-padding-y`: Controls the vertical padding of the card heading. (default: `undefined`)
+   * - `--card-heading-size`: Controls the font size of the heading. (default: `undefined`)
+   * - `--card-heading-weight`: Controls the font weight of the heading. (default: `undefined`)
+   * - `--card-padding`: Sets the padding for the card. (default: `undefined`)
+   * - `--card-subheading-size`: Controls the font size of the subheading. (default: `undefined`)
    * - `--card-subheading-weight`: Controls the font weight of the subheading. (default: `undefined`)
    *
    * ## CSS Parts
@@ -11901,19 +10904,6 @@ export type CustomElementsSolidJs = {
 
   /**
    * A Carousel item component contains the content for a single item within a carousel, including an optional thumbnail for image navigation.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `active`: Whether the carousel item is currently active.
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
    *
@@ -11944,22 +10934,6 @@ export type CustomElementsSolidJs = {
 
   /**
    * A Carousel navigation component contains the controls for navigating through carousel items.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `activeIndex`: undefined
-   * - `goTo`: undefined
-   * - `items`: undefined
-   * - `nav-type`/`navType`: The type of navigation for the carousel.
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
    *
    * ## CSS Custom Properties
    *
@@ -11992,25 +10966,6 @@ export type CustomElementsSolidJs = {
   /**
    * A Carousel component is a sliding window of elements controlled by previous, next, and direct pagination buttons.
    *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `active-slide`/`activeSlide`: The index of the currently active slide (0-based, real slides only — does not include loop clones).
-   * - `autoplay`: If set, slides will autoplay with the specified delay in milliseconds, and a play/pause button will be added to navigation controls.
-   * - `chevrons`: Chevron placement for carousel navigation:
-   * - `grouped`: Both chevrons are grouped together on the left and right edges of the carousel.
-   * - `edges`: Chevrons are placed on the far left and right edges of the carousel  (default).
-   * - `center`: Both chevrons are centered vertically on the left and right sides of the carousel.
-   * - `center-overlay`: Both chevrons are centered vertically and horizontally in an overlay on top of the carousel content.
-   * - `description`: Subheading or description for the carousel that appears below the heading-- only displays if heading is set.
-   * - `heading`: Descriptive heading for the carousel that appears above the carousel content.
-   * - `loop`: Whether the carousel should loop back to the first slide after reaching the last slide.
-   * - `nav-overlay`/`navOverlay`: Whether the navigation controls should be overlaid on the carousel content.
-   * - `nav-top`/`navTop`: Whether the navigation controls should be on top of the carousel content.
-   * - `peek`: Whether the carousel should peek at the next slide.
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
    * ## Events
    *
    * Events that will be emitted by the component.
@@ -12018,7 +10973,6 @@ export type CustomElementsSolidJs = {
    * - `navigation`: when slides change, regardless of source; includes the new activeSlide value
    * - `paused`: when the user pauses the slideshow, if it was being auto played
    * - `played`: when the user plays the slideshow, if autoplay was previously active
-   * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
    *
@@ -12063,18 +11017,6 @@ export type CustomElementsSolidJs = {
 
   /**
    * Small animated activity indicator used by chain-of-thought and other components.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
    */
   "cui-chain-of-thought-indicator": Partial<
     CuiChainOfThoughtIndicatorProps &
@@ -12086,41 +11028,6 @@ export type CustomElementsSolidJs = {
   /**
    * A chain of thought item represents a single step in a chain of thought sequence.
    * It displays an activity icon, header text, content description, and optionally interstitial text.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `active`: Whether this item is in progress and should display the progress indicator
-   * - `content`: The content/step description for this item
-   * - `header-text`/`headerText`: The header text for this step
-   * - `interstitial-text`/`interstitialText`: Text that will show inside a muted container below the content after a search icon
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `content`: To optionally use instead of the content attribute
-   * - `header-text`: To optionally use instead of the header-text attribute
-   * - `interstitial-text`: To optionally use instead of the interstitial-text attribute
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `item-content`: The main content/step description
-   * - `item-header-icon`: The activity icon
-   * - `item-header-text`: The header text
-   * - `item-interstitial-container`: The container for interstitial text
-   * - `item-interstitial-icon`: The search/magnifying glass icon
-   * - `item-interstitial-text`: The interstitial text content
    */
   "cui-chain-of-thought-item": Partial<
     CuiChainOfThoughtItemProps &
@@ -12132,51 +11039,6 @@ export type CustomElementsSolidJs = {
   /**
    * A chain of thought component that displays a sequence of steps or thoughts.
    * It can be collapsed to show only the current step, or expanded to show all steps.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `current-step`/`currentStep`: The description of the current step (shown when collapsed)
-   * - `expanded`: Controls whether the chain of thought list is visible
-   * - `header-text`/`headerText`: The header text describing the current step or activity
-   * - `progress-message`/`progressMessage`: The message to announce to screen readers indicating the current progress
-   * - `progress-state`/`progressState`: Determines whether the Chain of Thought is currently in progress or finished
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `expand-change`: Triggered when the expanded value changes
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Intended for instances of fui-chain-of-thought-item
-   * - `current-step`: To optionally use instead of the current-step attribute
-   * - `header-text`: To optionally use instead of the header-text attribute
-   *
-   * ## Methods
-   *
-   * Methods that can be called to access component functionality.
-   *
-   * - `collapse() => void`: Collapse the chain of thought
-   * - `expand() => void`: Expand the chain of thought
-   * - `toggle() => void`: Toggle the expanded state
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `chain-caret`: The caret icon
-   * - `chain-current-step`: The current step description text
-   * - `chain-expanded-panel`: The panel containing chain items when expanded
-   * - `chain-header`: The header row of the collapsed chain
-   * - `chain-header-icon`: The activity icon in the header
-   * - `chain-header-text`: The header text
    */
   "cui-chain-of-thought": Partial<
     CuiChainOfThoughtProps &
@@ -12194,7 +11056,7 @@ export type CustomElementsSolidJs = {
    *
    * - `shape`: The shape of the checkbox.
    * - `size`: The size of the checkbox.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the checkbox in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -12206,11 +11068,9 @@ export type CustomElementsSolidJs = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -12242,31 +11102,30 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--checkbox-active-bg-color-checked`: The background color when checked and active. (default: `undefined`)
-   * - `--checkbox-active-border-color-checked`: The border color when checked and active. (default: `undefined`)
-   * - `--checkbox-active-border-color-unchecked`: The border color when unchecked and active. (default: `undefined`)
-   * - `--checkbox-active-fg-color`: The foreground color when active. (default: `undefined`)
-   * - `--checkbox-bg-color`: The background color of the checkbox. (default: `undefined`)
-   * - `--checkbox-bg-color-checked`: The background color when checked. (default: `undefined`)
-   * - `--checkbox-border-color-checked`: The border color when checked. (default: `undefined`)
-   * - `--checkbox-border-radius`: The border radius of the checkbox. (default: `undefined`)
-   * - `--checkbox-disabled-border-color`: The border color when disabled. (default: `undefined`)
-   * - `--checkbox-disabled-fg-color`: The foreground color when disabled. (default: `undefined`)
-   * - `--checkbox-fg-color`: The foreground color of the checkbox. (default: `undefined`)
-   * - `--checkbox-fg-color-checked`: The foreground color when checked. (default: `undefined`)
-   * - `--checkbox-hover-bg-color-checked`: The background color when checked and hovered. (default: `undefined`)
-   * - `--checkbox-hover-border-color-checked`: The border color when checked and hovered. (default: `undefined`)
-   * - `--checkbox-hover-border-color-unchecked`: The border color when unchecked and hovered. (default: `undefined`)
-   * - `--checkbox-hover-fg-color`: The foreground color when hovered. (default: `undefined`)
-   * - `--checkbox-icon-size`: The size of the checkbox icon. (default: `undefined`)
-   * - `--checkbox-size`: The size of the checkbox control. (default: `undefined`)
+   * - `--checkbox-active-bg-color-checked`: Background color when checked and active. (default: `undefined`)
    * - `--checkbox-active-bg-color-unchecked`: Background color when unchecked and active. (default: `undefined`)
    * - `--checkbox-active-border-color`: Border color of checkbox when active. (default: `undefined`)
+   * - `--checkbox-active-border-color-checked`: Border color of checkbox when checked and active. (default: `undefined`)
+   * - `--checkbox-active-border-color-unchecked`: Border color of checkbox when unchecked and active. (default: `undefined`)
+   * - `--checkbox-active-fg-color`: Font color of checkbox when active. (default: `undefined`)
+   * - `--checkbox-bg-color-checked`: The background color of the checkbox when checked. (default: `undefined`)
    * - `--checkbox-bg-color-unchecked`: The background color of the checkbox when unchecked. (default: `undefined`)
+   * - `--checkbox-border-color-checked`: Border color of checkbox when checked. (default: `undefined`)
+   * - `--checkbox-border-radius`: The border radius of the checkbox. (default: `undefined`)
    * - `--checkbox-disabled-bg-color-checked`: Background color of checkbox when checked and disabled. (default: `undefined`)
    * - `--checkbox-disabled-bg-color-unchecked`: Background color of checkbox when unchecked and disabled. (default: `undefined`)
+   * - `--checkbox-disabled-border-color`: Border color of checkbox when disabled. (default: `undefined`)
+   * - `--checkbox-disabled-fg-color`: Font color of checkbox when disabled. (default: `undefined`)
+   * - `--checkbox-fg-color`: Font color of checkbox. (default: `undefined`)
+   * - `--checkbox-fg-color-checked`: Font color of checkbox when checked. (default: `undefined`)
+   * - `--checkbox-hover-bg-color-checked`: Background color when checked and hovered over. (default: `undefined`)
    * - `--checkbox-hover-bg-color-unchecked`: Background color when unchecked and hovered over. (default: `undefined`)
    * - `--checkbox-hover-border-color`: Border color of checkbox while being hovered over. (default: `undefined`)
+   * - `--checkbox-hover-border-color-checked`: Border color of checkbox when checked and hovered over. (default: `undefined`)
+   * - `--checkbox-hover-border-color-unchecked`: Border color of checkbox when unchecked and hovered over. (default: `undefined`)
+   * - `--checkbox-hover-fg-color`: Font color of checkbox when being hovered over. (default: `undefined`)
+   * - `--checkbox-icon-size`: The size of the checkbox's icon. (default: `undefined`)
+   * - `--checkbox-size`: The size of the checkbox. (default: `undefined`)
    * - `--default-border`: Determines the border of the control. (default: `undefined`)
    * - `--form-control-bg-color`: Determines the background color for the control. (default: `undefined`)
    * - `--form-control-border-radius`: Determines the border radius of the control. (default: `undefined`)
@@ -12322,33 +11181,6 @@ export type CustomElementsSolidJs = {
   /**
    * Combobox option group is a child component of combobox that groups related options together.
    * It functions like the HTML <optgroup> element.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `disabled`: Whether the option group is disabled
-   * - `label`: The label for the option group
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for combobox-option children
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `group`: The option group container
-   * - `label`: The group label
    */
   "cui-combobox-option-group": Partial<
     CuiComboboxOptionGroupProps &
@@ -12360,42 +11192,6 @@ export type CustomElementsSolidJs = {
   /**
    * Combobox option is a child component of combobox that represents a single selectable option.
    * It allows arbitrary HTML/component children for rich option content.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `disabled`: Whether the option is disabled
-   * - `multiple`: Whether the parent combobox is in multiselect mode (set by parent)
-   * - `text`: Optional text label when not using slot content
-   * - `value`/`_internalValue`: The value of the option (what gets selected)
-   * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   * - `value`: Set the value explicitly (property only)
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `ready`: Emitted when the component is ready.
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for option content (rich HTML/components)
-   *
-   * ## CSS Custom Properties
-   *
-   * CSS variables available for styling the component.
-   *
-   * - `--combobox-option-height`: Height of the option (default: 32px) (default: `undefined`)
-   * - `--combobox-option-hover-bg`: Background color on hover (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `option`: The option container
    */
   "cui-combobox-option": Partial<
     CuiComboboxOptionProps &
@@ -12406,75 +11202,6 @@ export type CustomElementsSolidJs = {
 
   /**
    * A combobox combines a text field with a dropdown list, allowing users to select from a list of options or enter a custom value.
-   *
-   * ## Attributes & Properties
-   *
-   * Component attributes and properties that can be applied to the element or by using JavaScript.
-   *
-   * - `clearable`: Whether the combobox shows a clear button
-   * - `freeform`: Allows users to enter their own value rather than selecting from available options
-   * - `label`: The combo box's label. If you need to display HTML, you can use the `label` slot instead.
-   * - `list-size`/`listSize`: The number of options visible in the list at one time
-   * - `multiple`: Indicates that multiple options can be selected in the list
-   * - `open`: Whether the dropdown is open
-   * - `selectedOptions`: Array of selected option values (only used in multiple mode)
-   * - `autocomplete`: undefined (property only)
-   * - `type`: undefined (property only)
-   *
-   * ## Events
-   *
-   * Events that will be emitted by the component.
-   *
-   * - `clear`: Dispatched when the clear button is activated
-   * - `filter`: Dispatched when the user types to filter the options
-   *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for combobox options
-   * - `end`: Content to be placed at the end of the combobox
-   * - `help-text`: The combobox's help text. Alternatively, you can use the help-text prop.
-   * - `label`: The combobox's label. Alternatively, you can use the label prop.
-   * - `start`: Content to be placed at the start of the combobox
-   *
-   * ## Methods
-   *
-   * Methods that can be called to access component functionality.
-   *
-   * - `hide() => void`: Hide the dropdown
-   * - `show() => void`: Show the dropdown
-   * - `toggle() => void`: Toggle the dropdown visibility
-   *
-   * ## CSS Custom Properties
-   *
-   * CSS variables available for styling the component.
-   *
-   * - `--combobox-listbox-max-height`: Maximum height of the dropdown listbox (default: 300px) (default: `undefined`)
-   * - `--combobox-listbox-bg-color`: Background color of the listbox (default: `undefined`)
-   * - `--combobox-listbox-border-color`: Border color of the listbox (default: `undefined`)
-   * - `--combobox-option-padding`: Padding of each option (default: `undefined`)
-   * - `--combobox-option-height`: Height of each option (default: 32px) (default: `undefined`)
-   * - `--combobox-option-hover-bg`: Background color of hovered option (default: `undefined`)
-   * - `--combobox-option-selected-bg`: Background color of selected option (default: `undefined`)
-   * - `--combobox-option-highlighted-bg`: Background color of highlighted option (keyboard navigation) (default: `undefined`)
-   * - `--combobox-option-fg-color`: Text color of options (default: `undefined`)
-   * - `--combobox-option-selected-fg-color`: Text color of selected options (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `clear-button`: The clear button
-   * - `combobox-chevron`: The dropdown chevron icon
-   * - `combobox-listbox`: The listbox container
-   * - `dismiss-icon`: The dismiss icon
-   * - `end`: Container for end slot.
-   * - `input`: The native input element.
-   * - `input-base`: The component's base wrapper.
-   * - `input-control`: The wrapper for start, input, and end.
-   * - `input-label`: The label.
-   * - `start`: Container for start slot.
    */
   "cui-combobox": Partial<
     CuiComboboxProps &
@@ -12568,7 +11295,6 @@ export type CustomElementsSolidJs = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `size`: The size of the dialog when the `position` is not center.
-   * - `trap-focus`/`trapFocus`: Keeps keyboard focus within the dialog while it is open.
    * - `alert`: Indicates whether the dialog can only be closed programmatically or by clicking the close button.
    * - `close-button-label`/`closeButtonLabel`: The label for the close button.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
@@ -12610,42 +11336,42 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--dialog-backdrop-color`: The backdrop overlay color. (default: `undefined`)
-   * - `--dialog-bg-color`: The background color of the dialog. (default: `undefined`)
-   * - `--dialog-border-color`: The border color of the dialog. (default: `undefined`)
-   * - `--dialog-border-radius`: The border radius of the dialog. (default: `undefined`)
-   * - `--dialog-close-button-active-bg-color`: The close button background color when active. (default: `undefined`)
-   * - `--dialog-close-button-active-fg-color`: The close button foreground color when active. (default: `undefined`)
-   * - `--dialog-close-button-bg-color`: The close button background color. (default: `undefined`)
-   * - `--dialog-close-button-border-color`: The close button border color. (default: `undefined`)
-   * - `--dialog-close-button-border-radius`: The close button border radius. (default: `undefined`)
-   * - `--dialog-close-button-fg-color`: The close button foreground color. (default: `undefined`)
-   * - `--dialog-close-button-focus-bg-color`: The close button background color when focused. (default: `undefined`)
-   * - `--dialog-close-button-focus-fg-color`: The close button foreground color when focused. (default: `undefined`)
-   * - `--dialog-close-button-hover-bg-color`: The close button background color when hovered. (default: `undefined`)
-   * - `--dialog-close-button-hover-fg-color`: The close button foreground color when hovered. (default: `undefined`)
-   * - `--dialog-fg-color`: The foreground color of the dialog. (default: `undefined`)
-   * - `--dialog-max-width`: The maximum width of the dialog. (default: `undefined`)
-   * - `--dialog-padding-x`: The horizontal padding of the dialog. (default: `undefined`)
-   * - `--dialog-padding-y`: The vertical padding of the dialog. (default: `undefined`)
-   * - `--dialog-shadow`: The box shadow of the dialog. (default: `undefined`)
-   * - `--dialog-size`: The current size of the dialog. (default: `undefined`)
-   * - `--dialog-size-full`: The size of the dialog when the `size` is full. (default: `undefined`)
-   * - `--dialog-size-large`: The size of the dialog when the `size` is large. (default: `undefined`)
-   * - `--dialog-size-medium`: The size of the dialog when the `size` is medium. (default: `undefined`)
    * - `--dialog-size-small`: The size of the dialog when the `size` is small. (default: `undefined`)
-   * - `--dialog-transition`: The transition applied to the dialog. (default: `undefined`)
+   * - `--dialog-size-medium`: The size of the dialog when the `size` is medium. (default: `undefined`)
+   * - `--dialog-size-large`: The size of the dialog when the `size` is large. (default: `undefined`)
+   * - `--dialog-size-full`: The size of the dialog when the `size` is full. (default: `undefined`)
+   * - `--dialog-backdrop-color`: determines dialog's backdrop background. (default: `undefined`)
+   * - `--dialog-bg-color`: determines dialog's background color. (default: `undefined`)
+   * - `--dialog-border-color`: border color of the dialog element. (default: `undefined`)
+   * - `--dialog-border-radius`: determines dialog's radius. (default: `undefined`)
    * - `--dialog-border-width`: border width of the dialog element. (default: `undefined`)
+   * - `--dialog-close-button-active-bg-color`: determines close button active background color. (default: `undefined`)
    * - `--dialog-close-button-active-border-color`: determines close button active border color. (default: `undefined`)
+   * - `--dialog-close-button-active-fg-color`: determines close button active foreground color. (default: `undefined`)
+   * - `--dialog-close-button-bg-color`: determines close button background color. (default: `undefined`)
+   * - `--dialog-close-button-border-color`: determines close button border color. (default: `undefined`)
+   * - `--dialog-close-button-border-radius`: determines close button's border radius. (default: `undefined`)
    * - `--dialog-close-button-border-width`: determines close button border width. (default: `undefined`)
+   * - `--dialog-close-button-fg-color`: determines close button foreground color. (default: `undefined`)
+   * - `--dialog-close-button-focus-bg-color`: determines close button focus background color. (default: `undefined`)
    * - `--dialog-close-button-focus-border-color`: determines close button focus border color. (default: `undefined`)
+   * - `--dialog-close-button-focus-fg-color`: determines close button focus foreground color. (default: `undefined`)
+   * - `--dialog-close-button-hover-bg-color`: determines close button hover background color. (default: `undefined`)
    * - `--dialog-close-button-hover-border-color`: determines close button hover border color. (default: `undefined`)
+   * - `--dialog-close-button-hover-fg-color`: determines close button hover foreground color. (default: `undefined`)
    * - `--dialog-close-button-padding`: determines close X button padding. (default: `undefined`)
+   * - `--dialog-fg-color`: determines dialog's foreground color. (default: `undefined`)
    * - `--dialog-footer-button-gap`: determines gap between buttons in the footer slot. (default: `undefined`)
    * - `--dialog-header-toolbar-gap`: determines gap between dialog header items. (default: `undefined`)
    * - `--dialog-margin-top`: determines dialog's top margin when it has a header or footer. (default: `undefined`)
    * - `--dialog-max-height`: determines dialog's max height. (default: `undefined`)
+   * - `--dialog-max-width`: determines dialog's max width. (default: `undefined`)
+   * - `--dialog-padding-x`: determines dialog's inline padding. (default: `undefined`)
+   * - `--dialog-padding-y`: determines dialog's block padding. (default: `undefined`)
+   * - `--dialog-shadow`: determines dialog's shadow. (default: `undefined`)
+   * - `--dialog-size`: determines dialog's size. (default: `undefined`)
    * - `--dialog-toolbar-button-gap`: determines gap between buttons in the actions slot. (default: `undefined`)
+   * - `--dialog-transition`: determines dialog's transform. (default: `undefined`)
    * - `--dialog-position-transition`: determines dialog's transform when position is set. (default: `undefined`)
    *
    * ## CSS Parts
@@ -12754,12 +11480,10 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--fui-divider-border`: The border style of the divider (overrides --divider-border). (default: `undefined`)
-   * - `--divider-border`: The border style of the divider. (default: `undefined`)
-   * - `--divider-padding`: The padding of the divider. (default: `undefined`)
-   * - `--divider-text-gap`: The gap between the divider line and text content. (default: `undefined`)
-   * - `--divider-text-offset`: The offset of the text content from center. (default: `undefined`)
+   * - `--divider-border`: The border of the divider line. (default: `undefined`)
    * - `--divider-inset`: The padding of the divider in the direction of the inset. (default: `undefined`)
+   * - `--divider-text-gap`: The gap between the divider and the text. (default: `undefined`)
+   * - `--divider-text-offset`: The amount of space to offset the text in the divider when it is aligned. (default: `undefined`)
    * - `--divider-vertical-min-height`: The minimum height of the divider when it is vertical. (default: `undefined`)
    *
    * ## CSS Parts
@@ -12827,7 +11551,7 @@ export type CustomElementsSolidJs = {
    * - `--drawer-body-height`: The height of the drawer body. (default: `undefined`)
    * - `--drawer-body-line-height`: The line height of the drawer body. (default: `undefined`)
    * - `--drawer-header-font-size`: The font size of the drawer header. (default: `undefined`)
-   * - `--drawer-header-font-weight`: The font weight of the drawer header. (default: `undefined`)
+   * - `--drawer-header-font-weight`: -The font weight of the drawer header. (default: `undefined`)
    * - `--drawer-header-line-height`: The line height of the drawer header. (default: `undefined`)
    * - `--drawer-body-spacing-top`: Spacing between drawer header and body. (default: `undefined`)
    * - `--drawer-dialog-toolbar-height`: The height of the dialog toolbar. (default: `undefined`)
@@ -12856,6 +11580,7 @@ export type CustomElementsSolidJs = {
    * - `buttons`: Which buttons to include.
    * - `disabled`: Disables the feedback-buttons.
    * - `dislike-label`/`dislikeLabel`: Label for the "dislike" button for assistive devices. Defaults to text for "Dislike".
+   * - `hoverState`: Stores the hover state of each button.
    * - `label`: Label for the feedback buttons group for assistive devices.
    * - `like-label`/`likeLabel`: Label for the "like" button for assistive devices. Defaults to text for "Like".
    * - `value`: Current feedback-buttons value.
@@ -12962,8 +11687,8 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `selected`: Determines if selected icon is displayed - requires slotted `selected` slot or `selectedUrl` to be set
-   * - `selected-name`/`selectedName`: The name of the selected icon to draw
+   * - `selected`: Determines if selected icon is displayed - requires slotted `selected-icon` or `selectedUrl` to be set
+   * - `selected-name`/`selectedName`: the name of the selected icon to draw
    * - `selected-url`/`selectedUrl`: A string that points to a selected icon URL
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `label`: Label of the icon for assertive technologies. This is required for accessibility.
@@ -12978,18 +11703,11 @@ export type CustomElementsSolidJs = {
    * - `icon-load`: Emitted when the icon has loaded.
    * - `ready`: Emitted when the component is ready.
    *
-   * ## Slots
-   *
-   * Areas where markup can be added to the component.
-   *
-   * - `(default)`: Default slot for inline SVG content.
-   * - `selected`: Slot for a selected-state icon element.
-   *
    * ## CSS Parts
    *
    * Custom selectors for styling elements within the component.
    *
-   * - `icon-base`: The base wrapper of the icon.
+   * - `icon-base`: The base of the icon.
    */
   "cui-icon": Partial<
     CuiIconProps & CuiIconSolidJsProps & BaseProps<CuiIcon> & BaseEvents
@@ -13002,45 +11720,35 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the input.
-   * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `appearance`: Controls the appearance of the input
+   * - `size`: Controls the size of the input
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -13075,8 +11783,7 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused. (default: `undefined`)
-   * - `--input-border-bottom-radius`: The border radius of the bottom corners of the input. (default: `undefined`)
+   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused (default: `undefined`)
    * - `--input-range-active-bg-color`: The background color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-active-fg-color`: The foreground color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-disabled-bg-color`: The background color of the progress track and thumb when the input is disabled and the input type is `range`. (default: `undefined`)
@@ -13151,7 +11858,7 @@ export type CustomElementsSolidJs = {
    *
    * Events that will be emitted by the component.
    *
-   * - `menu-group-select`: Emitted when a menu item is selected within the group.
+   * - `menu-group-select`: Emitted when a menu item is selected in a group.
    * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
@@ -13165,14 +11872,12 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--menu-group-heading-padding-x`: The horizontal padding of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-padding-y`: The vertical padding of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-size`: The font size of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-weight`: The font weight of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-line-height`: The line height of the menu group heading. (default: `undefined`)
-   * - `--menu-group-heading-margin`: The margin of the menu group heading. (default: `undefined`)
-   * - `--menu-group-base-padding-x`: The horizontal padding of the menu group base. (default: `undefined`)
-   * - `--menu-group-base-padding-y`: The vertical padding of the menu group base. (default: `undefined`)
+   * - `--menu-group-heading-padding-x`: The x padding for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-padding-y`: The y padding for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-weight`: The font weight for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-size`: The font size for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-line-height`: The line height for the menu group header. (default: `undefined`)
+   * - `--menu-group-heading-margin`: The margin for the menu group header. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -13240,19 +11945,9 @@ export type CustomElementsSolidJs = {
    * - `--menu-sub-item-padding-x`: Inline padding inside submenu items. (default: `undefined`)
    * - `--menu-sub-item-padding-y`: Block padding inside submenu items. (default: `undefined`)
    * - `--menu-sub-item-hover-bg-color`: Background color for submenu items on hover. (default: `undefined`)
-   * - `--menu-item-active-bg-color`: The background color when active. (default: `undefined`)
-   * - `--menu-item-active-fg-color`: The foreground color when active. (default: `undefined`)
-   * - `--menu-item-bg-color`: The background color of the menu item. (default: `undefined`)
-   * - `--menu-item-border-radius`: The border radius of the menu item. (default: `undefined`)
-   * - `--menu-item-disabled-bg-color`: The background color when disabled. (default: `undefined`)
-   * - `--menu-item-disabled-fg-color`: The foreground color when disabled. (default: `undefined`)
-   * - `--menu-item-fg-color`: The foreground color of the menu item. (default: `undefined`)
-   * - `--menu-item-focus-outline-color`: The outline color when focused. (default: `undefined`)
-   * - `--menu-item-focus-outline-offset`: The outline offset when focused. (default: `undefined`)
-   * - `--menu-item-hover-bg-color`: The background color when hovered. (default: `undefined`)
-   * - `--menu-item-hover-fg-color`: The foreground color when hovered. (default: `undefined`)
-   * - `--menu-item-padding-x`: The horizontal padding of the menu item. (default: `undefined`)
-   * - `--menu-item-padding-y`: The vertical padding of the menu item. (default: `undefined`)
+   * - `--menu-item-border-radius`: Determines the border radius of the menu item. (default: `undefined`)
+   * - `--menu-item-padding-x`: Determines list item's inline padding. (default: `undefined`)
+   * - `--menu-item-padding-y`: Determines list item's block padding. (default: `undefined`)
    * - `--menu-item-submenu-item-icon-size`: Determines the size of the submenu icon. (default: `undefined`)
    * - `--menu-item-submenu-item-icon-rotation`: Determines the rotation of the submenu icon on expanded. (default: `undefined`)
    * - `--menu-item-margin-x`: Determines the inline margin of the menu item. (default: `undefined`)
@@ -13263,10 +11958,20 @@ export type CustomElementsSolidJs = {
    * - `--menu-item-radio-hover-border-color`: Determines the border color of the radio indicator when hovered. (default: `undefined`)
    * - `--menu-item-radio-active`: Determines the background color of the radio indicator when active. (default: `undefined`)
    * - `--menu-item-radio-active-border-color`: Determines the border color of the radio indicator when active. (default: `undefined`)
+   * - `--menu-item-bg-color`: Determines the background color. (default: `undefined`)
    * - `--menu-item-border-color`: -Determines the border color. (default: `undefined`)
+   * - `--menu-item-fg-color`: Determines the foreground color. (default: `undefined`)
+   * - `--menu-item-hover-bg-color`: Determines the background color when hovered. (default: `undefined`)
    * - `--menu-item-hover-border-color`: Determines the border color when hovered. (default: `undefined`)
+   * - `--menu-item-hover-fg-color`: Determines the foreground color when hovered. (default: `undefined`)
+   * - `--menu-item-active-bg-color`: Determines the background color when active. (default: `undefined`)
    * - `--menu-item-active-border-color`: Determines the border color when active. (default: `undefined`)
+   * - `--menu-item-active-fg-color`: Determines the foreground color when active. (default: `undefined`)
+   * - `--menu-item-disabled-bg-color`: Determines the background color when disabled. (default: `undefined`)
    * - `--menu-item-disabled-border-color`: Determines the border color when disabled. (default: `undefined`)
+   * - `--menu-item-disabled-fg-color`: Determines the foreground color when disabled. (default: `undefined`)
+   * - `--menu-item-focus-outline-color`: Determines the outline color when focused. (default: `undefined`)
+   * - `--menu-item-focus-outline-offset`: Determines the outline offset when focused. (default: `undefined`)
    * - `--menu-item-checkbox-icon-size`: Determines the size of the checkbox icon. (default: `undefined`)
    * - `--menu-item-input-size`: Determines the size of the input (checkbox or radio). (default: `undefined`)
    * - `--menu-item-input-hover-bg-color`: Determines the background color of the input container when hovered. (default: `undefined`)
@@ -13337,14 +12042,14 @@ export type CustomElementsSolidJs = {
    * CSS variables available for styling the component.
    *
    * - `--menu-bg-color`: The background color of the menu. (default: `undefined`)
+   * - `--menu-border-color`: The border color of the menu. (default: `undefined`)
    * - `--menu-border-radius`: The border radius of the menu. (default: `undefined`)
    * - `--menu-border-style`: The border style of the menu. (default: `undefined`)
-   * - `--menu-min-width`: The minimum width of the menu. (default: `undefined`)
-   * - `--menu-max-width`: The maximum width of the menu. (default: `undefined`)
-   * - `--menu-popup-padding`: The padding inside the menu popup. (default: `undefined`)
-   * - `--menu-shadow`: The box shadow of the menu. (default: `undefined`)
-   * - `--menu-border-color`: The border color of the menu. (default: `undefined`)
    * - `--menu-border-width`: The border width of the menu. (default: `undefined`)
+   * - `--menu-max-width`: The maximum width of the menu. (default: `undefined`)
+   * - `--menu-min-width`: The minimum width of the menu. (default: `undefined`)
+   * - `--menu-popup-padding`: The padding to apply to the menu popup. (default: `undefined`)
+   * - `--menu-shadow`: The shadow of the menu. (default: `undefined`)
    * - `--menu-transition`: The transition of the menu. (default: `undefined`)
    * - `--menu-width`: The width of the menu. (default: `undefined`)
    * - `--menu-z-index`: The z-index of the menu. (default: `undefined`)
@@ -13395,10 +12100,10 @@ export type CustomElementsSolidJs = {
    *
    * Areas where markup can be added to the component.
    *
-   * - `(default)`: The default slot for the message content.
-   * - `action`: Action buttons displayed in the message bar.
-   * - `heading`: The heading text of the message bar.
-   * - `icon`: The icon displayed at the start of the message bar.
+   * - `(default)`: The message content of the alert.
+   * - `action`: Optional action button to display for the alert.
+   * - `heading`: Optional heading for the alert.
+   * - `icon`: Optional icon.
    *
    * ## Methods
    *
@@ -13416,8 +12121,6 @@ export type CustomElementsSolidJs = {
    * - `--message-bar-bg-color`: The background color of the message bar. (default: `undefined`)
    * - `--message-bar-border`: The border of the message bar. (default: `undefined`)
    * - `--message-bar-button-bg-color`: The background color of the message bar button. (default: `undefined`)
-   * - `--message-bar-button-hover-bg-color`: The background color of the message bar button on hover. (default: `undefined`)
-   * - `--message-bar-button-active-bg-color`: The background color of the message bar button when active. (default: `undefined`)
    * - `--message-bar-button-border`: The border of the message bar button. (default: `undefined`)
    * - `--message-bar-button-font-size`: The font size of the message bar button. (default: `undefined`)
    * - `--message-bar-button-padding`: The padding of the message bar button. (default: `undefined`)
@@ -13459,12 +12162,6 @@ export type CustomElementsSolidJs = {
    *
    * Custom selectors for styling elements within the component.
    *
-   * - `message-bar-actions`: The actions container.
-   * - `message-bar-base`: The base wrapper of the message bar.
-   * - `message-bar-content`: The content wrapper.
-   * - `message-bar-dismiss-button`: The dismiss button.
-   * - `message-bar-icon`: The icon container.
-   * - `message-bar-message`: The message text container.
    * - `alert-actions`: The container for the action slot.
    * - `alert-base`: The component's base wrapper.
    * - `alert-content`: The content container of the alert.
@@ -13513,7 +12210,7 @@ export type CustomElementsSolidJs = {
    *
    * Custom selectors for styling elements within the component.
    *
-   * - `nav-heading-label`: The label element of the nav heading.
+   * - `nav-heading-base`: The base of the nav heading.
    */
   "cui-nav-heading": Partial<
     CuiNavHeadingProps &
@@ -13732,12 +12429,12 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `out-of-office`/`outOfOffice`: Specifies whether the persona is out of office.
-   * - `presence`: Specifies the presence of the persona.
-   * - `presence-only`/`presenceOnly`: Specifies whether the persona should only display the presence icon.
-   * - `size`: Specifies the size of the persona.
-   * - `text-alignment`/`textAlignment`: Specifies the text alignment of the persona.
-   * - `text-position`/`textPosition`: Specifies the text position of the persona.
+   * - `out-of-office`/`outOfOffice`: undefined
+   * - `presence`: undefined
+   * - `presence-only`/`presenceOnly`: undefined
+   * - `size`: undefined
+   * - `text-alignment`/`textAlignment`: undefined
+   * - `text-position`/`textPosition`: undefined
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    *
    * ## Events
@@ -13762,15 +12459,6 @@ export type CustomElementsSolidJs = {
    *
    * - `--persona-image-spacing-x`: The horizontal spacing between the persona image and the text. (default: `undefined`)
    * - `--persona-image-spacing-y`: The vertical spacing between the persona image and the text. (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `persona-base`: The root container of the persona.
-   * - `persona-image`: The image/avatar container.
-   * - `persona-text`: The text container.
-   * - `presence-status-icon`: The presence status icon.
    */
   "cui-persona": Partial<
     CuiPersonaProps &
@@ -13789,7 +12477,7 @@ export type CustomElementsSolidJs = {
    * - `appearance`: Appearance of the pop over.
    * - `arrow-offset`/`arrowOffset`: The amount of space between the arrow and the edges of the dialog.
    * - `fixed-placement`/`fixedPlacement`: Set the popup to use a fixed position strategy. The default strategy works well in most cases, but if overflow is clipped, using a fixed position strategy can often workaround it.
-   * - `heading`: The heading text. Alternatively, you can use the `heading` slot.
+   * - `heading`: The heading text. Alternatively, you can use the `he ading` slot.
    * - `hide-arrow`/`hideArrow`: Hides the arrow.
    * - `viewport-threshold`/`viewportThreshold`: The minimum amount of space allowed between the edge of the dialog and the edge of the viewport.
    * - `anchor`: The element the popup will be anchored to. If the anchor lives outside of the popup, you can provide its `id` or a reference to it here. If the anchor lives inside the popup, use the `anchor` slot instead.
@@ -13863,7 +12551,7 @@ export type CustomElementsSolidJs = {
    * - `--pop-over-padding`: Padding of pop-over. (default: `undefined`)
    * - `--pop-over-max-height`: Maximum height of pop-over. (default: `undefined`)
    * - `--pop-over-hide-transition`: Transition for hiding the pop-over. (default: `undefined`)
-   * - `--pop-over-show-transition`: Transition for showing the pop-over. (default: `undefined`)
+   * - `--pop-over-show-transition:`: Transition for showing the pop-over. (default: `undefined`)
    * - `--pop-over-width`: Width of pop-over. (default: `undefined`)
    * - `--popup-arrow-color`: The color of the arrow. (default: `undefined`)
    * - `--popup-arrow-size`: The size of the arrow. Note that an arrow won't be shown unless the `arrow` attribute is used. (default: `undefined`)
@@ -13932,12 +12620,6 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--progress-bar-animation`: The animation for the indeterminate state. (default: `undefined`)
-   * - `--progress-bar-border-radius`: The border radius of the progress bar. (default: `undefined`)
-   * - `--progress-bar-height`: The height of the progress bar. (default: `undefined`)
-   * - `--progress-bar-icon-color`: The color of the validation icon. (default: `undefined`)
-   * - `--progress-bar-indicator-color`: The color of the progress indicator. (default: `undefined`)
-   * - `--progress-bar-track-color`: The color of the progress track. (default: `undefined`)
    * - `--form-control-invalid-border-color`: Determines the error border color. (default: `undefined`)
    * - `--form-control-invalid-message-fg-color`: Determines the error text color. (default: `undefined`)
    * - `--form-control-invalid-message-font-size`: Determines the error message font size. (default: `undefined`)
@@ -13945,6 +12627,12 @@ export type CustomElementsSolidJs = {
    * - `--form-control-label-font-size`: Determines the label font size. (default: `undefined`)
    * - `--form-control-label-font-weight`: Determines the label font weight. (default: `undefined`)
    * - `--form-control-label-gap`: Determines the margin between label and the control. (default: `undefined`)
+   * - `--progress-bar-animation`: The animation for the indeterminate state. (default: `undefined`)
+   * - `--progress-bar-border-radius`: The border radius of the track. (default: `undefined`)
+   * - `--progress-bar-height`: The progress bar's track's height. (default: `undefined`)
+   * - `--progress-bar-icon-color`: The color of the icon in the default slot. (default: `undefined`)
+   * - `--progress-bar-indicator-color`: The background color of the indicator. (default: `undefined`)
+   * - `--progress-bar-track-color`: The track color. (default: `undefined`)
    * - `--progress-bar-transition`: The transition for the indicator. (default: `undefined`)
    *
    * ## CSS Parts
@@ -14012,44 +12700,39 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--push-pane-body-margin-bottom`: The bottom margin of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-margin-inline`: The inline margin of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-margin-top`: The top margin of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-padding-x`: The horizontal padding of the push pane body. (default: `undefined`)
-   * - `--push-pane-body-padding-y`: The vertical padding of the push pane body. (default: `undefined`)
-   * - `--push-pane-close-button-active-bg-color`: The close button background color when active. (default: `undefined`)
-   * - `--push-pane-close-button-active-fg-color`: The close button foreground color when active. (default: `undefined`)
-   * - `--push-pane-close-button-bg-color`: The close button background color. (default: `undefined`)
-   * - `--push-pane-close-button-border-color`: The close button border color. (default: `undefined`)
-   * - `--push-pane-close-button-fg-color`: The close button foreground color. (default: `undefined`)
-   * - `--push-pane-close-button-focus-bg-color`: The close button background color when focused. (default: `undefined`)
-   * - `--push-pane-close-button-focus-fg-color`: The close button foreground color when focused. (default: `undefined`)
-   * - `--push-pane-close-button-hover-bg-color`: The close button background color when hovered. (default: `undefined`)
-   * - `--push-pane-close-button-hover-fg-color`: The close button foreground color when hovered. (default: `undefined`)
-   * - `--push-pane-content-margin-top`: The top margin of the push pane content. (default: `undefined`)
-   * - `--push-pane-fg-color`: The foreground color of the push pane. (default: `undefined`)
-   * - `--push-pane-footer-button-gap`: The gap between footer buttons. (default: `undefined`)
-   * - `--push-pane-size`: The current size of the push pane. (default: `undefined`)
-   * - `--push-pane-size-full`: The push pane size when `size` is full. (default: `undefined`)
-   * - `--push-pane-size-large`: The push pane size when `size` is large. (default: `undefined`)
-   * - `--push-pane-size-medium`: The push pane size when `size` is medium. (default: `undefined`)
-   * - `--push-pane-size-small`: The push pane size when `size` is small. (default: `undefined`)
-   * - `--push-pane-toolbar-button-gap`: The gap between toolbar buttons. (default: `undefined`)
-   * - `--push-pane-transition`: The transition applied to the push pane. (default: `undefined`)
    * - `--push-pane-bg-color`: The background color of the push pane. (default: `undefined`)
+   * - `--push-pane-body-margin-top`: sets margin top for pane body. (default: `undefined`)
+   * - `--push-pane-body-margin-bottom`: sets margin bottom for pane body. (default: `undefined`)
+   * - `--push-pane-body-margin-inline`: sets margin inline for pane body. (default: `undefined`)
+   * - `--push-pane-body-padding-x`: sets block padding for pane body. (default: `undefined`)
+   * - `--push-pane-body-padding-y`: sets inline padding for pane body. (default: `undefined`)
+   * - `--push-pane-close-button-active-bg-color`: sets close button active background color. (default: `undefined`)
    * - `--push-pane-close-button-active-border-color`: sets close button active border color. (default: `undefined`)
+   * - `--push-pane-close-button-active-fg-color`:  sets close button active foreground (text) color. (default: `undefined`)
+   * - `--push-pane-close-button-bg-color`: sets close button background color. (default: `undefined`)
+   * - `--push-pane-close-button-border-color`: sets close button border color. (default: `undefined`)
    * - `--push-pane-close-button-border-radius`: sets close button border radius. (default: `undefined`)
    * - `--push-pane-close-button-border-width`: sets close button border width. (default: `undefined`)
+   * - `--push-pane-close-button-fg-color`: sets close button foreground (text) color. (default: `undefined`)
+   * - `--push-pane-close-button-focus-bg-color`: sets close button focus background color. (default: `undefined`)
+   * - `--push-pane-close-button-focus-fg-color`: sets close button focus foreground (text) color. (default: `undefined`)
    * - `--push-pane-close-button-focus-border-color`: sets close button focus border color. (default: `undefined`)
+   * - `--push-pane-close-button-hover-bg-color`: sets close button hover background color. (default: `undefined`)
    * - `--push-pane-close-button-hover-border-color`: sets close button hover border color. (default: `undefined`)
+   * - `--push-pane-close-button-hover-fg-color`:  sets close button hover foreground (text) color. (default: `undefined`)
    * - `--push-pane-close-button-padding`: sets close button padding. (default: `undefined`)
    * - `--push-pane-divider-color`: sets the color of the divider. (default: `undefined`)
+   * - `--push-pane-fg-color`: The foreground color of the push pane. (default: `undefined`)
+   * - `--push-pane-footer-button-gap`: The gap between buttons in the footer. (default: `undefined`)
    * - `--push-pane-footer-padding-x`: sets block padding for pane footer. (default: `undefined`)
    * - `--push-pane-footer-padding-y`: sets inline padding for pane footer. (default: `undefined`)
    * - `--push-pane-header-padding-x`: sets block padding for pane header. (default: `undefined`)
    * - `--push-pane-header-padding-y`: sets inline padding for pane header. (default: `undefined`)
    * - `--push-pane-padding-x`: sets block padding for pane component. (default: `undefined`)
    * - `--push-pane-padding-y`: sets inline padding for pane component. (default: `undefined`)
+   * - `--push-pane-size`: sets the width of the pane. (default: `undefined`)
+   * - `--push-pane-toolbar-button-gap`: The gap between buttons in the toolbar. (default: `undefined`)
+   * - `--push-pane-transition`: sets transition for pane. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -14078,7 +12761,7 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -14089,11 +12772,9 @@ export type CustomElementsSolidJs = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `layout`: How the radio items are laid out in the group.
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -14127,7 +12808,7 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--radio-group-radio-gap`: The gap between radio buttons in the group. (default: `undefined`)
+   * - `--radio-group-radio-gap`: The gap between radio buttons. (default: `undefined`)
    * - `--default-border`: Determines the border of the control. (default: `undefined`)
    * - `--form-control-bg-color`: Determines the background color for the control. (default: `undefined`)
    * - `--form-control-border-radius`: Determines the border radius of the control. (default: `undefined`)
@@ -14186,17 +12867,15 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the radio on page load.
+   * - `autofocus`: Focus on the radio on page load.
    * - `checked`: This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the radio.
    * - `hide-label`/`hideLabel`: Hides the input label.
    * - `label`: The input's label. Alternatively, you can use the default slot.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `value`: The radio's value attribute.
    * - `vertical`: The layout direction of the radio.
-   * - `autofocus`: Focus on the radio on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    *
    * ## Events
    *
@@ -14217,24 +12896,24 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--radio-active-border-color-checked`: The border color when checked and active. (default: `undefined`)
-   * - `--radio-active-border-color-unchecked`: The border color when unchecked and active. (default: `undefined`)
-   * - `--radio-bg-color`: The background color of the radio indicator. (default: `undefined`)
-   * - `--radio-border-color`: The border color of the radio control. (default: `undefined`)
-   * - `--radio-checked-border-color`: The border color when checked. (default: `undefined`)
-   * - `--radio-control-size`: The size of the radio control. (default: `undefined`)
-   * - `--radio-disabled-bg-color`: The background color when disabled. (default: `undefined`)
-   * - `--radio-disabled-border-color`: The border color when disabled. (default: `undefined`)
-   * - `--radio-hover-bg-color`: The background color when hovered. (default: `undefined`)
-   * - `--radio-hover-border-color-checked`: The border color when checked and hovered. (default: `undefined`)
-   * - `--radio-hover-border-color-unchecked`: The border color when unchecked and hovered. (default: `undefined`)
-   * - `--radio-indicator-size`: The size of the radio indicator dot. (default: `undefined`)
-   * - `--radio-label-active-fg-color`: The label foreground color when active. (default: `undefined`)
-   * - `--radio-label-checked-fg-color`: The label foreground color when checked. (default: `undefined`)
-   * - `--radio-label-checked-hover-fg-color`: The label foreground color when checked and hovered. (default: `undefined`)
-   * - `--radio-label-disabled-color`: The label color when disabled. (default: `undefined`)
-   * - `--radio-label-unchecked-hover-fg-color`: The label foreground color when unchecked and hovered. (default: `undefined`)
    * - `--radio-active-bg-color`: The background color of the radio control when active. (default: `undefined`)
+   * - `--radio-active-border-color-checked`: The border color of the checked radio control when active. (default: `undefined`)
+   * - `--radio-active-border-color-unchecked`: The border color of the unchecked radio control when active. (default: `undefined`)
+   * - `--radio-bg-color`: The color of the icon inside radio control when the radio is checked. (default: `undefined`)
+   * - `--radio-border-color`: The border color of the radio control. (default: `undefined`)
+   * - `--radio-checked-border-color`: The border color of the radio control when the radio is checked. (default: `undefined`)
+   * - `--radio-control-size`: The size of the radio button. (default: `undefined`)
+   * - `--radio-disabled-bg-color`: The background color of the radio control when disabled. (default: `undefined`)
+   * - `--radio-disabled-border-color`: The border color of the radio control when disabled. (default: `undefined`)
+   * - `--radio-hover-bg-color`: The background color of the radio control when hovered. (default: `undefined`)
+   * - `--radio-hover-border-color-checked`: The border color of the checked radio control when hovered. (default: `undefined`)
+   * - `--radio-hover-border-color-unchecked`: The border color of the unchecked radio control when hovered. (default: `undefined`)
+   * - `--radio-indicator-size`: The size of the checked indicator inside radio control. (default: `undefined`)
+   * - `--radio-label-active-fg-color`: The color of the radio label when active. (default: `undefined`)
+   * - `--radio-label-checked-fg-color`: The color of the radio label when the radio is checked. (default: `undefined`)
+   * - `--radio-label-checked-hover-fg-color`: The color of the radio label when the radio is checked and hovered. (default: `undefined`)
+   * - `--radio-label-disabled-color`: The color of the radio label when disabled. (default: `undefined`)
+   * - `--radio-label-unchecked-hover-fg-color`: The color of the radio label when the radio is unchecked and hovered. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -14329,37 +13008,29 @@ export type CustomElementsSolidJs = {
    * - `themeColors`: Set of available theme colors in the built-in font color tool menu.
    * - `value`: Replaces editor content with the provided HTML.
    * - `appearance`: The `appearance` prop can change how the text area is filled
-   * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `size`: undefined
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `textValue`: Returns the text content in the editor. (property only) (readonly)
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -14405,8 +13076,6 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--text-area-min-height`: The minimum height of the text area. (default: `undefined`)
-   * - `--text-area-max-height`: The maximum height of the text area. (default: `undefined`)
    * - `--textarea-control-input-line-height`: The line-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-height`: The min-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-width`: The min-width of the textarea control input. (default: `undefined`)
@@ -14472,45 +13141,35 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the input.
-   * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `appearance`: Controls the appearance of the input
+   * - `size`: Controls the size of the input
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -14547,8 +13206,7 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused. (default: `undefined`)
-   * - `--input-border-bottom-radius`: The border radius of the bottom corners of the input. (default: `undefined`)
+   * - `--input-focus-border-bottom-width`: The width of the border bottom when the input is focused (default: `undefined`)
    * - `--input-range-active-bg-color`: The background color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-active-fg-color`: The foreground color of the progress track and thumb when the input is active and the input type is `range`. (default: `undefined`)
    * - `--input-range-disabled-bg-color`: The background color of the progress track and thumb when the input is disabled and the input type is `range`. (default: `undefined`)
@@ -14623,10 +13281,10 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the select.
-   * - `placeholder`: Placeholder text displayed when no option is selected.
-   * - `select-size`/`selectSize`: Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `appearance`: undefined
+   * - `placeholder`: undefined
+   * - `select-size`/`selectSize`: undefined
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -14637,12 +13295,10 @@ export type CustomElementsSolidJs = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `multiple`: This Boolean attribute indicates that multiple options can be selected in the list. *
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `size`: This attribute represents the number of rows in the list that should be visible at one time *
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -14763,14 +13419,6 @@ export type CustomElementsSolidJs = {
    * - `--side-nav-bg-color`: The background color of the side nav component. (default: `undefined`)
    * - `--side-nav-fg-color`: The foreground color of the side nav component. (default: `undefined`)
    * - `--side-nav-padding`: The padding of the side nav component. (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `side-nav-base`: The root container of the side nav.
-   * - `side-nav-content`: The content wrapper.
-   * - `side-nav-list-items`: The list items container.
    */
   "cui-side-nav": Partial<
     CuiSideNavProps &
@@ -14786,8 +13434,8 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `animation`: The animation type of the skeleton.
-   * - `appearance`: The appearance of the skeleton.
+   * - `animation`: undefined
+   * - `appearance`: undefined
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `shape`: The shape of the Skeleton.
    *
@@ -14801,12 +13449,12 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--skeleton-bg-color`: The background color of the skeleton. (default: `undefined`)
-   * - `--skeleton-sheen-color`: The color of the skeleton sheen effect. (default: `undefined`)
    * - `--skeleton-animation`: the animation for the skeleton. (default: `undefined`)
+   * - `--skeleton-bg-color`: the background color for the skeleton. (default: `undefined`)
    * - `--skeleton-bg-size`: the background image size for pulse or wave animations. (default: `undefined`)
    * - `--skeleton-border-radius`: the border radius for the skeleton. (default: `undefined`)
    * - `--skeleton-min-height`: minimum height of the skeleton. (default: `undefined`)
+   * - `--skeleton-sheen-color`: the background color for the skeleton when there is animation. (default: `undefined`)
    * - `--skeleton-width`: the width of the skeleton. (default: `undefined`)
    *
    * ## CSS Parts
@@ -14857,39 +13505,29 @@ export type CustomElementsSolidJs = {
    * - `size`: The size of the slider.
    * - `step`: Stepping interval to specify the level of granularity allowed for value.
    * - `type`: undefined
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -14994,8 +13632,8 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `appearance`: Controls the appearance of the spinner.
-   * - `size`: Controls the size of the spinner.
+   * - `appearance`: Controls the appearance of the input
+   * - `size`: Controls the size of the input
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `label`: A custom label rendered under the progress ring.
    * - `label-position`/`labelPosition`: The position of the progress label.
@@ -15016,19 +13654,19 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--spinner-gap`: The gap between the spinner and its label. (default: `undefined`)
-   * - `--spinner-image-animation`: The animation for the spinner image. (default: `undefined`)
-   * - `--spinner-indicator-animation`: The animation for the spinner indicator. (default: `undefined`)
-   * - `--spinner-indicator-color`: The color of the spinner indicator. (default: `undefined`)
-   * - `--spinner-label-color`: The color of the spinner label. (default: `undefined`)
-   * - `--spinner-label-font-size`: The font size of the spinner label. (default: `undefined`)
-   * - `--spinner-label-font-weight`: The font weight of the spinner label. (default: `undefined`)
-   * - `--spinner-ring-size`: The size of the spinner ring. (default: `undefined`)
    * - `--spinner-stroke-dasharray`: The stroke dash array of the spinner. (default: `undefined`)
    * - `--spinner-stroke-dashoffset`: The stroke dash offset of the spinner. (default: `undefined`)
-   * - `--spinner-track-color`: The color of the spinner track. (default: `undefined`)
-   * - `--spinner-track-width`: The width of the spinner track. (default: `undefined`)
+   * - `--spinner-gap`: Gap between the ring and the label. (default: `undefined`)
+   * - `--spinner-image-animation`: Animation for the spinner ring. (default: `undefined`)
+   * - `--spinner-indicator-animation`: Animation for the spinner indicator. (default: `undefined`)
+   * - `--spinner-indicator-color`: Color of the shaded in track. (default: `undefined`)
+   * - `--spinner-label-color`: Font color of the label text. (default: `undefined`)
+   * - `--spinner-label-font-size`:  Font size of the label text. (default: `undefined`)
+   * - `--spinner-label-font-weight`: Font weight of the label text. (default: `undefined`)
    * - `--spinner-label-line-height`: Line height of the label text. (default: `undefined`)
+   * - `--spinner-ring-size`: Spinner ring's width and height. (default: `undefined`)
+   * - `--spinner-track-color`: Color of the unshaded track. (default: `undefined`)
+   * - `--spinner-track-width`: Width of the progress ring indicator. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -15055,7 +13693,7 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the switch in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -15066,11 +13704,9 @@ export type CustomElementsSolidJs = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -15105,32 +13741,30 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--switch-control-active-border-color`: The control border color when active. (default: `undefined`)
+   * - `--switch-control-active-bg-color`: The background color of the switch control when active. (default: `undefined`)
+   * - `--switch-control-active-border-color`: The border color of the switch control when active. (default: `undefined`)
    * - `--switch-control-bg-color`: The background color of the switch control. (default: `undefined`)
    * - `--switch-control-border-color`: The border color of the switch control. (default: `undefined`)
-   * - `--switch-control-checked-active-bg-color`: The control background color when checked and active. (default: `undefined`)
-   * - `--switch-control-checked-bg-color`: The control background color when checked. (default: `undefined`)
-   * - `--switch-control-checked-border-color`: The control border color when checked. (default: `undefined`)
-   * - `--switch-control-checked-hover-bg-color`: The control background color when checked and hovered. (default: `undefined`)
-   * - `--switch-control-checked-hover-border-color`: The control border color when checked and hovered. (default: `undefined`)
-   * - `--switch-control-hover-border-color`: The control border color when hovered. (default: `undefined`)
-   * - `--switch-control-transition`: The transition applied to the switch control. (default: `undefined`)
-   * - `--switch-height`: The height of the switch. (default: `undefined`)
-   * - `--switch-thumb-active-bg-color`: The thumb background color when active. (default: `undefined`)
-   * - `--switch-thumb-bg-color`: The background color of the switch thumb. (default: `undefined`)
-   * - `--switch-thumb-checked-active-bg-color`: The thumb background color when checked and active. (default: `undefined`)
-   * - `--switch-thumb-checked-bg-color`: The thumb background color when checked. (default: `undefined`)
-   * - `--switch-thumb-checked-hover-bg-color`: The thumb background color when checked and hovered. (default: `undefined`)
-   * - `--switch-thumb-hover-bg-color`: The thumb background color when hovered. (default: `undefined`)
-   * - `--switch-thumb-size`: The size of the switch thumb. (default: `undefined`)
-   * - `--switch-thumb-transition`: The transition applied to the switch thumb. (default: `undefined`)
-   * - `--switch-transition-duration`: The duration of switch transitions. (default: `undefined`)
-   * - `--switch-transition-function`: The timing function for switch transitions. (default: `undefined`)
-   * - `--switch-control-active-bg-color`: The background color of the switch control when active. (default: `undefined`)
+   * - `--switch-control-checked-active-bg-color`: The background color of the switch control when checked and active. (default: `undefined`)
    * - `--switch-control-checked-active-border-color`: The border color of the switch control when checked and active. (default: `undefined`)
+   * - `--switch-control-checked-bg-color`: The background color of the switch control when checked. (default: `undefined`)
+   * - `--switch-control-checked-border-color`: The border color of the switch control when checked. (default: `undefined`)
+   * - `--switch-control-checked-hover-bg-color`: The background color of the switch control when checked and hovered. (default: `undefined`)
+   * - `--switch-control-checked-hover-border-color`: The border color of the switch control when checked and hovered. (default: `undefined`)
    * - `--switch-control-hover-bg-color`: The background color of the switch control when hovered. (default: `undefined`)
+   * - `--switch-control-hover-border-color`: The border color of the switch control when hovered. (default: `undefined`)
+   * - `--switch-control-transition`: The transition effect of the switch control. (default: `undefined`)
    * - `--switch-focused-outline`: The outline style of the switch wrapper when the switch is focused. (default: `undefined`)
+   * - `--switch-height`: The height of the switch. (default: `undefined`)
+   * - `--switch-thumb-active-bg-color`: The background color of the switch thumb when active. (default: `undefined`)
+   * - `--switch-thumb-bg-color`: The background color of the switch thumb. (default: `undefined`)
+   * - `--switch-thumb-checked-active-bg-color`: The background color of the switch thumb when checked and active. (default: `undefined`)
+   * - `--switch-thumb-checked-bg-color`: The background color of the switch thumb when checked. (default: `undefined`)
+   * - `--switch-thumb-checked-hover-bg-color`: The background color of the switch thumb when checked and hovered. (default: `undefined`)
+   * - `--switch-thumb-hover-bg-color`: The background color of the switch thumb when hovered. (default: `undefined`)
+   * - `--switch-thumb-size`: The size of the thumb. (default: `undefined`)
    * - `--switch-thumb-transform`: The shift of the thumb along the x-axis. (default: `undefined`)
+   * - `--switch-thumb-transition`: The transition effect of the switch thumb. (default: `undefined`)
    * - `--switch-width`: The width of the switch. (default: `undefined`)
    * - `--default-border`: Determines the border of the control. (default: `undefined`)
    * - `--form-control-bg-color`: Determines the background color for the control. (default: `undefined`)
@@ -15211,9 +13845,9 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--tab-panel-transition`: The transition applied to the tab panel. (default: `undefined`)
    * - `--tab-panel-padding-x`: The component's inline padding. (default: `undefined`)
    * - `--tab-panel-padding-y`: The component's block padding. (default: `undefined`)
+   * - `--tab-panel-transition`: The transition when showing/hiding. (default: `undefined`)
    * - `--tab-panel-border-color`: The border color of the tab panel. (default: `undefined`)
    * - `--tab-panel-border-width`: The border width of the tab panel. (default: `undefined`)
    * - `--tab-panel-border-style`: The border style of the tab panel. (default: `undefined`)
@@ -15269,12 +13903,9 @@ export type CustomElementsSolidJs = {
    * - `--tab-hover-indicator-bg-color`: The background color of the hover indicator when the tab is hovered. (default: `undefined`)
    * - `--tab-hover-indicator-border-radius`: The border radius of the hover indicator. (default: `undefined`)
    * - `--tab-hover-indicator-thickness`: The thickness of the hover indicator. (default: `undefined`)
-   * - `--tab-fg-color`: The foreground color of the tab. (default: `undefined`)
-   * - `--tab-active-fg-color`: The foreground color when the tab is active. (default: `undefined`)
-   * - `--tab-disabled-fg-color`: The foreground color when the tab is disabled. (default: `undefined`)
-   * - `--tab-hover-fg-color`: The foreground color when the tab is hovered. (default: `undefined`)
    * - `--tab-active-bg-color`: The background color of the tab when active. (default: `undefined`)
    * - `--tab-active-border-color`: The border color of the tab when active. (default: `undefined`)
+   * - `--tab-active-fg-color`: The foreground color of the tab when active. (default: `undefined`)
    * - `--tab-active-font-weight`: The font weight of the tab when active. (default: `undefined`)
    * - `--tab-bg-color`: The background color of the tab. (default: `undefined`)
    * - `--tab-border-color`: The border color of the tab. (default: `undefined`)
@@ -15283,7 +13914,9 @@ export type CustomElementsSolidJs = {
    * - `--tab-border-style`: The style of the tab's border. (default: `undefined`)
    * - `--tab-disabled-bg-color`: The background color of the tab when disabled. (default: `undefined`)
    * - `--tab-disabled-border-color`: The border color of the tab when disabled. (default: `undefined`)
+   * - `--tab-disabled-fg-color`: The foreground color of the tab when disabled. (default: `undefined`)
    * - `--tab-disabled-opacity`: The opacity of the tab when disabled. (default: `undefined`)
+   * - `--tab-fg-color`: The foreground color of the tab. (default: `undefined`)
    * - `--tab-focus-bg-color`: The background color of the tab when focused. (default: `undefined`)
    * - `--tab-focus-border-color`: The border color of the tab when focused. (default: `undefined`)
    * - `--tab-focus-fg-color`: The foreground color of the tab when focused. (default: `undefined`)
@@ -15292,6 +13925,7 @@ export type CustomElementsSolidJs = {
    * - `--tab-gap`: The gap between elements inside the tab. (default: `undefined`)
    * - `--tab-hover-bg-color`: The background color of the tab when hovered. (default: `undefined`)
    * - `--tab-hover-border-color`: The border color of the tab when hovered. (default: `undefined`)
+   * - `--tab-hover-fg-color`: The foreground color of the tab when hovered. (default: `undefined`)
    * - `--tab-icon-gap`: The gap between an icon and text in the tab. (default: `undefined`)
    * - `--tab-icon-size`: The size of icons in the tab. (default: `undefined`)
    * - `--tab-padding-x`: The component's inline padding. (default: `undefined`)
@@ -15350,7 +13984,7 @@ export type CustomElementsSolidJs = {
    * - `--tabs-active-indicator-hover-bg-color`: The active indicator's background when the tab is hovered. (default: `undefined`)
    * - `--tabs-active-indicator-length`: The active's indicator size depending on the tabs orientation. (default: `undefined`)
    * - `--tabs-active-indicator-thickness`: The height or width of the active indicator depending on the tabs orientation. (default: `undefined`)
-   * - `--tabs-active-indicator-transition`: The active indicator's CSS transition. (default: `undefined`)
+   * - `--tabs-active-indicator-transition`: The active's indicator css transition. (default: `undefined`)
    * - `--tabs-align`: The alignment of the tabs ('start', 'center', or 'end'). (default: `undefined`)
    * - `--tabs-bg-color`: The background color of the tabs container. (default: `undefined`)
    * - `--tabs-border-color`: The border color of the tabs container. (default: `undefined`)
@@ -15388,9 +14022,8 @@ export type CustomElementsSolidJs = {
    * - `secondary-text`/`secondaryText`: A tag can have secondary text
    * - `shape`: A Tag can have rounded or circular shape
    * - `size`: A Tag has three sizes
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -15431,8 +14064,8 @@ export type CustomElementsSolidJs = {
    * - `--tag-active-bg-color`: determines the background color when active. (default: `undefined`)
    * - `--tag-active-border-color`: determines the border color when active. (default: `undefined`)
    * - `--tag-active-fg-color`: determines the foreground color when active. (default: `undefined`)
-   * - `--tag-dismiss-fg-hover-color`: determines the dismiss icon foreground color when hovered. (default: `undefined`)
-   * - `--tag-dismiss-fg-active-color`: determines the dismiss icon foreground color when active. (default: `undefined`)
+   * - `--tag-dismiss-fg-hover-color`: determines the border radius. (default: `undefined`)
+   * - `--tag-dismiss-fg-active-color`: determines the border radius. (default: `undefined`)
    *
    * ## CSS Parts
    *
@@ -15460,7 +14093,7 @@ export type CustomElementsSolidJs = {
    * - `arrow-offset`/`arrowOffset`: The amount of space between the arrow and the edges of the dialog.
    * - `fixed-placement`/`fixedPlacement`: Set the popup to use a fixed position strategy. The default strategy works well in most cases, but if overflow is clipped, using a fixed position strategy can often workaround it.
    * - `header-text`/`headerText`: The header text. Displays a string like "Tips" in caption1 strong style.
-   * - `heading`: The heading text. Alternatively, you can use the `heading` slot.
+   * - `heading`: The heading text. Alternatively, you can use the `he ading` slot.
    * - `hide-arrow`/`hideArrow`: Hides the arrow.
    * - `viewport-threshold`/`viewportThreshold`: The minimum amount of space allowed between the edge of the dialog and the edge of the viewport.
    * - `anchor`: The element the popup will be anchored to. If the anchor lives outside of the popup, you can provide its `id` or a reference to it here. If the anchor lives inside the popup, use the `anchor` slot instead.
@@ -15558,7 +14191,7 @@ export type CustomElementsSolidJs = {
    * - `--pop-over-padding`: Padding of pop-over. (default: `undefined`)
    * - `--pop-over-max-height`: Maximum height of pop-over. (default: `undefined`)
    * - `--pop-over-hide-transition`: Transition for hiding the pop-over. (default: `undefined`)
-   * - `--pop-over-show-transition`: Transition for showing the pop-over. (default: `undefined`)
+   * - `--pop-over-show-transition:`: Transition for showing the pop-over. (default: `undefined`)
    * - `--pop-over-width`: Width of pop-over. (default: `undefined`)
    * - `--popup-arrow-color`: The color of the arrow. (default: `undefined`)
    * - `--popup-arrow-size`: The size of the arrow. Note that an arrow won't be shown unless the `arrow` attribute is used. (default: `undefined`)
@@ -15582,7 +14215,6 @@ export type CustomElementsSolidJs = {
    * - `pop-over-heading`: Container of the heading text.
    * - `pop-over-overlay`: The overlay that covers the screen when the pop-over is open.
    * - `teaching-popover-body-text`: Wraps the body copy.
-   * - `teaching-popover-body-wrapper`: Wraps the entire teaching popover content.
    * - `teaching-popover-footer`: Wraps footer layout and buttons.
    * - `teaching-popover-header`: Wraps icon + header text + dismiss button.
    * - `teaching-popover-heading`: Wraps the title text.
@@ -15605,37 +14237,29 @@ export type CustomElementsSolidJs = {
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
    * - `appearance`: The `appearance` prop can change how the text area is filled
-   * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `size`: undefined
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -15662,8 +14286,6 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--text-area-min-height`: The minimum height of the text area. (default: `undefined`)
-   * - `--text-area-max-height`: The maximum height of the text area. (default: `undefined`)
    * - `--textarea-control-input-line-height`: The line-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-height`: The min-height of the textarea control input. (default: `undefined`)
    * - `--textarea-control-input-min-width`: The min-width of the textarea control input. (default: `undefined`)
@@ -15755,18 +14377,18 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--toolbar-bg-color`: background color of the toolbar (default: `undefined`)
-   * - `--toolbar-button-pressed-bg-color`: background color of selected toolbar buttons (default: `undefined`)
-   * - `--toolbar-button-pressed-fg-color`: foreground color of selected toolbar buttons (default: `undefined`)
-   * - `--toolbar-divider-color`: color of toolbar dividers (default: `undefined`)
-   * - `--toolbar-divider-height`: height of toolbar dividers (default: `undefined`)
-   * - `--toolbar-fg-color`: foreground color of the toolbar (default: `undefined`)
-   * - `--toolbar-group-gap`: space between child button groups (default: `undefined`)
-   * - `--toolbar-padding-x`: toolbar horizontal padding (default: `undefined`)
-   * - `--toolbar-padding-y`: toolbar vertical padding (default: `undefined`)
-   * - `--toolbar-transition-in`: for floating toolbars, the enter transition (default: `undefined`)
-   * - `--toolbar-transition-out`: for floating toolbars, the exit transition (default: `undefined`)
-   * - `--button-group-divider-color`: The color of dividers between buttons in the group. (default: `undefined`)
+   * - `toolbar-bg-color`: background color of the toolbar (default: `undefined`)
+   * - `toolbar-button-pressed-bg-color`: background color of selected toolbar buttons (default: `undefined`)
+   * - `toolbar-button-pressed-fg-color`: foreground color of selected toolbar buttons (default: `undefined`)
+   * - `toolbar-divider-color`: color of toolbar dividers (default: `undefined`)
+   * - `toolbar-divider-height`: height of toolbar dividers (default: `undefined`)
+   * - `toolbar-fg-color`: foreground color of the toolbar (default: `undefined`)
+   * - `toolbar-group-gap`: space between child button groups (default: `undefined`)
+   * - `toolbar-padding-x`: toolbar horizontal padding (default: `undefined`)
+   * - `toolbar-padding-y`: toolbar vertical padding (default: `undefined`)
+   * - `toolbar-transition-in`: for floating toolbars, the enter transition (default: `undefined`)
+   * - `toolbar-transition-out`: for floating toolbars, the exit transition (default: `undefined`)
+   * - `--button-group-divider-color`: Sets the divider color when the button is in a button group, defaults to --button-fg-color. (default: `undefined`)
    * - `--button-group-divider-height`: Sets the divider height when the button is in a button group, defaults to 100% for horizontal button groups, 1px for vertical groups. (default: `undefined`)
    * - `--button-group-divider-width`: Sets the divider width when the button is in a button group, defaults to 100% for vertical button groups, 1px for horizontal groups. (default: `undefined`)
    * - `--button-group-gap`: Sets the gap between each button. (default: `undefined`)
@@ -15844,24 +14466,19 @@ export type CustomElementsSolidJs = {
    *
    * CSS variables available for styling the component.
    *
-   * - `--tooltip-arrow-border-color`: The border color of the tooltip arrow. (default: `undefined`)
-   * - `--tooltip-arrow-size`: The size of the tooltip arrow. (default: `undefined`)
-   * - `--tooltip-bg-color`: The background color of the tooltip. (default: `undefined`)
-   * - `--tooltip-border-color`: The border color of the tooltip. (default: `undefined`)
-   * - `--tooltip-border-radius`: The border radius of the tooltip. (default: `undefined`)
-   * - `--tooltip-drop-shadow`: The drop shadow of the tooltip. (default: `undefined`)
-   * - `--tooltip-fg-color`: The foreground color of the tooltip. (default: `undefined`)
-   * - `--tooltip-hide-delay`: The delay before the tooltip hides. (default: `undefined`)
-   * - `--tooltip-max-width`: The maximum width of the tooltip. (default: `undefined`)
-   * - `--tooltip-padding`: The padding of the tooltip. (default: `undefined`)
-   * - `--tooltip-padding-x`: The horizontal padding of the tooltip. (default: `undefined`)
-   * - `--tooltip-padding-y`: The vertical padding of the tooltip. (default: `undefined`)
-   * - `--tooltip-show-delay`: The delay before the tooltip shows. (default: `undefined`)
-   * - `--tooltip-transition-in`: The transition for showing the tooltip. (default: `undefined`)
-   * - `--tooltip-transition-out`: The transition for hiding the tooltip. (default: `undefined`)
+   * - `--tooltip-arrow-border-color`: The border color of the tooltip arrow (default: `undefined`)
+   * - `--tooltip-arrow-size`: The size of the tooltip arrow (default: `undefined`)
+   * - `--tooltip-bg-color`: The background color of the tooltip (default: `undefined`)
+   * - `--tooltip-border-color`: The border color of the tooltip (default: `undefined`)
+   * - `--tooltip-border-radius`: The border radius of the tooltip (default: `undefined`)
    * - `--tooltip-border-style`: The border style of the tooltip (default: `undefined`)
    * - `--tooltip-border-width`: The border width of the tooltip (default: `undefined`)
    * - `--tooltip-box-shadow`: The box shadow of the tooltip (default: `undefined`)
+   * - `--tooltip-fg-color`: The foreground color of the tooltip (default: `undefined`)
+   * - `--tooltip-hide-delay`: The amount of time to wait before hiding the tooltip when hovering. (default: `undefined`)
+   * - `--tooltip-max-width`: The maximum width of the tooltip. (default: `undefined`)
+   * - `--tooltip-padding`: The padding of the tooltip (default: `undefined`)
+   * - `--tooltip-show-delay`: The amount of time to wait before showing the tooltip when hovering. (default: `undefined`)
    * - `--tooltip-show-transition`: The transition effect when opening the tooltip (default: `undefined`)
    *
    * ## CSS Parts
@@ -16019,12 +14636,6 @@ export type CustomElementsSolidJs = {
    * - `--tree-vertical-spacing`: Vertical spacing between adjacent tree items and nested groups. (default: `undefined`)
    * - `--tree-indentation`: Horizontal indentation applied per nesting level for child items. (default: `undefined`)
    * - `--tree-background-color`: Background color of the tree container. (default: `undefined`)
-   *
-   * ## CSS Parts
-   *
-   * Custom selectors for styling elements within the component.
-   *
-   * - `tree-base`: The root container of the tree.
    */
   "cui-tree": Partial<
     CuiTreeProps & CuiTreeSolidJsProps & BaseProps<CuiTree> & BaseEvents
@@ -16032,14 +14643,6 @@ export type CustomElementsSolidJs = {
 };
 
 export type CustomCssProperties = {
-  /** The foreground color when the accordion item is disabled. */
-  "--accordion-item-disabled-fg-color"?: string;
-  /** The foreground color of the accordion item. */
-  "--accordion-item-fg-color"?: string;
-  /** The border color when the accordion item is focused. */
-  "--accordion-item-focus-border-color"?: string;
-  /** The transform applied to the expand/collapse icon. */
-  "--accordion-item-icon-down-start-transform"?: string;
   /** Sets border width. */
   "--accordion-item-border-width"?: string;
   /** Sets focus width. */
@@ -16058,10 +14661,14 @@ export type CustomCssProperties = {
   "--accordion-item-bg-color"?: string;
   /** Sets border color. */
   "--accordion-item-border-color"?: string;
+  /** Sets foreground color. */
+  "--accordion-item-fg-color"?: string;
   /** Sets background color of accordion-item when disabled. */
   "--accordion-item-disabled-bg-color"?: string;
   /** Sets border color of accordion-item when disabled. */
   "--accordion-item-disabled-border-color"?: string;
+  /** Sets foreground color of accordion-item when disabled. */
+  "--accordion-item-disabled-fg-color"?: string;
   /** Sets background color of accordion-item when hovered. */
   "--accordion-item-hover-bg-color"?: string;
   /** Sets border color of accordion-item when hovered. */
@@ -16070,6 +14677,8 @@ export type CustomCssProperties = {
   "--accordion-item-hover-fg-color"?: string;
   /** Sets background color of accordion-item when focused. */
   "--accordion-item-focus-bg-color"?: string;
+  /** the border color of accordion-item when focused. */
+  "--accordion-item-focus-border-color"?: string;
   /** Sets foreground color of accordion-item when focused. */
   "--accordion-item-focus-fg-color"?: string;
   /** Sets background color of accordion-item when active. */
@@ -16098,6 +14707,8 @@ export type CustomCssProperties = {
   "--accordion-item-animation-timing-function"?: string;
   /** The transition for the icon when the state changes. */
   "--accordion-item-icon-transition"?: string;
+  /** The starting transform for the down icon when the icon position is 'start'. */
+  "--accordion-item-icon-down-start-transform"?: string;
   /** The starting transform for the down icon when the icon position is 'end'. */
   "--accordion-item-icon-down-end-transform"?: string;
   /** Sets the border top color of the accordion. */
@@ -16108,20 +14719,8 @@ export type CustomCssProperties = {
   "--app-frame-navigation-width"?: string;
   /** Background color of the drawer. */
   "--app-frame-drawer-bg-color"?: string;
-  /** Determines the avatar font size. */
+  /** determine the avatar font size. */
   "--avatar-font-size"?: string;
-  /** The color used for the active state indicator. */
-  "--avatar-active-color"?: string;
-  /** The color of the active ring around the avatar. */
-  "--avatar-active-ring-color"?: string;
-  /** The background color of the status indicator. */
-  "--avatar-indicator-background-color"?: string;
-  /** The border width of the status indicator. */
-  "--avatar-indicator-border-width"?: string;
-  /** The border color of the status indicator. */
-  "--avatar-indicator-border-color"?: string;
-  /** The border radius of the status indicator. */
-  "--avatar-indicator-border-radius"?: string;
   /** determine the background color. */
   "--avatar-bg-color"?: string;
   /** determine the avatar size. */
@@ -16130,6 +14729,12 @@ export type CustomCssProperties = {
   "--avatar-border-radius"?: string;
   /** determine the background color of the status indicator. */
   "--avatar-indicator-bg-color"?: string;
+  /** determine the border width of the status indicator. */
+  "--avatar-indicator-border-width"?: string;
+  /** determine the border color of the status indicator. */
+  "--avatar-indicator-border-color"?: string;
+  /** determine the border radius of the status indicator. */
+  "--avatar-indicator-border-radius"?: string;
   /** determine the color of the status indicator. */
   "--avatar-indicator-color"?: string;
   /** determine the size of the status indicator. */
@@ -16152,22 +14757,6 @@ export type CustomCssProperties = {
   "--badge-padding"?: string;
   /** used to size the badge in relation to the font. */
   "--badge-size"?: string;
-  /** The font size of the breadcrumb item. */
-  "--breadcrumb-item-font-size"?: string;
-  /** The font weight of the breadcrumb item. */
-  "--breadcrumb-item-font-weight"?: string;
-  /** The foreground color of the breadcrumb item. */
-  "--breadcrumb-item-fg-color"?: string;
-  /** The background color when hovered. */
-  "--breadcrumb-item-hover-bg-color"?: string;
-  /** The foreground color when hovered. */
-  "--breadcrumb-item-hover-fg-color"?: string;
-  /** The background color when active. */
-  "--breadcrumb-item-active-bg-color"?: string;
-  /** The foreground color when active. */
-  "--breadcrumb-item-active-fg-color"?: string;
-  /** The foreground color when disabled. */
-  "--breadcrumb-item-disabled-fg-color"?: string;
   /** Determines the width of the control. */
   "--breadcrumb-item-control-width"?: string;
   /** Determines margin around start/end slot and separator. */
@@ -16180,10 +14769,20 @@ export type CustomCssProperties = {
   "--breadcrumb-item-bg-color"?: string;
   /** Set the border color of the breadcrumb item. */
   "--breadcrumb-item-border-color"?: string;
+  /** Set the foreground color of the breadcrumb item. */
+  "--breadcrumb-item-fg-color"?: string;
+  /** Set the background color of the breadcrumb item when hover. */
+  "--breadcrumb-item-hover-bg-color"?: string;
   /** Set the border color of the breadcrumb item when hover. */
   "--breadcrumb-item-hover-border-color"?: string;
+  /** Set the foreground color of the breadcrumb item when hover. */
+  "--breadcrumb-item-hover-fg-color"?: string;
+  /** Set the background color of the breadcrumb item when active. */
+  "--breadcrumb-item-active-bg-color"?: string;
   /** Set the border color of the breadcrumb item when active. */
   "--breadcrumb-item-active-border-color"?: string;
+  /** Set the foreground color of the breadcrumb item when active. */
+  "--breadcrumb-item-active-fg-color"?: string;
   /** Set the background color of the breadcrumb item when focus. */
   "--breadcrumb-item-focus-bg-color"?: string;
   /** Set the border color of the breadcrumb item when focus. */
@@ -16194,11 +14793,13 @@ export type CustomCssProperties = {
   "--breadcrumb-item-disabled-bg-color"?: string;
   /** Set the border color of the breadcrumb item when disabled. */
   "--breadcrumb-item-disabled-border-color"?: string;
+  /** Set the foreground color of the breadcrumb item when disabled. */
+  "--breadcrumb-item-disabled-fg-color"?: string;
   /** Sets the gap between items in the overflow container. */
   "--overflow-item-gap"?: string;
   /** Sets the display property of the collapsing container. */
   "--overflow-collapsing-container-display"?: string;
-  /** The color of dividers between buttons in the group. */
+  /** Sets the divider color when the button is in a button group, defaults to --button-fg-color. */
   "--button-group-divider-color"?: string;
   /** Sets the divider height when the button is in a button group, defaults to 100% for horizontal button groups, 1px for vertical groups. */
   "--button-group-divider-height"?: string;
@@ -16270,32 +14871,24 @@ export type CustomCssProperties = {
   "--button-shadow"?: string;
   /** Sets button's text color when toggled. */
   "--button-pressed-fg-color"?: string;
-  /** The background color of the card. */
+  /** Sets the background color for the card. */
   "--card-bg-color"?: string;
-  /** The border radius of the card. */
-  "--card-border-radius"?: string;
-  /** The box shadow of the card. */
-  "--card-box-shadow"?: string;
-  /** The gap between content sections in the card. */
-  "--card-content-gap"?: string;
-  /** The font size of the card heading. */
-  "--card-heading-size"?: string;
-  /** The font weight of the card heading. */
-  "--card-heading-weight"?: string;
-  /** The padding of the card. */
-  "--card-padding"?: string;
-  /** The font size of the card subheading. */
-  "--card-subheading-size"?: string;
   /** Controls the horizontal padding of the card body. */
   "--card-body-padding-x"?: string;
   /** Controls the vertical padding of the card body. */
   "--card-body-padding-y"?: string;
   /** Sets the border color for the card. */
   "--card-border-color"?: string;
+  /** Sets border-radius for the card. */
+  "--card-border-radius"?: string;
   /** Sets the border width for the card. */
   "--card-border-size"?: string;
   /** Sets the border style for the card. */
   "--card-border-style"?: string;
+  /** Sets the style of the shadowing for the card. */
+  "--card-box-shadow"?: string;
+  /** Determines the spacing between the slots. */
+  "--card-content-gap"?: string;
   /** Sets the foreground color (text color) for the card. */
   "--card-fg-color"?: string;
   /** Controls the horizontal padding of the card footer. */
@@ -16308,6 +14901,14 @@ export type CustomCssProperties = {
   "--card-heading-padding-x"?: string;
   /** Controls the vertical padding of the card heading. */
   "--card-heading-padding-y"?: string;
+  /** Controls the font size of the heading. */
+  "--card-heading-size"?: string;
+  /** Controls the font weight of the heading. */
+  "--card-heading-weight"?: string;
+  /** Sets the padding for the card. */
+  "--card-padding"?: string;
+  /** Controls the font size of the subheading. */
+  "--card-subheading-size"?: string;
   /** Controls the font weight of the subheading. */
   "--card-subheading-weight"?: string;
   /** The border radius of the carousel item. */
@@ -16350,56 +14951,54 @@ export type CustomCssProperties = {
   "--chevron-padding-x"?: string;
   /** The vertical padding of the chevron buttons. */
   "--chevron-padding-y"?: string;
-  /** The background color when checked and active. */
+  /** Background color when checked and active. */
   "--checkbox-active-bg-color-checked"?: string;
-  /** The border color when checked and active. */
-  "--checkbox-active-border-color-checked"?: string;
-  /** The border color when unchecked and active. */
-  "--checkbox-active-border-color-unchecked"?: string;
-  /** The foreground color when active. */
-  "--checkbox-active-fg-color"?: string;
-  /** The background color of the checkbox. */
-  "--checkbox-bg-color"?: string;
-  /** The background color when checked. */
-  "--checkbox-bg-color-checked"?: string;
-  /** The border color when checked. */
-  "--checkbox-border-color-checked"?: string;
-  /** The border radius of the checkbox. */
-  "--checkbox-border-radius"?: string;
-  /** The border color when disabled. */
-  "--checkbox-disabled-border-color"?: string;
-  /** The foreground color when disabled. */
-  "--checkbox-disabled-fg-color"?: string;
-  /** The foreground color of the checkbox. */
-  "--checkbox-fg-color"?: string;
-  /** The foreground color when checked. */
-  "--checkbox-fg-color-checked"?: string;
-  /** The background color when checked and hovered. */
-  "--checkbox-hover-bg-color-checked"?: string;
-  /** The border color when checked and hovered. */
-  "--checkbox-hover-border-color-checked"?: string;
-  /** The border color when unchecked and hovered. */
-  "--checkbox-hover-border-color-unchecked"?: string;
-  /** The foreground color when hovered. */
-  "--checkbox-hover-fg-color"?: string;
-  /** The size of the checkbox icon. */
-  "--checkbox-icon-size"?: string;
-  /** The size of the checkbox control. */
-  "--checkbox-size"?: string;
   /** Background color when unchecked and active. */
   "--checkbox-active-bg-color-unchecked"?: string;
   /** Border color of checkbox when active. */
   "--checkbox-active-border-color"?: string;
+  /** Border color of checkbox when checked and active. */
+  "--checkbox-active-border-color-checked"?: string;
+  /** Border color of checkbox when unchecked and active. */
+  "--checkbox-active-border-color-unchecked"?: string;
+  /** Font color of checkbox when active. */
+  "--checkbox-active-fg-color"?: string;
+  /** The background color of the checkbox when checked. */
+  "--checkbox-bg-color-checked"?: string;
   /** The background color of the checkbox when unchecked. */
   "--checkbox-bg-color-unchecked"?: string;
+  /** Border color of checkbox when checked. */
+  "--checkbox-border-color-checked"?: string;
+  /** The border radius of the checkbox. */
+  "--checkbox-border-radius"?: string;
   /** Background color of checkbox when checked and disabled. */
   "--checkbox-disabled-bg-color-checked"?: string;
   /** Background color of checkbox when unchecked and disabled. */
   "--checkbox-disabled-bg-color-unchecked"?: string;
+  /** Border color of checkbox when disabled. */
+  "--checkbox-disabled-border-color"?: string;
+  /** Font color of checkbox when disabled. */
+  "--checkbox-disabled-fg-color"?: string;
+  /** Font color of checkbox. */
+  "--checkbox-fg-color"?: string;
+  /** Font color of checkbox when checked. */
+  "--checkbox-fg-color-checked"?: string;
+  /** Background color when checked and hovered over. */
+  "--checkbox-hover-bg-color-checked"?: string;
   /** Background color when unchecked and hovered over. */
   "--checkbox-hover-bg-color-unchecked"?: string;
   /** Border color of checkbox while being hovered over. */
   "--checkbox-hover-border-color"?: string;
+  /** Border color of checkbox when checked and hovered over. */
+  "--checkbox-hover-border-color-checked"?: string;
+  /** Border color of checkbox when unchecked and hovered over. */
+  "--checkbox-hover-border-color-unchecked"?: string;
+  /** Font color of checkbox when being hovered over. */
+  "--checkbox-hover-fg-color"?: string;
+  /** The size of the checkbox's icon. */
+  "--checkbox-icon-size"?: string;
+  /** The size of the checkbox. */
+  "--checkbox-size"?: string;
   /** Determines the border of the control. */
   "--default-border"?: string;
   /** Determines the background color for the control. */
@@ -16460,88 +15059,56 @@ export type CustomCssProperties = {
   "--form-control-range-track-margin-top"?: string;
   /** Determines track size when the input type is range. */
   "--form-control-range-track-size"?: string;
-  /** Height of the option (default: 32px) */
-  "--combobox-option-height"?: string;
-  /** Background color on hover */
-  "--combobox-option-hover-bg"?: string;
-  /** Maximum height of the dropdown listbox (default: 300px) */
-  "--combobox-listbox-max-height"?: string;
-  /** Background color of the listbox */
-  "--combobox-listbox-bg-color"?: string;
-  /** Border color of the listbox */
-  "--combobox-listbox-border-color"?: string;
-  /** Padding of each option */
-  "--combobox-option-padding"?: string;
-  /** Background color of selected option */
-  "--combobox-option-selected-bg"?: string;
-  /** Background color of highlighted option (keyboard navigation) */
-  "--combobox-option-highlighted-bg"?: string;
-  /** Text color of options */
-  "--combobox-option-fg-color"?: string;
-  /** Text color of selected options */
-  "--combobox-option-selected-fg-color"?: string;
-  /** The backdrop overlay color. */
-  "--dialog-backdrop-color"?: string;
-  /** The background color of the dialog. */
-  "--dialog-bg-color"?: string;
-  /** The border color of the dialog. */
-  "--dialog-border-color"?: string;
-  /** The border radius of the dialog. */
-  "--dialog-border-radius"?: string;
-  /** The close button background color when active. */
-  "--dialog-close-button-active-bg-color"?: string;
-  /** The close button foreground color when active. */
-  "--dialog-close-button-active-fg-color"?: string;
-  /** The close button background color. */
-  "--dialog-close-button-bg-color"?: string;
-  /** The close button border color. */
-  "--dialog-close-button-border-color"?: string;
-  /** The close button border radius. */
-  "--dialog-close-button-border-radius"?: string;
-  /** The close button foreground color. */
-  "--dialog-close-button-fg-color"?: string;
-  /** The close button background color when focused. */
-  "--dialog-close-button-focus-bg-color"?: string;
-  /** The close button foreground color when focused. */
-  "--dialog-close-button-focus-fg-color"?: string;
-  /** The close button background color when hovered. */
-  "--dialog-close-button-hover-bg-color"?: string;
-  /** The close button foreground color when hovered. */
-  "--dialog-close-button-hover-fg-color"?: string;
-  /** The foreground color of the dialog. */
-  "--dialog-fg-color"?: string;
-  /** The maximum width of the dialog. */
-  "--dialog-max-width"?: string;
-  /** The horizontal padding of the dialog. */
-  "--dialog-padding-x"?: string;
-  /** The vertical padding of the dialog. */
-  "--dialog-padding-y"?: string;
-  /** The box shadow of the dialog. */
-  "--dialog-shadow"?: string;
-  /** The current size of the dialog. */
-  "--dialog-size"?: string;
-  /** The size of the dialog when the `size` is full. */
-  "--dialog-size-full"?: string;
-  /** The size of the dialog when the `size` is large. */
-  "--dialog-size-large"?: string;
-  /** The size of the dialog when the `size` is medium. */
-  "--dialog-size-medium"?: string;
   /** The size of the dialog when the `size` is small. */
   "--dialog-size-small"?: string;
-  /** The transition applied to the dialog. */
-  "--dialog-transition"?: string;
+  /** The size of the dialog when the `size` is medium. */
+  "--dialog-size-medium"?: string;
+  /** The size of the dialog when the `size` is large. */
+  "--dialog-size-large"?: string;
+  /** The size of the dialog when the `size` is full. */
+  "--dialog-size-full"?: string;
+  /** determines dialog's backdrop background. */
+  "--dialog-backdrop-color"?: string;
+  /** determines dialog's background color. */
+  "--dialog-bg-color"?: string;
+  /** border color of the dialog element. */
+  "--dialog-border-color"?: string;
+  /** determines dialog's radius. */
+  "--dialog-border-radius"?: string;
   /** border width of the dialog element. */
   "--dialog-border-width"?: string;
+  /** determines close button active background color. */
+  "--dialog-close-button-active-bg-color"?: string;
   /** determines close button active border color. */
   "--dialog-close-button-active-border-color"?: string;
+  /** determines close button active foreground color. */
+  "--dialog-close-button-active-fg-color"?: string;
+  /** determines close button background color. */
+  "--dialog-close-button-bg-color"?: string;
+  /** determines close button border color. */
+  "--dialog-close-button-border-color"?: string;
+  /** determines close button's border radius. */
+  "--dialog-close-button-border-radius"?: string;
   /** determines close button border width. */
   "--dialog-close-button-border-width"?: string;
+  /** determines close button foreground color. */
+  "--dialog-close-button-fg-color"?: string;
+  /** determines close button focus background color. */
+  "--dialog-close-button-focus-bg-color"?: string;
   /** determines close button focus border color. */
   "--dialog-close-button-focus-border-color"?: string;
+  /** determines close button focus foreground color. */
+  "--dialog-close-button-focus-fg-color"?: string;
+  /** determines close button hover background color. */
+  "--dialog-close-button-hover-bg-color"?: string;
   /** determines close button hover border color. */
   "--dialog-close-button-hover-border-color"?: string;
+  /** determines close button hover foreground color. */
+  "--dialog-close-button-hover-fg-color"?: string;
   /** determines close X button padding. */
   "--dialog-close-button-padding"?: string;
+  /** determines dialog's foreground color. */
+  "--dialog-fg-color"?: string;
   /** determines gap between buttons in the footer slot. */
   "--dialog-footer-button-gap"?: string;
   /** determines gap between dialog header items. */
@@ -16550,8 +15117,20 @@ export type CustomCssProperties = {
   "--dialog-margin-top"?: string;
   /** determines dialog's max height. */
   "--dialog-max-height"?: string;
+  /** determines dialog's max width. */
+  "--dialog-max-width"?: string;
+  /** determines dialog's inline padding. */
+  "--dialog-padding-x"?: string;
+  /** determines dialog's block padding. */
+  "--dialog-padding-y"?: string;
+  /** determines dialog's shadow. */
+  "--dialog-shadow"?: string;
+  /** determines dialog's size. */
+  "--dialog-size"?: string;
   /** determines gap between buttons in the actions slot. */
   "--dialog-toolbar-button-gap"?: string;
+  /** determines dialog's transform. */
+  "--dialog-transition"?: string;
   /** determines dialog's transform when position is set. */
   "--dialog-position-transition"?: string;
   /** controls the space between the trigger and the expandable content. */
@@ -16572,18 +15151,14 @@ export type CustomCssProperties = {
   "--disclosure-open-transition"?: string;
   /** Transition for the content when closing, */
   "--disclosure-close-transition"?: string;
-  /** The border style of the divider (overrides --divider-border). */
-  "--fui-divider-border"?: string;
-  /** The border style of the divider. */
+  /** The border of the divider line. */
   "--divider-border"?: string;
-  /** The padding of the divider. */
-  "--divider-padding"?: string;
-  /** The gap between the divider line and text content. */
-  "--divider-text-gap"?: string;
-  /** The offset of the text content from center. */
-  "--divider-text-offset"?: string;
   /** The padding of the divider in the direction of the inset. */
   "--divider-inset"?: string;
+  /** The gap between the divider and the text. */
+  "--divider-text-gap"?: string;
+  /** The amount of space to offset the text in the divider when it is aligned. */
+  "--divider-text-offset"?: string;
   /** The minimum height of the divider when it is vertical. */
   "--divider-vertical-min-height"?: string;
   /** The flex direction of the dialog header. */
@@ -16606,7 +15181,7 @@ export type CustomCssProperties = {
   "--drawer-body-line-height"?: string;
   /** The font size of the drawer header. */
   "--drawer-header-font-size"?: string;
-  /** The font weight of the drawer header. */
+  /** -The font weight of the drawer header. */
   "--drawer-header-font-weight"?: string;
   /** The line height of the drawer header. */
   "--drawer-header-line-height"?: string;
@@ -16636,10 +15211,8 @@ export type CustomCssProperties = {
   "--header-search-min-width"?: string;
   /** The width of the action button */
   "--header-action-width"?: string;
-  /** The width of the border bottom when the input is focused. */
+  /** The width of the border bottom when the input is focused */
   "--input-focus-border-bottom-width"?: string;
-  /** The border radius of the bottom corners of the input. */
-  "--input-border-bottom-radius"?: string;
   /** The background color of the progress track and thumb when the input is active and the input type is `range`. */
   "--input-range-active-bg-color"?: string;
   /** The foreground color of the progress track and thumb when the input is active and the input type is `range`. */
@@ -16658,53 +15231,29 @@ export type CustomCssProperties = {
   "--input-range-thumb-color"?: string;
   /** The color of the slider's track. */
   "--input-range-track-color"?: string;
-  /** The horizontal padding of the menu group heading. */
+  /** The x padding for the menu group header. */
   "--menu-group-heading-padding-x"?: string;
-  /** The vertical padding of the menu group heading. */
+  /** The y padding for the menu group header. */
   "--menu-group-heading-padding-y"?: string;
-  /** The font size of the menu group heading. */
-  "--menu-group-heading-size"?: string;
-  /** The font weight of the menu group heading. */
+  /** The font weight for the menu group header. */
   "--menu-group-heading-weight"?: string;
-  /** The line height of the menu group heading. */
+  /** The font size for the menu group header. */
+  "--menu-group-heading-size"?: string;
+  /** The line height for the menu group header. */
   "--menu-group-heading-line-height"?: string;
-  /** The margin of the menu group heading. */
+  /** The margin for the menu group header. */
   "--menu-group-heading-margin"?: string;
-  /** The horizontal padding of the menu group base. */
-  "--menu-group-base-padding-x"?: string;
-  /** The vertical padding of the menu group base. */
-  "--menu-group-base-padding-y"?: string;
   /** Inline padding inside submenu items. */
   "--menu-sub-item-padding-x"?: string;
   /** Block padding inside submenu items. */
   "--menu-sub-item-padding-y"?: string;
   /** Background color for submenu items on hover. */
   "--menu-sub-item-hover-bg-color"?: string;
-  /** The background color when active. */
-  "--menu-item-active-bg-color"?: string;
-  /** The foreground color when active. */
-  "--menu-item-active-fg-color"?: string;
-  /** The background color of the menu item. */
-  "--menu-item-bg-color"?: string;
-  /** The border radius of the menu item. */
+  /** Determines the border radius of the menu item. */
   "--menu-item-border-radius"?: string;
-  /** The background color when disabled. */
-  "--menu-item-disabled-bg-color"?: string;
-  /** The foreground color when disabled. */
-  "--menu-item-disabled-fg-color"?: string;
-  /** The foreground color of the menu item. */
-  "--menu-item-fg-color"?: string;
-  /** The outline color when focused. */
-  "--menu-item-focus-outline-color"?: string;
-  /** The outline offset when focused. */
-  "--menu-item-focus-outline-offset"?: string;
-  /** The background color when hovered. */
-  "--menu-item-hover-bg-color"?: string;
-  /** The foreground color when hovered. */
-  "--menu-item-hover-fg-color"?: string;
-  /** The horizontal padding of the menu item. */
+  /** Determines list item's inline padding. */
   "--menu-item-padding-x"?: string;
-  /** The vertical padding of the menu item. */
+  /** Determines list item's block padding. */
   "--menu-item-padding-y"?: string;
   /** Determines the size of the submenu icon. */
   "--menu-item-submenu-item-icon-size"?: string;
@@ -16726,14 +15275,34 @@ export type CustomCssProperties = {
   "--menu-item-radio-active"?: string;
   /** Determines the border color of the radio indicator when active. */
   "--menu-item-radio-active-border-color"?: string;
+  /** Determines the background color. */
+  "--menu-item-bg-color"?: string;
   /** -Determines the border color. */
   "--menu-item-border-color"?: string;
+  /** Determines the foreground color. */
+  "--menu-item-fg-color"?: string;
+  /** Determines the background color when hovered. */
+  "--menu-item-hover-bg-color"?: string;
   /** Determines the border color when hovered. */
   "--menu-item-hover-border-color"?: string;
+  /** Determines the foreground color when hovered. */
+  "--menu-item-hover-fg-color"?: string;
+  /** Determines the background color when active. */
+  "--menu-item-active-bg-color"?: string;
   /** Determines the border color when active. */
   "--menu-item-active-border-color"?: string;
+  /** Determines the foreground color when active. */
+  "--menu-item-active-fg-color"?: string;
+  /** Determines the background color when disabled. */
+  "--menu-item-disabled-bg-color"?: string;
   /** Determines the border color when disabled. */
   "--menu-item-disabled-border-color"?: string;
+  /** Determines the foreground color when disabled. */
+  "--menu-item-disabled-fg-color"?: string;
+  /** Determines the outline color when focused. */
+  "--menu-item-focus-outline-color"?: string;
+  /** Determines the outline offset when focused. */
+  "--menu-item-focus-outline-offset"?: string;
   /** Determines the size of the checkbox icon. */
   "--menu-item-checkbox-icon-size"?: string;
   /** Determines the size of the input (checkbox or radio). */
@@ -16742,22 +15311,22 @@ export type CustomCssProperties = {
   "--menu-item-input-hover-bg-color"?: string;
   /** The background color of the menu. */
   "--menu-bg-color"?: string;
+  /** The border color of the menu. */
+  "--menu-border-color"?: string;
   /** The border radius of the menu. */
   "--menu-border-radius"?: string;
   /** The border style of the menu. */
   "--menu-border-style"?: string;
-  /** The minimum width of the menu. */
-  "--menu-min-width"?: string;
-  /** The maximum width of the menu. */
-  "--menu-max-width"?: string;
-  /** The padding inside the menu popup. */
-  "--menu-popup-padding"?: string;
-  /** The box shadow of the menu. */
-  "--menu-shadow"?: string;
-  /** The border color of the menu. */
-  "--menu-border-color"?: string;
   /** The border width of the menu. */
   "--menu-border-width"?: string;
+  /** The maximum width of the menu. */
+  "--menu-max-width"?: string;
+  /** The minimum width of the menu. */
+  "--menu-min-width"?: string;
+  /** The padding to apply to the menu popup. */
+  "--menu-popup-padding"?: string;
+  /** The shadow of the menu. */
+  "--menu-shadow"?: string;
   /** The transition of the menu. */
   "--menu-transition"?: string;
   /** The width of the menu. */
@@ -16772,10 +15341,6 @@ export type CustomCssProperties = {
   "--message-bar-border"?: string;
   /** The background color of the message bar button. */
   "--message-bar-button-bg-color"?: string;
-  /** The background color of the message bar button on hover. */
-  "--message-bar-button-hover-bg-color"?: string;
-  /** The background color of the message bar button when active. */
-  "--message-bar-button-active-bg-color"?: string;
   /** The border of the message bar button. */
   "--message-bar-button-border"?: string;
   /** The font size of the message bar button. */
@@ -16903,7 +15468,7 @@ export type CustomCssProperties = {
   /** Transition for hiding the pop-over. */
   "--pop-over-hide-transition"?: string;
   /** Transition for showing the pop-over. */
-  "--pop-over-show-transition"?: string;
+  "--pop-over-show-transition:"?: string;
   /** Width of pop-over. */
   "--pop-over-width"?: string;
   /** The color of the arrow. */
@@ -16924,82 +15489,66 @@ export type CustomCssProperties = {
   "--popup-z-index"?: string;
   /** The animation for the indeterminate state. */
   "--progress-bar-animation"?: string;
-  /** The border radius of the progress bar. */
+  /** The border radius of the track. */
   "--progress-bar-border-radius"?: string;
-  /** The height of the progress bar. */
+  /** The progress bar's track's height. */
   "--progress-bar-height"?: string;
-  /** The color of the validation icon. */
+  /** The color of the icon in the default slot. */
   "--progress-bar-icon-color"?: string;
-  /** The color of the progress indicator. */
+  /** The background color of the indicator. */
   "--progress-bar-indicator-color"?: string;
-  /** The color of the progress track. */
+  /** The track color. */
   "--progress-bar-track-color"?: string;
   /** The transition for the indicator. */
   "--progress-bar-transition"?: string;
-  /** The bottom margin of the push pane body. */
-  "--push-pane-body-margin-bottom"?: string;
-  /** The inline margin of the push pane body. */
-  "--push-pane-body-margin-inline"?: string;
-  /** The top margin of the push pane body. */
-  "--push-pane-body-margin-top"?: string;
-  /** The horizontal padding of the push pane body. */
-  "--push-pane-body-padding-x"?: string;
-  /** The vertical padding of the push pane body. */
-  "--push-pane-body-padding-y"?: string;
-  /** The close button background color when active. */
-  "--push-pane-close-button-active-bg-color"?: string;
-  /** The close button foreground color when active. */
-  "--push-pane-close-button-active-fg-color"?: string;
-  /** The close button background color. */
-  "--push-pane-close-button-bg-color"?: string;
-  /** The close button border color. */
-  "--push-pane-close-button-border-color"?: string;
-  /** The close button foreground color. */
-  "--push-pane-close-button-fg-color"?: string;
-  /** The close button background color when focused. */
-  "--push-pane-close-button-focus-bg-color"?: string;
-  /** The close button foreground color when focused. */
-  "--push-pane-close-button-focus-fg-color"?: string;
-  /** The close button background color when hovered. */
-  "--push-pane-close-button-hover-bg-color"?: string;
-  /** The close button foreground color when hovered. */
-  "--push-pane-close-button-hover-fg-color"?: string;
-  /** The top margin of the push pane content. */
-  "--push-pane-content-margin-top"?: string;
-  /** The foreground color of the push pane. */
-  "--push-pane-fg-color"?: string;
-  /** The gap between footer buttons. */
-  "--push-pane-footer-button-gap"?: string;
-  /** The current size of the push pane. */
-  "--push-pane-size"?: string;
-  /** The push pane size when `size` is full. */
-  "--push-pane-size-full"?: string;
-  /** The push pane size when `size` is large. */
-  "--push-pane-size-large"?: string;
-  /** The push pane size when `size` is medium. */
-  "--push-pane-size-medium"?: string;
-  /** The push pane size when `size` is small. */
-  "--push-pane-size-small"?: string;
-  /** The gap between toolbar buttons. */
-  "--push-pane-toolbar-button-gap"?: string;
-  /** The transition applied to the push pane. */
-  "--push-pane-transition"?: string;
   /** The background color of the push pane. */
   "--push-pane-bg-color"?: string;
+  /** sets margin top for pane body. */
+  "--push-pane-body-margin-top"?: string;
+  /** sets margin bottom for pane body. */
+  "--push-pane-body-margin-bottom"?: string;
+  /** sets margin inline for pane body. */
+  "--push-pane-body-margin-inline"?: string;
+  /** sets block padding for pane body. */
+  "--push-pane-body-padding-x"?: string;
+  /** sets inline padding for pane body. */
+  "--push-pane-body-padding-y"?: string;
+  /** sets close button active background color. */
+  "--push-pane-close-button-active-bg-color"?: string;
   /** sets close button active border color. */
   "--push-pane-close-button-active-border-color"?: string;
+  /**  sets close button active foreground (text) color. */
+  "--push-pane-close-button-active-fg-color"?: string;
+  /** sets close button background color. */
+  "--push-pane-close-button-bg-color"?: string;
+  /** sets close button border color. */
+  "--push-pane-close-button-border-color"?: string;
   /** sets close button border radius. */
   "--push-pane-close-button-border-radius"?: string;
   /** sets close button border width. */
   "--push-pane-close-button-border-width"?: string;
+  /** sets close button foreground (text) color. */
+  "--push-pane-close-button-fg-color"?: string;
+  /** sets close button focus background color. */
+  "--push-pane-close-button-focus-bg-color"?: string;
+  /** sets close button focus foreground (text) color. */
+  "--push-pane-close-button-focus-fg-color"?: string;
   /** sets close button focus border color. */
   "--push-pane-close-button-focus-border-color"?: string;
+  /** sets close button hover background color. */
+  "--push-pane-close-button-hover-bg-color"?: string;
   /** sets close button hover border color. */
   "--push-pane-close-button-hover-border-color"?: string;
+  /**  sets close button hover foreground (text) color. */
+  "--push-pane-close-button-hover-fg-color"?: string;
   /** sets close button padding. */
   "--push-pane-close-button-padding"?: string;
   /** sets the color of the divider. */
   "--push-pane-divider-color"?: string;
+  /** The foreground color of the push pane. */
+  "--push-pane-fg-color"?: string;
+  /** The gap between buttons in the footer. */
+  "--push-pane-footer-button-gap"?: string;
   /** sets block padding for pane footer. */
   "--push-pane-footer-padding-x"?: string;
   /** sets inline padding for pane footer. */
@@ -17012,48 +15561,50 @@ export type CustomCssProperties = {
   "--push-pane-padding-x"?: string;
   /** sets inline padding for pane component. */
   "--push-pane-padding-y"?: string;
-  /** The gap between radio buttons in the group. */
+  /** sets the width of the pane. */
+  "--push-pane-size"?: string;
+  /** The gap between buttons in the toolbar. */
+  "--push-pane-toolbar-button-gap"?: string;
+  /** sets transition for pane. */
+  "--push-pane-transition"?: string;
+  /** The gap between radio buttons. */
   "--radio-group-radio-gap"?: string;
-  /** The border color when checked and active. */
+  /** The background color of the radio control when active. */
+  "--radio-active-bg-color"?: string;
+  /** The border color of the checked radio control when active. */
   "--radio-active-border-color-checked"?: string;
-  /** The border color when unchecked and active. */
+  /** The border color of the unchecked radio control when active. */
   "--radio-active-border-color-unchecked"?: string;
-  /** The background color of the radio indicator. */
+  /** The color of the icon inside radio control when the radio is checked. */
   "--radio-bg-color"?: string;
   /** The border color of the radio control. */
   "--radio-border-color"?: string;
-  /** The border color when checked. */
+  /** The border color of the radio control when the radio is checked. */
   "--radio-checked-border-color"?: string;
-  /** The size of the radio control. */
+  /** The size of the radio button. */
   "--radio-control-size"?: string;
-  /** The background color when disabled. */
+  /** The background color of the radio control when disabled. */
   "--radio-disabled-bg-color"?: string;
-  /** The border color when disabled. */
+  /** The border color of the radio control when disabled. */
   "--radio-disabled-border-color"?: string;
-  /** The background color when hovered. */
+  /** The background color of the radio control when hovered. */
   "--radio-hover-bg-color"?: string;
-  /** The border color when checked and hovered. */
+  /** The border color of the checked radio control when hovered. */
   "--radio-hover-border-color-checked"?: string;
-  /** The border color when unchecked and hovered. */
+  /** The border color of the unchecked radio control when hovered. */
   "--radio-hover-border-color-unchecked"?: string;
-  /** The size of the radio indicator dot. */
+  /** The size of the checked indicator inside radio control. */
   "--radio-indicator-size"?: string;
-  /** The label foreground color when active. */
+  /** The color of the radio label when active. */
   "--radio-label-active-fg-color"?: string;
-  /** The label foreground color when checked. */
+  /** The color of the radio label when the radio is checked. */
   "--radio-label-checked-fg-color"?: string;
-  /** The label foreground color when checked and hovered. */
+  /** The color of the radio label when the radio is checked and hovered. */
   "--radio-label-checked-hover-fg-color"?: string;
-  /** The label color when disabled. */
+  /** The color of the radio label when disabled. */
   "--radio-label-disabled-color"?: string;
-  /** The label foreground color when unchecked and hovered. */
+  /** The color of the radio label when the radio is unchecked and hovered. */
   "--radio-label-unchecked-hover-fg-color"?: string;
-  /** The background color of the radio control when active. */
-  "--radio-active-bg-color"?: string;
-  /** The minimum height of the text area. */
-  "--text-area-min-height"?: string;
-  /** The maximum height of the text area. */
-  "--text-area-max-height"?: string;
   /** The line-height of the textarea control input. */
   "--textarea-control-input-line-height"?: string;
   /** The min-height of the textarea control input. */
@@ -17074,18 +15625,18 @@ export type CustomCssProperties = {
   "--side-nav-fg-color"?: string;
   /** The padding of the side nav component. */
   "--side-nav-padding"?: string;
-  /** The background color of the skeleton. */
-  "--skeleton-bg-color"?: string;
-  /** The color of the skeleton sheen effect. */
-  "--skeleton-sheen-color"?: string;
   /** the animation for the skeleton. */
   "--skeleton-animation"?: string;
+  /** the background color for the skeleton. */
+  "--skeleton-bg-color"?: string;
   /** the background image size for pulse or wave animations. */
   "--skeleton-bg-size"?: string;
   /** the border radius for the skeleton. */
   "--skeleton-border-radius"?: string;
   /** minimum height of the skeleton. */
   "--skeleton-min-height"?: string;
+  /** the background color for the skeleton when there is animation. */
+  "--skeleton-sheen-color"?: string;
   /** the width of the skeleton. */
   "--skeleton-width"?: string;
   /** The background color of the skip-to element. */
@@ -17102,92 +15653,88 @@ export type CustomCssProperties = {
   "--slider-thumb-outline"?: string;
   /** Slider height in vertical orientation. */
   "--vertical-slider-height"?: string;
-  /** The gap between the spinner and its label. */
-  "--spinner-gap"?: string;
-  /** The animation for the spinner image. */
-  "--spinner-image-animation"?: string;
-  /** The animation for the spinner indicator. */
-  "--spinner-indicator-animation"?: string;
-  /** The color of the spinner indicator. */
-  "--spinner-indicator-color"?: string;
-  /** The color of the spinner label. */
-  "--spinner-label-color"?: string;
-  /** The font size of the spinner label. */
-  "--spinner-label-font-size"?: string;
-  /** The font weight of the spinner label. */
-  "--spinner-label-font-weight"?: string;
-  /** The size of the spinner ring. */
-  "--spinner-ring-size"?: string;
   /** The stroke dash array of the spinner. */
   "--spinner-stroke-dasharray"?: string;
   /** The stroke dash offset of the spinner. */
   "--spinner-stroke-dashoffset"?: string;
-  /** The color of the spinner track. */
-  "--spinner-track-color"?: string;
-  /** The width of the spinner track. */
-  "--spinner-track-width"?: string;
+  /** Gap between the ring and the label. */
+  "--spinner-gap"?: string;
+  /** Animation for the spinner ring. */
+  "--spinner-image-animation"?: string;
+  /** Animation for the spinner indicator. */
+  "--spinner-indicator-animation"?: string;
+  /** Color of the shaded in track. */
+  "--spinner-indicator-color"?: string;
+  /** Font color of the label text. */
+  "--spinner-label-color"?: string;
+  /**  Font size of the label text. */
+  "--spinner-label-font-size"?: string;
+  /** Font weight of the label text. */
+  "--spinner-label-font-weight"?: string;
   /** Line height of the label text. */
   "--spinner-label-line-height"?: string;
-  /** The control border color when active. */
+  /** Spinner ring's width and height. */
+  "--spinner-ring-size"?: string;
+  /** Color of the unshaded track. */
+  "--spinner-track-color"?: string;
+  /** Width of the progress ring indicator. */
+  "--spinner-track-width"?: string;
+  /** The background color of the switch control when active. */
+  "--switch-control-active-bg-color"?: string;
+  /** The border color of the switch control when active. */
   "--switch-control-active-border-color"?: string;
   /** The background color of the switch control. */
   "--switch-control-bg-color"?: string;
   /** The border color of the switch control. */
   "--switch-control-border-color"?: string;
-  /** The control background color when checked and active. */
+  /** The background color of the switch control when checked and active. */
   "--switch-control-checked-active-bg-color"?: string;
-  /** The control background color when checked. */
+  /** The border color of the switch control when checked and active. */
+  "--switch-control-checked-active-border-color"?: string;
+  /** The background color of the switch control when checked. */
   "--switch-control-checked-bg-color"?: string;
-  /** The control border color when checked. */
+  /** The border color of the switch control when checked. */
   "--switch-control-checked-border-color"?: string;
-  /** The control background color when checked and hovered. */
+  /** The background color of the switch control when checked and hovered. */
   "--switch-control-checked-hover-bg-color"?: string;
-  /** The control border color when checked and hovered. */
+  /** The border color of the switch control when checked and hovered. */
   "--switch-control-checked-hover-border-color"?: string;
-  /** The control border color when hovered. */
+  /** The background color of the switch control when hovered. */
+  "--switch-control-hover-bg-color"?: string;
+  /** The border color of the switch control when hovered. */
   "--switch-control-hover-border-color"?: string;
-  /** The transition applied to the switch control. */
+  /** The transition effect of the switch control. */
   "--switch-control-transition"?: string;
+  /** The outline style of the switch wrapper when the switch is focused. */
+  "--switch-focused-outline"?: string;
   /** The height of the switch. */
   "--switch-height"?: string;
-  /** The thumb background color when active. */
+  /** The background color of the switch thumb when active. */
   "--switch-thumb-active-bg-color"?: string;
   /** The background color of the switch thumb. */
   "--switch-thumb-bg-color"?: string;
-  /** The thumb background color when checked and active. */
+  /** The background color of the switch thumb when checked and active. */
   "--switch-thumb-checked-active-bg-color"?: string;
-  /** The thumb background color when checked. */
+  /** The background color of the switch thumb when checked. */
   "--switch-thumb-checked-bg-color"?: string;
-  /** The thumb background color when checked and hovered. */
+  /** The background color of the switch thumb when checked and hovered. */
   "--switch-thumb-checked-hover-bg-color"?: string;
-  /** The thumb background color when hovered. */
+  /** The background color of the switch thumb when hovered. */
   "--switch-thumb-hover-bg-color"?: string;
-  /** The size of the switch thumb. */
+  /** The size of the thumb. */
   "--switch-thumb-size"?: string;
-  /** The transition applied to the switch thumb. */
-  "--switch-thumb-transition"?: string;
-  /** The duration of switch transitions. */
-  "--switch-transition-duration"?: string;
-  /** The timing function for switch transitions. */
-  "--switch-transition-function"?: string;
-  /** The background color of the switch control when active. */
-  "--switch-control-active-bg-color"?: string;
-  /** The border color of the switch control when checked and active. */
-  "--switch-control-checked-active-border-color"?: string;
-  /** The background color of the switch control when hovered. */
-  "--switch-control-hover-bg-color"?: string;
-  /** The outline style of the switch wrapper when the switch is focused. */
-  "--switch-focused-outline"?: string;
   /** The shift of the thumb along the x-axis. */
   "--switch-thumb-transform"?: string;
+  /** The transition effect of the switch thumb. */
+  "--switch-thumb-transition"?: string;
   /** The width of the switch. */
   "--switch-width"?: string;
-  /** The transition applied to the tab panel. */
-  "--tab-panel-transition"?: string;
   /** The component's inline padding. */
   "--tab-panel-padding-x"?: string;
   /** The component's block padding. */
   "--tab-panel-padding-y"?: string;
+  /** The transition when showing/hiding. */
+  "--tab-panel-transition"?: string;
   /** The border color of the tab panel. */
   "--tab-panel-border-color"?: string;
   /** The border width of the tab panel. */
@@ -17212,18 +15759,12 @@ export type CustomCssProperties = {
   "--tab-hover-indicator-border-radius"?: string;
   /** The thickness of the hover indicator. */
   "--tab-hover-indicator-thickness"?: string;
-  /** The foreground color of the tab. */
-  "--tab-fg-color"?: string;
-  /** The foreground color when the tab is active. */
-  "--tab-active-fg-color"?: string;
-  /** The foreground color when the tab is disabled. */
-  "--tab-disabled-fg-color"?: string;
-  /** The foreground color when the tab is hovered. */
-  "--tab-hover-fg-color"?: string;
   /** The background color of the tab when active. */
   "--tab-active-bg-color"?: string;
   /** The border color of the tab when active. */
   "--tab-active-border-color"?: string;
+  /** The foreground color of the tab when active. */
+  "--tab-active-fg-color"?: string;
   /** The font weight of the tab when active. */
   "--tab-active-font-weight"?: string;
   /** The background color of the tab. */
@@ -17240,8 +15781,12 @@ export type CustomCssProperties = {
   "--tab-disabled-bg-color"?: string;
   /** The border color of the tab when disabled. */
   "--tab-disabled-border-color"?: string;
+  /** The foreground color of the tab when disabled. */
+  "--tab-disabled-fg-color"?: string;
   /** The opacity of the tab when disabled. */
   "--tab-disabled-opacity"?: string;
+  /** The foreground color of the tab. */
+  "--tab-fg-color"?: string;
   /** The background color of the tab when focused. */
   "--tab-focus-bg-color"?: string;
   /** The border color of the tab when focused. */
@@ -17258,6 +15803,8 @@ export type CustomCssProperties = {
   "--tab-hover-bg-color"?: string;
   /** The border color of the tab when hovered. */
   "--tab-hover-border-color"?: string;
+  /** The foreground color of the tab when hovered. */
+  "--tab-hover-fg-color"?: string;
   /** The gap between an icon and text in the tab. */
   "--tab-icon-gap"?: string;
   /** The size of icons in the tab. */
@@ -17282,7 +15829,7 @@ export type CustomCssProperties = {
   "--tabs-active-indicator-length"?: string;
   /** The height or width of the active indicator depending on the tabs orientation. */
   "--tabs-active-indicator-thickness"?: string;
-  /** The active indicator's CSS transition. */
+  /** The active's indicator css transition. */
   "--tabs-active-indicator-transition"?: string;
   /** The alignment of the tabs ('start', 'center', or 'end'). */
   "--tabs-align"?: string;
@@ -17346,9 +15893,9 @@ export type CustomCssProperties = {
   "--tag-active-border-color"?: string;
   /** determines the foreground color when active. */
   "--tag-active-fg-color"?: string;
-  /** determines the dismiss icon foreground color when hovered. */
+  /** determines the border radius. */
   "--tag-dismiss-fg-hover-color"?: string;
-  /** determines the dismiss icon foreground color when active. */
+  /** determines the border radius. */
   "--tag-dismiss-fg-active-color"?: string;
   /** Width of the teaching popover (default: 320px). */
   "--teaching-popover-width"?: string;
@@ -17381,63 +15928,53 @@ export type CustomCssProperties = {
   /** Transition for showing the pop-over (inherited from pop-over). */
   "--teaching-popover-show-transition"?: string;
   /** background color of the toolbar */
-  "--toolbar-bg-color"?: string;
+  "toolbar-bg-color"?: string;
   /** background color of selected toolbar buttons */
-  "--toolbar-button-pressed-bg-color"?: string;
+  "toolbar-button-pressed-bg-color"?: string;
   /** foreground color of selected toolbar buttons */
-  "--toolbar-button-pressed-fg-color"?: string;
+  "toolbar-button-pressed-fg-color"?: string;
   /** color of toolbar dividers */
-  "--toolbar-divider-color"?: string;
+  "toolbar-divider-color"?: string;
   /** height of toolbar dividers */
-  "--toolbar-divider-height"?: string;
+  "toolbar-divider-height"?: string;
   /** foreground color of the toolbar */
-  "--toolbar-fg-color"?: string;
+  "toolbar-fg-color"?: string;
   /** space between child button groups */
-  "--toolbar-group-gap"?: string;
+  "toolbar-group-gap"?: string;
   /** toolbar horizontal padding */
-  "--toolbar-padding-x"?: string;
+  "toolbar-padding-x"?: string;
   /** toolbar vertical padding */
-  "--toolbar-padding-y"?: string;
+  "toolbar-padding-y"?: string;
   /** for floating toolbars, the enter transition */
-  "--toolbar-transition-in"?: string;
+  "toolbar-transition-in"?: string;
   /** for floating toolbars, the exit transition */
-  "--toolbar-transition-out"?: string;
-  /** The border color of the tooltip arrow. */
+  "toolbar-transition-out"?: string;
+  /** The border color of the tooltip arrow */
   "--tooltip-arrow-border-color"?: string;
-  /** The size of the tooltip arrow. */
+  /** The size of the tooltip arrow */
   "--tooltip-arrow-size"?: string;
-  /** The background color of the tooltip. */
+  /** The background color of the tooltip */
   "--tooltip-bg-color"?: string;
-  /** The border color of the tooltip. */
+  /** The border color of the tooltip */
   "--tooltip-border-color"?: string;
-  /** The border radius of the tooltip. */
+  /** The border radius of the tooltip */
   "--tooltip-border-radius"?: string;
-  /** The drop shadow of the tooltip. */
-  "--tooltip-drop-shadow"?: string;
-  /** The foreground color of the tooltip. */
-  "--tooltip-fg-color"?: string;
-  /** The delay before the tooltip hides. */
-  "--tooltip-hide-delay"?: string;
-  /** The maximum width of the tooltip. */
-  "--tooltip-max-width"?: string;
-  /** The padding of the tooltip. */
-  "--tooltip-padding"?: string;
-  /** The horizontal padding of the tooltip. */
-  "--tooltip-padding-x"?: string;
-  /** The vertical padding of the tooltip. */
-  "--tooltip-padding-y"?: string;
-  /** The delay before the tooltip shows. */
-  "--tooltip-show-delay"?: string;
-  /** The transition for showing the tooltip. */
-  "--tooltip-transition-in"?: string;
-  /** The transition for hiding the tooltip. */
-  "--tooltip-transition-out"?: string;
   /** The border style of the tooltip */
   "--tooltip-border-style"?: string;
   /** The border width of the tooltip */
   "--tooltip-border-width"?: string;
   /** The box shadow of the tooltip */
   "--tooltip-box-shadow"?: string;
+  /** The foreground color of the tooltip */
+  "--tooltip-fg-color"?: string;
+  /** The amount of time to wait before hiding the tooltip when hovering. */
+  "--tooltip-hide-delay"?: string;
+  /** The maximum width of the tooltip. */
+  "--tooltip-max-width"?: string;
+  /** The padding of the tooltip */
+  "--tooltip-padding"?: string;
+  /** The amount of time to wait before showing the tooltip when hovering. */
+  "--tooltip-show-delay"?: string;
   /** The transition effect when opening the tooltip */
   "--tooltip-show-transition"?: string;
   /** Minimum height of a tree item row. */
