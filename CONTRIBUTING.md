@@ -36,7 +36,9 @@ or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any addi
 ### Line endings
 
 Git checks out text files with LF line endings, including on Windows with
-`core.autocrlf=true`, to match Prettier. Use Node 20 and pnpm 9, as in CI.
+`core.autocrlf=true`, to match Prettier. Use Node 20 and pnpm 9.15.9, as pinned
+in `package.json` and used by CI. Run `corepack enable` to use the pinned pnpm
+version, or install it with `npm install -g pnpm@9.15.9`.
 
 ## Reporting issues
 

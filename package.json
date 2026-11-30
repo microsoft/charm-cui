@@ -27,6 +27,7 @@
     "./react/*": "./dist/react/*"
   },
   "type": "module",
+  "packageManager": "pnpm@9.15.9",
   "scripts": {
     "analyze": "cem analyze",
     "changeset": "changeset",
