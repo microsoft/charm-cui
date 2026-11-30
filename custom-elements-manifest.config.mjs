@@ -35,7 +35,8 @@ export default {
       stronglyTypedEvents: true,
     }),
     jsxTypesPlugin({
-      componentTypePath: name => `./dist/react/${name}.d.ts`,
+      componentTypePath: (_name, _tag, modulePath) =>
+        `./${modulePath.replace(/^src\//, 'dist/').replace(/\.ts$/, '.d.ts')}`,
       stronglyTypedEvents: true,
     }),
     lazyLoaderPlugin({

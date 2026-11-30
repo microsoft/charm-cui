@@ -1,5 +1,5 @@
-import type { CuiAccordionItem } from "./dist/react/CuiAccordionItem.d.ts";
-import type { CuiAccordion } from "./dist/react/CuiAccordion.d.ts";
+import type { CuiAccordionItem } from "./dist/components/accordion-item/accordion-item.d.ts";
+import type { CuiAccordion } from "./dist/components/accordion/accordion.d.ts";
 import type {
   Action,
   AiChatFeedback,
@@ -9,26 +9,26 @@ import type {
   AiChatResponse,
   AiChatResponseUpdate,
   CuiAiChat,
-} from "./dist/react/CuiAiChat.d.ts";
-import type { CuiAppFrame } from "./dist/react/CuiAppFrame.d.ts";
-import type { CuiAvatar } from "./dist/react/CuiAvatar.d.ts";
-import type { CuiBadge } from "./dist/react/CuiBadge.d.ts";
-import type { CuiBreadcrumbItem } from "./dist/react/CuiBreadcrumbItem.d.ts";
-import type { CuiBreadcrumb } from "./dist/react/CuiBreadcrumb.d.ts";
-import type { CuiButtonGroupOverflow } from "./dist/react/CuiButtonGroupOverflow.d.ts";
-import type { CuiButtonGroup } from "./dist/react/CuiButtonGroup.d.ts";
-import type { CuiButton } from "./dist/react/CuiButton.d.ts";
-import type { CuiCard } from "./dist/react/CuiCard.d.ts";
-import type { CuiCarouselItem } from "./dist/react/CuiCarouselItem.d.ts";
-import type { CuiCarouselNav } from "./dist/react/CuiCarouselNav.d.ts";
-import type { CuiCarousel } from "./dist/react/CuiCarousel.d.ts";
-import type { CuiChainOfThoughtIndicator } from "./dist/react/CuiChainOfThoughtIndicator.d.ts";
-import type { CuiChainOfThoughtItem } from "./dist/react/CuiChainOfThoughtItem.d.ts";
-import type { CuiChainOfThought } from "./dist/react/CuiChainOfThought.d.ts";
-import type { CuiCheckbox } from "./dist/react/CuiCheckbox.d.ts";
-import type { CuiComboboxOptionGroup } from "./dist/react/CuiComboboxOptionGroup.d.ts";
-import type { CuiComboboxOption } from "./dist/react/CuiComboboxOption.d.ts";
-import type { CuiCombobox } from "./dist/react/CuiCombobox.d.ts";
+} from "./dist/components/ai-chat/ai-chat.d.ts";
+import type { CuiAppFrame } from "./dist/components/app-frame/app-frame.d.ts";
+import type { CuiAvatar } from "./dist/components/avatar/avatar.d.ts";
+import type { CuiBadge } from "./dist/components/badge/badge.d.ts";
+import type { CuiBreadcrumbItem } from "./dist/components/breadcrumb-item/breadcrumb-item.d.ts";
+import type { CuiBreadcrumb } from "./dist/components/breadcrumb/breadcrumb.d.ts";
+import type { CuiButtonGroupOverflow } from "./dist/components/button-group-overflow/button-group-overflow.d.ts";
+import type { CuiButtonGroup } from "./dist/components/button-group/button-group.d.ts";
+import type { CuiButton } from "./dist/components/button/button.d.ts";
+import type { CuiCard } from "./dist/components/card/card.d.ts";
+import type { CuiCarouselItem } from "./dist/components/carousel-item/carousel-item.d.ts";
+import type { CuiCarouselNav } from "./dist/components/carousel-nav/carousel-nav.d.ts";
+import type { CuiCarousel } from "./dist/components/carousel/carousel.d.ts";
+import type { CuiChainOfThoughtIndicator } from "./dist/components/chain-of-thought-indicator/chain-of-thought-indicator.d.ts";
+import type { CuiChainOfThoughtItem } from "./dist/components/chain-of-thought-item/chain-of-thought-item.d.ts";
+import type { CuiChainOfThought } from "./dist/components/chain-of-thought/chain-of-thought.d.ts";
+import type { CuiCheckbox } from "./dist/components/checkbox/checkbox.d.ts";
+import type { CuiComboboxOptionGroup } from "./dist/components/combobox-option-group/combobox-option-group.d.ts";
+import type { CuiComboboxOption } from "./dist/components/combobox-option/combobox-option.d.ts";
+import type { CuiCombobox } from "./dist/components/combobox/combobox.d.ts";
 import type {
   BulkSelectOption,
   CellData,
@@ -36,63 +36,69 @@ import type {
   CuiDataGrid,
   Row,
   SortBy,
-} from "./dist/react/CuiDataGrid.d.ts";
+} from "./dist/components/data-grid/data-grid.d.ts";
 import type {
   CuiDialog,
   DialogRequestCloseEvent,
-} from "./dist/react/CuiDialog.d.ts";
-import type { CuiDisclosure } from "./dist/react/CuiDisclosure.d.ts";
-import type { CuiDivider } from "./dist/react/CuiDivider.d.ts";
+} from "./dist/components/dialog/dialog.d.ts";
+import type { CuiDisclosure } from "./dist/components/disclosure/disclosure.d.ts";
+import type { CuiDivider } from "./dist/components/divider/divider.d.ts";
 import type {
   CuiDrawer,
   PushPaneRequestCloseEvent,
-} from "./dist/react/CuiDrawer.d.ts";
-import type { CuiFeedbackButtons } from "./dist/react/CuiFeedbackButtons.d.ts";
-import type { CuiHeader } from "./dist/react/CuiHeader.d.ts";
-import type { CuiIcon, IconErrorEvent } from "./dist/react/CuiIcon.d.ts";
-import type { CuiInput } from "./dist/react/CuiInput.d.ts";
-import type { CuiMenuGroup } from "./dist/react/CuiMenuGroup.d.ts";
-import type { CuiMenuItem } from "./dist/react/CuiMenuItem.d.ts";
-import type { CuiMenu, MenuRequestCloseEvent } from "./dist/react/CuiMenu.d.ts";
-import type { CuiMessageBar } from "./dist/react/CuiMessageBar.d.ts";
-import type { CuiNavHeading } from "./dist/react/CuiNavHeading.d.ts";
-import type { CuiNavItem } from "./dist/react/CuiNavItem.d.ts";
-import type { CuiOverflow } from "./dist/react/CuiOverflow.d.ts";
-import type { CuiPagination } from "./dist/react/CuiPagination.d.ts";
-import type { CuiPersona } from "./dist/react/CuiPersona.d.ts";
-import type { CuiPopOver } from "./dist/react/CuiPopOver.d.ts";
-import type { CuiProgressBar } from "./dist/react/CuiProgressBar.d.ts";
-import type { CuiPushPane } from "./dist/react/CuiPushPane.d.ts";
-import type { CuiRadioGroup } from "./dist/react/CuiRadioGroup.d.ts";
-import type { CuiRadio } from "./dist/react/CuiRadio.d.ts";
-import type { CuiRichTextEditor } from "./dist/react/CuiRichTextEditor.d.ts";
-import type { CuiSearchBox } from "./dist/react/CuiSearchBox.d.ts";
-import type { CuiSelect } from "./dist/react/CuiSelect.d.ts";
-import type { CuiSideNav } from "./dist/react/CuiSideNav.d.ts";
-import type { CuiSkeleton } from "./dist/react/CuiSkeleton.d.ts";
-import type { CuiSkipTo } from "./dist/react/CuiSkipTo.d.ts";
-import type { CuiSlider } from "./dist/react/CuiSlider.d.ts";
-import type { CuiSpinner } from "./dist/react/CuiSpinner.d.ts";
-import type { CuiSwitch } from "./dist/react/CuiSwitch.d.ts";
-import type { CuiTabPanel } from "./dist/react/CuiTabPanel.d.ts";
-import type { CuiTab } from "./dist/react/CuiTab.d.ts";
-import type { CuiTabs, TabsChangeEvent } from "./dist/react/CuiTabs.d.ts";
-import type { CuiTag } from "./dist/react/CuiTag.d.ts";
-import type { CuiTeachingPopover } from "./dist/react/CuiTeachingPopover.d.ts";
-import type { CuiTextArea } from "./dist/react/CuiTextArea.d.ts";
-import type { CuiToolbar } from "./dist/react/CuiToolbar.d.ts";
-import type { CuiTooltip } from "./dist/react/CuiTooltip.d.ts";
+} from "./dist/components/drawer/drawer.d.ts";
+import type { CuiFeedbackButtons } from "./dist/components/feedback-buttons/feedback-buttons.d.ts";
+import type { CuiHeader } from "./dist/components/header/header.d.ts";
+import type { CuiIcon, IconErrorEvent } from "./dist/components/icon/icon.d.ts";
+import type { CuiInput } from "./dist/components/input/input.d.ts";
+import type { CuiMenuGroup } from "./dist/components/menu-group/menu-group.d.ts";
+import type { CuiMenuItem } from "./dist/components/menu-item/menu-item.d.ts";
+import type {
+  CuiMenu,
+  MenuRequestCloseEvent,
+} from "./dist/components/menu/menu.d.ts";
+import type { CuiMessageBar } from "./dist/components/message-bar/message-bar.d.ts";
+import type { CuiNavHeading } from "./dist/components/nav-heading/nav-heading.d.ts";
+import type { CuiNavItem } from "./dist/components/nav-item/nav-item.d.ts";
+import type { CuiOverflow } from "./dist/components/overflow/overflow.d.ts";
+import type { CuiPagination } from "./dist/components/pagination/pagination.d.ts";
+import type { CuiPersona } from "./dist/components/persona/persona.d.ts";
+import type { CuiPopOver } from "./dist/components/pop-over/pop-over.d.ts";
+import type { CuiProgressBar } from "./dist/components/progress-bar/progress-bar.d.ts";
+import type { CuiPushPane } from "./dist/components/push-pane/push-pane.d.ts";
+import type { CuiRadioGroup } from "./dist/components/radio-group/radio-group.d.ts";
+import type { CuiRadio } from "./dist/components/radio/radio.d.ts";
+import type { CuiRichTextEditor } from "./dist/components/rich-text-editor/rich-text-editor.d.ts";
+import type { CuiSearchBox } from "./dist/components/search-box/search-box.d.ts";
+import type { CuiSelect } from "./dist/components/select/select.d.ts";
+import type { CuiSideNav } from "./dist/components/side-nav/side-nav.d.ts";
+import type { CuiSkeleton } from "./dist/components/skeleton/skeleton.d.ts";
+import type { CuiSkipTo } from "./dist/components/skip-to/skip-to.d.ts";
+import type { CuiSlider } from "./dist/components/slider/slider.d.ts";
+import type { CuiSpinner } from "./dist/components/spinner/spinner.d.ts";
+import type { CuiSwitch } from "./dist/components/switch/switch.d.ts";
+import type { CuiTabPanel } from "./dist/components/tab-panel/tab-panel.d.ts";
+import type { CuiTab } from "./dist/components/tab/tab.d.ts";
+import type {
+  CuiTabs,
+  TabsChangeEvent,
+} from "./dist/components/tabs/tabs.d.ts";
+import type { CuiTag } from "./dist/components/tag/tag.d.ts";
+import type { CuiTeachingPopover } from "./dist/components/teaching-popover/teaching-popover.d.ts";
+import type { CuiTextArea } from "./dist/components/text-area/text-area.d.ts";
+import type { CuiToolbar } from "./dist/components/toolbar/toolbar.d.ts";
+import type { CuiTooltip } from "./dist/components/tooltip/tooltip.d.ts";
 import type {
   CuiTreeItem,
   TreeItemLayout,
   TreeItemOpenChangeEvent,
   TreeItemSelectedChangeEvent,
-} from "./dist/react/CuiTreeItem.d.ts";
+} from "./dist/components/tree-item/tree-item.d.ts";
 import type {
   CuiTree,
   TreeSelectable,
   TreeSelectionMode,
-} from "./dist/react/CuiTree.d.ts";
+} from "./dist/components/tree/tree.d.ts";
 
 /**
  * This type can be used to create scoped tags for your components.
