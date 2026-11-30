@@ -33,6 +33,15 @@ or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any addi
    ```
 5. Push your branch and open a pull request against `main`.
 
+### Generated metadata
+
+Keep `custom-elements.json` and `custom-element-jsx.d.ts` committed; they ship
+with the package. The analyzer uses repository-relative, forward-slash paths
+so Windows builds do not introduce machine-specific paths or ordering changes.
+Run `pnpm build` and review any generated metadata changes before committing.
+A build with no source or dependency changes should leave `git status` clean.
+Run `pnpm test:manifest` when changing the analyzer's path handling.
+
 ## Reporting issues
 
 - **Bugs / feature requests**: open a [GitHub issue](https://github.com/microsoft/charm-cui/issues).
