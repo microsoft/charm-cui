@@ -1,5 +1,4 @@
 import { createRequire } from 'module';
-import { relative } from 'node:path';
 import { cemInheritancePlugin } from 'custom-elements-manifest-inheritance';
 import { cemSorterPlugin } from '@wc-toolkit/cem-sorter';
 import { jsxTypesPlugin } from '@wc-toolkit/jsx-types';
@@ -57,12 +56,6 @@ export default {
   ],
   overrideModuleCreation: ({ ts, globs }) => {
     const program = getTsProgram(ts, globs, 'tsconfig.json');
-    return program
-      .getSourceFiles()
-      .map(sf => ({
-        ...sf,
-        fileName: relative(process.cwd(), sf.fileName).replaceAll('\\', '/'),
-      }))
-      .filter(sf => globs.includes(sf.fileName));
+    return program.getSourceFiles().filter(sf => globs.find(glob => sf.fileName.includes(glob)));
   },
 };

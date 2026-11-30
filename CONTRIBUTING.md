@@ -33,17 +33,10 @@ or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any addi
    ```
 5. Push your branch and open a pull request against `main`.
 
-### Line endings and generated metadata
+### Line endings
 
 Git checks out text files with LF line endings, including on Windows with
 `core.autocrlf=true`, to match Prettier. Use Node 20 and pnpm 9, as in CI.
-
-Keep `custom-elements.json` and `custom-element-jsx.d.ts` committed; they ship
-with the package. The analyzer uses repository-relative, forward-slash paths
-so Windows builds do not introduce machine-specific paths or ordering changes.
-Run `pnpm build` and review any generated metadata changes before committing.
-A build with no source or dependency changes should leave `git status` clean.
-Run `pnpm test:manifest` when changing the analyzer's path handling.
 
 ## Reporting issues
 

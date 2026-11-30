@@ -65,7 +65,6 @@
     "storybook:build:html": "cem analyze && storybook build -c .storybook-html -o storybook-static-html",
     "storybook:build:react": "cem analyze && storybook build -c .storybook-react -o storybook-static-react",
     "test": "web-test-runner",
-    "test:manifest": "node --test scripts/manifest-paths.test.mjs",
     "test:watch": "web-test-runner --watch",
     "test:performance": "web-test-runner --config ./web-test-runner.performance.config.js",
     "test:component": "web-test-runner -- --group",
