@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -13,9 +13,13 @@ let packedPackageDirectory;
 let manifest;
 
 before(() => {
-  temporaryDirectory = mkdtempSync(join(tmpdir(), 'cui-package-exports-'));
+  temporaryDirectory = realpathSync(mkdtempSync(join(tmpdir(), 'cui-package-exports-')));
   assert.ok(process.env.npm_execpath, 'Run this regression with pnpm test:package');
-  execFileSync(process.execPath, [process.env.npm_execpath, 'pack', '--pack-destination', temporaryDirectory], {
+  const packageManager = process.env.npm_execpath;
+  const isJavaScript = /\.[cm]?js$/i.test(packageManager);
+  const command = isJavaScript ? process.execPath : packageManager;
+  const args = [...(isJavaScript ? [packageManager] : []), 'pack', '--pack-destination', temporaryDirectory];
+  execFileSync(command, args, {
     cwd: packageRoot,
     // The build runs separately; packing must not reinstall Playwright via prepare.
     env: { ...process.env, npm_config_ignore_scripts: 'true' },
