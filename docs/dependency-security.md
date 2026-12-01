@@ -7,7 +7,36 @@ release decisions remain with the authorized owners of
 and [release tracking 2332](https://dev.azure.com/charm-pilot/charm-pilot/_workitems/edit/2332).
 FUI/Core remediation is separate and is not included here.
 
-## December 1 refresh: integration decision pending
+## December 1 rebase onto current main
+
+At the user's request, #61 was rebased onto main `6c18e9f`. The README conflict
+retains the tooling's precise Node prerequisite; the lockfile conflict retains
+the updated test-runner graph and main's Playwright 1.65.0 pin. All five
+overlapping PRs (#75, #76, #77, #79 and #80) are still open, not merged, so
+their fixes cannot yet be removed from #61 as already covered by main.
+No TipTap, glob/minimatch, cross-spawn or workflow changes were added.
+
+`pnpm install --frozen-lockfile --ignore-scripts --offline --config.virtual-store-dir-max-length=40`
+passes with the resolved lockfile. A full registry-based regeneration was
+attempted first but failed with HTTP 401 on the private feed for the existing
+`@charm-ux/theming@0.2.0` dependency; no dependency or registry configuration
+was changed to work around authentication. The bounded existing-lockfile
+conflicts were resolved directly, then checked by the successful frozen install.
+The full build under Node 20.19.5 and performance-plugin smoke check pass.
+`pnpm verify` passes lint but fails formatting (549 files in this checkout).
+Generated metadata changes from the build are not included.
+
+The rebased full suite passes under Node 20.19.5 with
+`node node_modules\@web\test-runner\dist\bin.js --static-logging --concurrency 1 --concurrent-browsers 1`:
+62 files and **1,299 passed / 3 skipped per browser** in Chromium, Firefox
+and WebKit, with 90.22% aggregate coverage. Runtime manifest declarations and
+root runtime lockfile resolutions match current main exactly; every snapshot
+dependency/alias reference resolves. Scoped Prettier and `git diff --check`
+pass. A fresh `pnpm audit --json` still exits 1 with **2 critical, 4 high,
+10 moderate and 1 low** findings; this rebase does not resolve the excluded
+risks recorded below.
+
+## December 1 pre-rebase assessment (historical)
 
 The current default branch is `6c18e9f`. PR #61 remains at dependency commit
 `50feb2e`, with conflicts in `README.md` and `pnpm-lock.yaml`; its package
