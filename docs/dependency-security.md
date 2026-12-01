@@ -1,13 +1,122 @@
 # CUI dependency security
 
-Assessment date: November 20, 2026. Tracks
+Latest assessment: December 1, 2026. Tracks
 [ADO 2368](https://dev.azure.com/charm-pilot/charm-pilot/_workitems/edit/2368);
 release decisions remain with the authorized owners of
 [readiness 2331](https://dev.azure.com/charm-pilot/charm-pilot/_workitems/edit/2331)
 and [release tracking 2332](https://dev.azure.com/charm-pilot/charm-pilot/_workitems/edit/2332).
 FUI/Core remediation is separate and is not included here.
 
-## Refreshed inventory and remediation
+## December 1 refresh: integration decision pending
+
+The current default branch is `6c18e9f`. PR #61 remains at dependency commit
+`50feb2e`, with conflicts in `README.md` and `pnpm-lock.yaml`; its package
+manifest merges mechanically. No integration or dependency changes were made
+during this refresh. The November assessment below is historical, not current
+release evidence.
+
+The refreshed open-alert API returned **63 records: 1 critical, 40 high,
+17 medium and 5 low**. All 63 match current main's locked versions. Against
+the unchanged #61 lockfile, 54 have no affected locked version and **9 remain:
+0 critical, 4 high, 4 medium and 1 low**:
+
+| Alert records | Severity | Package / affected versions in #61    |
+| ------------- | -------- | ------------------------------------- |
+| 48, 63        | High     | `extract-zip@2.0.1`                   |
+| 85            | High     | `basic-ftp@5.3.1`                     |
+| 101           | High     | `zod@3.25.76`                         |
+| 119, 120      | Medium   | `basic-ftp@5.3.1`                     |
+| 121           | Medium   | `minimatch@9.0.9`, `10.2.3`, `10.2.5` |
+| 122           | Medium   | `glob@13.0.6`, `14.0.3`               |
+| 13            | Low      | `esbuild@0.27.7`                      |
+
+These are comparisons against the refreshed GitHub ranges, not a claim that
+the branch has passed validation against current main.
+The existing no-patch/cross-major consumer blockers for extract-zip, basic-ftp,
+Zod, minimatch and esbuild remain unresolved; no risk has been accepted.
+
+The December 1 `pnpm audit --json` rerun exits 1 with **2 critical, 4 high,
+10 moderate and 1 low** findings. In particular,
+[GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
+reports Windows batch-file command injection in `cross-spawn@6.0.6` and
+`7.0.6`, present in both main and #61. The v6 path is `npm-run-all`; v7
+appears through multiple development tools including Changesets. These
+critical findings are additional to the 63 open GitHub alert records.
+The advisory names 6.0.7 and 7.1.0 as fixes, but both version lookups through
+the configured registry returned HTTP 404. Direct public-registry verification
+encountered a TLS handshake failure, so public availability is not established.
+Do not install an invented version or claim the critical risk is resolved;
+verify obtainable patched releases or an approved consumer replacement before
+integration. The November "zero critical" audit result is no longer current.
+
+### Overlap and proposed integration order
+
+The following PRs are open and their latest Build/Lint/Test checks pass:
+
+| PR                                                    | Current change                                                                                                   | Interaction with #61                                                                                                                               |
+| ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [#75](https://github.com/microsoft/charm-cui/pull/75) | Adds `packageManager: pnpm@9.15.9`, removes workflow-level pnpm version duplication, updates README/CONTRIBUTING | Keep its package-manager pin and workflow changes in #75. #61 should only retain its Node prerequisite clarification and dependency-security link. |
+| [#76](https://github.com/microsoft/charm-cui/pull/76) | Locks shell-quote 1.12.0, browserslist 4.29.6, baseline-browser-mapping 2.11.41 and colord 2.14.1                | Supersedes #61's older shell-quote/browserslist/baseline pins; colord is instead removed with the old performance toolchain in #61.                |
+| [#77](https://github.com/microsoft/charm-cui/pull/77) | Locks nanoid 3.3.20                                                                                              | Supersedes #61's 3.3.18 pin.                                                                                                                       |
+| [#79](https://github.com/microsoft/charm-cui/pull/79) | Locks svgo 2.8.4                                                                                                 | #61 removes the introducing old performance/style toolchain; do not reintroduce it just to preserve a now-unused svgo entry.                       |
+| [#80](https://github.com/microsoft/charm-cui/pull/80) | Locks Babel core 7.29.16 and aligned helpers                                                                     | Supersedes #61's 7.29.6 pin; preserve the aligned newer graph.                                                                                     |
+
+**Proposed, not authorized or executed:** integrate the green, scoped owner and
+Dependabot changes first, then update #61 from the resulting main and regenerate
+the lockfile. This avoids copying their updates into #61 or retaining older
+override targets. An owner/coordinator must choose the order; none of those PRs
+has been merged or closed by this work.
+
+The distinct existing remediation to keep in #61 is the compatible Web Test Runner
+family/esbuild-plugin and performance-toolchain replacement, plus the
+brace-expansion, js-yaml, ws and tar-fs vulnerable-range fixes and current risk
+documentation. After the other fixes land, remove redundant Babel,
+baseline-browser-mapping, browserslist, nanoid and shell-quote overrides only
+after verifying that every introducing path retains its patched resolution.
+Preserve main's Playwright 1.65.0 pin, LF/CODEOWNERS work and Dependabot
+configuration; #61 should not change workflows or repository policy.
+
+### Corrected runtime and glob follow-ups
+
+Alert records 55, 56 and 117 now return HTTP 410 with "has been withdrawn".
+**The corresponding global advisories are not withdrawn**; their
+`withdrawn_at` values are null and their affected ranges have changed:
+
+- [TipTap GHSA-cp6q-959q-f8rh](https://github.com/advisories/GHSA-cp6q-959q-f8rh)
+  now lists **2.27.3 as the v2 fix**, as well as 3.30.4 for v3; the configured
+  registry confirms core 2.27.3 is available. Both main and
+  #61 still lock 2.27.2; disappearing alert records are not proof of remediation.
+  Prefer evaluating a coordinated v2 patch update rather than assuming a major
+  migration is required. This overlaps the open extension-color 2.27.3
+  [PR #71](https://github.com/microsoft/charm-cui/pull/71); choose runtime update
+  ownership/order before adding it here.
+- [PR #78](https://github.com/microsoft/charm-cui/pull/78) changes only the
+  direct core declaration to `^3.30.5`, leaving v2 extensions. Its Build,
+  Lint and Test checks fail; Build reports missing chained commands and
+  incompatible extension types. Do not copy this mixed-major graph.
+  Older [PR #24](https://github.com/microsoft/charm-cui/pull/24) remains
+  conflicting with its previously recorded editor test failures.
+- [Glob GHSA-3g3m-2fjr-6pw4](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4)
+  now lists **13.0.7** for the affected older line, not only 14.0.2.
+  Separately, current alert 122
+  ([GHSA-qxr8-q827-836c](https://github.com/advisories/GHSA-qxr8-q827-836c))
+  covers 13.0.5 through 14.0.5 and first fixes at **14.0.6**.
+  Therefore neither 13.0.7 nor the currently direct 14.0.3 alone resolves
+  all glob evidence; recheck every consumer before selecting an update.
+
+Main now contains weekly Dependabot version-update configuration and a
+minor/patch security-update group; fresh PR #76 demonstrates current security
+PR activity. Both settings GETs still return HTTP 404. The configuration and
+activity are useful evidence but not an administrator's confirmation that the
+security-update setting is enabled.
+
+PR #61's last hosted Build failed during install because its old Playwright
+does not support `ubuntu26.04-x64`, before source compilation. Main's
+Playwright 1.65.0 update must be retained. No build/test rerun is claimed for
+this documentation-only refresh; November validation results below do not
+validate a future conflict resolution.
+
+## November 20 inventory and remediation (historical)
 
 `gh api --paginate 'repos/microsoft/charm-cui/dependabot/alerts?state=open&per_page=100'`
 returned **64 open alerts: 1 critical, 40 high, 18 medium, 5 low**.
