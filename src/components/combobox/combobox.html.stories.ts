@@ -220,7 +220,7 @@ export const ContentBeforeOrAfter: Story = {
           open: undefined,
           label: 'Browser Selection',
           placeholder: 'Choose a browser',
-          'end-slot': `<cui-button slot="end" icon-only appearance="subtle"><cui-icon name="info"></cui-icon></cui-button>`,
+          'end-slot': `<cui-button slot="end" icon-only appearance="subtle"><cui-icon name="info" label="More information"></cui-icon></cui-button>`,
         },
         html`
           <cui-combobox-option>Chrome</cui-combobox-option>

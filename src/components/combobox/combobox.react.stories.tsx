@@ -153,7 +153,7 @@ export const ContentBeforeOrAfter: Story = {
         </CuiCombobox>
         <CuiCombobox {...args} label="Browser Selection" placeholder="Choose a browser">
           <CuiButton slot="end" appearance="subtle" iconOnly>
-            <CuiIcon name="info" />
+            <CuiIcon name="info" label="More information" />
           </CuiButton>
           <CuiComboboxOption>Chrome</CuiComboboxOption>
           <CuiComboboxOption>Firefox</CuiComboboxOption>
