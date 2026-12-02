@@ -41,10 +41,30 @@ pnpm storybook:build      # builds both static sites
 
 ```bash
 pnpm test                       # run all tests
+pnpm build && pnpm test:package  # verify exports in the packed package
 pnpm test:components-single     # run a single component's tests
 pnpm test:performance           # run performance tests
 pnpm test:watch                 # watch mode
 ```
+
+### JSX declarations
+
+For custom-element JSX types, include the supported
+`@charm-ux/cui/custom-elements-jsx.d.ts` entry in a `.d.ts` file included by
+your project:
+
+```typescript
+/// <reference types="@charm-ux/cui/custom-elements-jsx.d.ts" />
+```
+
+This entry requires `moduleResolution: "node16"`, `"nodenext"`, or `"bundler"`
+so TypeScript follows package exports. Legacy `"node"`/`"node10"` resolution
+does not resolve this entry. The reference adds JSX types without restricting
+automatic inclusion of installed `@types` packages.
+
+The plural public entry resolves to the generated `custom-element-jsx.d.ts`
+file in the package. The package regression checks this entry and every
+explicit, non-wildcard export target in a real tarball after building.
 
 ## Contributing
 
