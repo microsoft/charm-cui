@@ -17,7 +17,7 @@ yarn add @charm-ux/fui
 ### Prerequisites
 
 - **Node.js** `20.19.5` (recommended; see [`.nvmrc`](./.nvmrc)) or `>= 22.12.0`
-- **pnpm** `9.x` (`npm install -g pnpm@latest-9` or `brew install pnpm@9`)
+- **pnpm** `9.15.9`, pinned in `package.json` (`corepack enable` or `npm install -g pnpm@9.15.9`)
 
 ### Local development
 
