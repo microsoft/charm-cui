@@ -25,13 +25,51 @@ or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any addi
 
 1. **Fork & clone** the repo, then create a feature branch off `main`.
 2. Install deps: `pnpm install`.
-3. Make your changes.
-4. Run the checks locally:
+3. If running browser tests, complete the optional [browser setup](#browser-setup).
+4. Make your changes.
+5. Build before running the checks locally, as in CI:
    ```bash
+   pnpm build         # generates the files loaded by tests
    pnpm verify        # lint + prettier check
    pnpm test          # full test suite
    ```
-5. Push your branch and open a pull request against `main`.
+6. Run `pnpm changeset` for consumer-facing changes and commit the generated
+   `.changeset/*.md` file. For changes that are not shipped in the package
+   (such as repository tooling or CI), ask a maintainer to apply `no-changeset`
+   to the PR instead.
+7. Push your branch and open a pull request against `main`.
+
+### Browser setup
+
+`pnpm install` only installs package dependencies; it does not install Playwright
+browsers or system packages. Browser setup is only needed to run browser tests,
+and must be repeated when the Playwright version changes.
+
+To keep browser downloads local to this checkout instead of changing the shared
+user cache, set this variable before installing browsers and keep it set when
+running `pnpm test`:
+
+```bash
+export PLAYWRIGHT_BROWSERS_PATH=0
+```
+
+In PowerShell, use `$env:PLAYWRIGHT_BROWSERS_PATH = '0'` instead.
+
+Install the browsers used by the test runner:
+
+```bash
+pnpm exec playwright install chromium firefox webkit
+```
+
+On Linux, if browser system libraries are missing, install them explicitly:
+
+```bash
+pnpm exec playwright install-deps chromium firefox webkit
+```
+
+The Linux system-dependency command can invoke `sudo` and the system package
+manager; run it only with permission to change the machine. CI installs browsers
+and system dependencies explicitly with `playwright install --with-deps`.
 
 ### Line endings
 
