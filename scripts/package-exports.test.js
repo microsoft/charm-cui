@@ -21,7 +21,7 @@ before(() => {
   const args = [...(isJavaScript ? [packageManager] : []), 'pack', '--pack-destination', temporaryDirectory];
   execFileSync(command, args, {
     cwd: packageRoot,
-    // The build runs separately; packing must not reinstall Playwright via prepare.
+    // The build runs separately; packing should only archive its output.
     env: { ...process.env, npm_config_ignore_scripts: 'true' },
     stdio: 'pipe',
   });

@@ -54,7 +54,6 @@
     "lint:fix": "eslint . --max-warnings 0 --fix",
     "lint": "eslint . --max-warnings 0",
     "make-theme": "node ./scripts/make-themes.js",
-    "prepare": "npx playwright install && npx playwright install-deps",
     "release": "npx @changesets/cli publish",
     "prettier:check": "prettier --log-level warn --ignore-unknown --check .",
     "prettier": "prettier --log-level warn --write .",
