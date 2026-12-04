@@ -5,11 +5,11 @@ Coherence + HARMony web components — an extension of [`@charm-ux/fui`](https:/
 ## Install
 
 ```bash
-npm install @charm-ux/fui
+npm install @charm-ux/cui
 # or
-pnpm add @charm-ux/fui
+pnpm add @charm-ux/cui
 # or
-yarn add @charm-ux/fui
+yarn add @charm-ux/cui
 ```
 
 ## Getting started
