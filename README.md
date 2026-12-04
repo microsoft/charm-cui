@@ -16,8 +16,8 @@ yarn add @charm-ux/fui
 
 ### Prerequisites
 
-- **Node.js** `>= 20` (see [`.nvmrc`](./.nvmrc); `nvm use` will pick this up)
-- **pnpm** `9.x` (`npm install -g pnpm@latest-9` or `brew install pnpm@9`)
+- **Node.js** `20.19.5` (recommended; see [`.nvmrc`](./.nvmrc)) or `>= 22.12.0`
+- **pnpm** `9.15.9`, pinned in `package.json` (`corepack enable` or `npm install -g pnpm@9.15.9`)
 
 ### Local development
 
@@ -41,10 +41,30 @@ pnpm storybook:build      # builds both static sites
 
 ```bash
 pnpm test                       # run all tests
+pnpm build && pnpm test:package  # verify exports in the packed package
 pnpm test:components-single     # run a single component's tests
 pnpm test:performance           # run performance tests
 pnpm test:watch                 # watch mode
 ```
+
+### JSX declarations
+
+For custom-element JSX types, include the supported
+`@charm-ux/cui/custom-elements-jsx.d.ts` entry in a `.d.ts` file included by
+your project:
+
+```typescript
+/// <reference types="@charm-ux/cui/custom-elements-jsx.d.ts" />
+```
+
+This entry requires `moduleResolution: "node16"`, `"nodenext"`, or `"bundler"`
+so TypeScript follows package exports. Legacy `"node"`/`"node10"` resolution
+does not resolve this entry. The reference adds JSX types without restricting
+automatic inclusion of installed `@types` packages.
+
+The plural public entry resolves to the generated `custom-element-jsx.d.ts`
+file in the package. The package regression checks this entry and every
+explicit, non-wildcard export target in a real tarball after building.
 
 ## Contributing
 
@@ -77,6 +97,9 @@ additional questions or comments.
 
 If you believe you have found a security vulnerability, please follow the
 disclosure guidance in [`SECURITY.md`](./SECURITY.md).
+
+Dependency remediation and unresolved release blockers are tracked in
+[`docs/dependency-security.md`](./docs/dependency-security.md).
 
 ## License
 
