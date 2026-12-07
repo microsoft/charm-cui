@@ -99,3 +99,14 @@ Pin actions to full commit SHAs with readable version comments. When updating a
 pin, verify the commit in the action's upstream repository and check any nested
 action references. The Pages uploader must also pin its nested artifact action;
 review archive behavior changes when upgrading it.
+
+### Release validation
+
+The standalone release workflow keeps changeset versioning separate from
+publishing. When changesets are present, it updates the release branch for a
+manually opened PR. With no changesets, it builds, runs lint and formatting
+checks, verifies packed-package exports, explicitly installs Playwright browsers
+and system dependencies, and runs the browser tests before publishing to npm.
+All checks must succeed in the release job, using the same checkout and build
+that will be published. Validation failures block publishing; an already
+published version is still skipped.
