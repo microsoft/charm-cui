@@ -77,11 +77,34 @@ jobs:
           git commit -m "chore(release): release v${VERSION}"
           git push --force origin changeset-release/main
 
-      # No changesets: the release PR has already been merged. Build and publish.
+      # No changesets: validate the same checkout and build that will be published.
+      - name: Build packages
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm build
+
+      - name: Run linter
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm lint
+
+      - name: Check prettier formatting
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm prettier:check
+
+      - name: Verify packed package exports
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm test:package
+
+      - name: Install Playwright Browsers
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm --filter @charm-ux/cui exec playwright install --with-deps
+
+      - name: Run tests
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm test
+
       - name: Publish to npm
         if: steps.changesets_check.outputs.has_changesets == 'false'
         run: |
-          pnpm build
           PKG_NAME=$(node -p "require('./package.json').name")
           PKG_VERSION=$(node -p "require('./package.json').version")
           if npm view "$PKG_NAME@$PKG_VERSION" version >/dev/null 2>&1; then
