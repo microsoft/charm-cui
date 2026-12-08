@@ -54,12 +54,27 @@ test('React generation does not rewrite element field names or leak aliases into
             customElement: true,
             members: [{ kind: 'field', name: 'readonly', type: { text: 'boolean' } }],
             attributes: [{ name: 'readonly', fieldName: 'readonly', type: { text: 'boolean' } }],
-            events: [{ name: 'example-change', type: { text: 'CustomEvent<{ value: string }>' } }],
+            events: [{ name: 'example-change', type: { text: 'CustomEvent<SelectedValue>' } }],
           },
         ],
       },
     ],
   };
+  config.plugins
+    .find(plugin => plugin.name === 'event-detail-type-exports')
+    .analyzePhase({
+      ts,
+      node: ts.createSourceFile(
+        'example.ts',
+        'export interface SelectedValue { value: string }',
+        ts.ScriptTarget.Latest,
+        true
+      ).statements[0],
+      moduleDoc: manifest.modules[0],
+    });
+  config.plugins
+    .find(plugin => plugin.name === 'event-detail-type-exports')
+    .packageLinkPhase({ customElementsManifest: manifest });
   const original = structuredClone(manifest);
   const cwd = process.cwd();
   const directory = mkdtempSync(join(tmpdir(), 'cui-manifest-'));
@@ -75,6 +90,8 @@ test('React generation does not rewrite element field names or leak aliases into
     assert.match(react, /readOnly\?/);
     assert.match(react, /event: CuiExampleExampleChangeElementEvent/);
     assert.doesNotMatch(react, /CuiExampleElementEventCuiExample/);
+    assert.match(react, /CustomEvent<SelectedValue>/);
+    assert.match(react, /CuiExample as CuiExampleElement,\s+SelectedValue/);
     config.plugins
       .find(plugin => plugin.name === '@wc-toolkit/jsx-types')
       .packageLinkPhase({
@@ -83,6 +100,7 @@ test('React generation does not rewrite element field names or leak aliases into
     const jsx = readFileSync(join(directory, 'custom-element-jsx.d.ts'), 'utf8');
     assert.match(jsx, /CuiExample\["readonly"\]/);
     assert.doesNotMatch(jsx, /CuiExample\["readOnly"\]/);
+    assert.match(jsx, /import type \{\s*CuiExample,\s*SelectedValue,?\s*\}/);
   } finally {
     process.chdir(cwd);
     rmSync(directory, { recursive: true, force: true });

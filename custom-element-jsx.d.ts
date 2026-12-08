@@ -51,7 +51,10 @@ import type { CuiFeedbackButtons } from "./dist/components/feedback-buttons/feed
 import type { CuiHeader } from "./dist/components/header/header.d.ts";
 import type { CuiIcon, IconErrorEvent } from "./dist/components/icon/icon.d.ts";
 import type { CuiInput } from "./dist/components/input/input.d.ts";
-import type { CuiMenuGroup } from "./dist/components/menu-group/menu-group.d.ts";
+import type {
+  CuiMenuGroup,
+  SelectedMenuItem,
+} from "./dist/components/menu-group/menu-group.d.ts";
 import type { CuiMenuItem } from "./dist/components/menu-item/menu-item.d.ts";
 import type {
   CuiMenu,
@@ -2551,7 +2554,7 @@ information expected in the field. */
 export type CuiMenuGroupElementEvent<E = Event> = TypedEvent<CuiMenuGroup, E>;
 /** `menu-group-select` event type */
 export type CuiMenuGroupMenuGroupSelectElementEvent = CuiMenuGroupElementEvent<
-  CustomEvent<{ selectedItem: CuiMenuItem }>
+  CustomEvent<SelectedMenuItem>
 >;
 
 export type CuiMenuGroupProps = {

@@ -23468,7 +23468,7 @@
           "events": [
             {
               "type": {
-                "text": "CustomEvent<{ selectedItem: CuiMenuItem }>"
+                "text": "CustomEvent<SelectedMenuItem>"
               },
               "description": "Emitted when a menu item is selected in a group.",
               "name": "menu-group-select"
@@ -23642,6 +23642,14 @@
           "name": "default",
           "declaration": {
             "name": "CuiMenuGroup",
+            "module": "src/components/menu-group/menu-group.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "SelectedMenuItem",
+          "declaration": {
+            "name": "SelectedMenuItem",
             "module": "src/components/menu-group/menu-group.ts"
           }
         }
