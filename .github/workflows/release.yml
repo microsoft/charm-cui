@@ -18,19 +18,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
         with:
-          version: 9
           run_install: false
 
       - name: Get pnpm store directory
@@ -40,7 +39,7 @@ jobs:
           echo "STORE_PATH=$(pnpm store path)" >> $GITHUB_OUTPUT
 
       - name: Setup pnpm cache
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ${{ steps.pnpm-cache.outputs.STORE_PATH }}
           key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}
@@ -78,11 +77,34 @@ jobs:
           git commit -m "chore(release): release v${VERSION}"
           git push --force origin changeset-release/main
 
-      # No changesets: the release PR has already been merged. Build and publish.
+      # No changesets: validate the same checkout and build that will be published.
+      - name: Build packages
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm build
+
+      - name: Run linter
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm lint
+
+      - name: Check prettier formatting
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm prettier:check
+
+      - name: Verify packed package exports
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm test:package
+
+      - name: Install Playwright Browsers
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm --filter @charm-ux/cui exec playwright install --with-deps
+
+      - name: Run tests
+        if: steps.changesets_check.outputs.has_changesets == 'false'
+        run: pnpm test
+
       - name: Publish to npm
         if: steps.changesets_check.outputs.has_changesets == 'false'
         run: |
-          pnpm build
           PKG_NAME=$(node -p "require('./package.json').name")
           PKG_VERSION=$(node -p "require('./package.json').version")
           if npm view "$PKG_NAME@$PKG_VERSION" version >/dev/null 2>&1; then
