@@ -11,6 +11,13 @@ import { getTsProgram, typeParserPlugin } from '@wc-toolkit/type-parser';
 const require = createRequire(import.meta.url);
 const fuiCEM = require('@charm-ux/fui/custom-elements.json');
 
+const reactWrappers = reactWrapperPlugin({
+  outdir: 'dist/react',
+  modulePath: (name, tagName) => `../components/${tagName.replace('cui-', '')}/index.js`,
+  ssrSafe: true,
+  stronglyTypedEvents: true,
+});
+
 export default {
   exclude: [
     '**/*.performance.ts',
@@ -28,12 +35,13 @@ export default {
     cemSorterPlugin({}),
     typeParserPlugin({ parseObjectTypes: 'partial', parseParameters: true }),
     cemInheritancePlugin({ externalManifests: [fuiCEM] }),
-    reactWrapperPlugin({
-      outdir: 'dist/react',
-      modulePath: (name, tagName) => `../components/${tagName.replace('cui-', '')}/index.js`,
-      ssrSafe: true,
-      stronglyTypedEvents: true,
-    }),
+    {
+      ...reactWrappers,
+      packageLinkPhase({ customElementsManifest }) {
+        // React attribute aliases must not change the element metadata used by other generators.
+        reactWrappers.packageLinkPhase({ customElementsManifest: structuredClone(customElementsManifest) });
+      },
+    },
     jsxTypesPlugin({
       componentTypePath: (_name, _tag, modulePath) =>
         `./${modulePath.replace(/^src\//, 'dist/').replace(/\.ts$/, '.d.ts')}`,
@@ -58,12 +66,15 @@ export default {
   ],
   overrideModuleCreation: ({ ts, globs }) => {
     const program = getTsProgram(ts, globs, 'tsconfig.json');
-    return program
-      .getSourceFiles()
-      .map(sf => ({
-        ...sf,
-        fileName: relative(process.cwd(), sf.fileName).replaceAll('\\', '/'),
-      }))
-      .filter(sf => globs.includes(sf.fileName));
+    const sources = new Map(
+      program.getSourceFiles().map(sf => [relative(process.cwd(), sf.fileName).replaceAll('\\', '/'), sf])
+    );
+    return [...globs].sort().map(fileName => {
+      const source = sources.get(fileName);
+      if (!source) {
+        throw new Error(`TypeScript did not load analyzer input: ${fileName}`);
+      }
+      return ts.createSourceFile(fileName, source.text, source.languageVersion, true, source.scriptKind);
+    });
   },
 };

@@ -2751,8 +2751,8 @@
                 "text": "number | undefined"
               },
               "description": "The maximum number of characters allowed for the input.",
-              "fieldName": "maxLength",
-              "propName": "maxLength",
+              "fieldName": "maxlength",
+              "propName": "maxlength",
               "inheritedFrom": {
                 "name": "FluentAiChat"
               }
@@ -3340,8 +3340,7 @@
               },
               "default": "false",
               "description": "Hides the skip to component",
-              "fieldName": "hideSkipTo",
-              "propName": "hideSkipTo"
+              "fieldName": "hideSkipTo"
             },
             {
               "name": "skip-to-main-text",
@@ -3350,8 +3349,7 @@
               },
               "default": "'Skip to main content'",
               "description": "Text for the skip to main content link",
-              "fieldName": "skipToMainText",
-              "propName": "skipToMainText"
+              "fieldName": "skipToMainText"
             }
           ],
           "superclass": {
@@ -5041,12 +5039,12 @@
               },
               "default": "false",
               "description": "Auto focuses the component on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "current",
@@ -7768,12 +7766,12 @@
               },
               "default": "false",
               "description": "Auto focuses the component on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "current",
@@ -12319,12 +12317,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "checked",
@@ -12475,12 +12473,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -19363,8 +19361,7 @@
             {
               "name": "breakpoint",
               "description": "The breakpoint at which the drawer changes from inline to overlay.",
-              "fieldName": "breakpoint",
-              "propName": "breakpoint"
+              "fieldName": "breakpoint"
             },
             {
               "name": "close-button-label",
@@ -20753,8 +20750,7 @@
               },
               "default": "'Close search'",
               "description": "The label for the close search control.",
-              "fieldName": "closeSearchIconLabel",
-              "propName": "closeSearchIconLabel"
+              "fieldName": "closeSearchIconLabel"
             },
             {
               "name": "expanded",
@@ -20762,8 +20758,7 @@
                 "text": "boolean | undefined"
               },
               "description": "The expanded state of the navigation.",
-              "fieldName": "expanded",
-              "propName": "expanded"
+              "fieldName": "expanded"
             },
             {
               "name": "hide-navigation",
@@ -20772,8 +20767,7 @@
               },
               "default": "false",
               "description": "Hides the navigation control.",
-              "fieldName": "hideNavigation",
-              "propName": "hideNavigation"
+              "fieldName": "hideNavigation"
             },
             {
               "name": "navigation-icon-label",
@@ -20782,8 +20776,7 @@
               },
               "default": "'Toggle navigation'",
               "description": "The label for the navigation icon.",
-              "fieldName": "navigationIconLabel",
-              "propName": "navigationIconLabel"
+              "fieldName": "navigationIconLabel"
             },
             {
               "name": "open-search-icon-label",
@@ -20792,8 +20785,7 @@
               },
               "default": "'Open search'",
               "description": "The label for the open search control.",
-              "fieldName": "openSearchIconLabel",
-              "propName": "openSearchIconLabel"
+              "fieldName": "openSearchIconLabel"
             }
           ],
           "superclass": {
@@ -22897,11 +22889,11 @@
               },
               "default": "'off'",
               "description": "Controls whether and how text input is automatically capitalized as it is entered/edited by the user.",
-              "fieldName": "autoCapitalize",
+              "fieldName": "autocapitalize",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "autoCapitalize"
+              "propName": "autocapitalize"
             },
             {
               "name": "autocomplete",
@@ -22909,11 +22901,11 @@
                 "text": "string | undefined"
               },
               "description": "Permission the user agent has to provide automated assistance in filling out form field values and the type of\ninformation expected in the field.",
-              "fieldName": "autoComplete",
+              "fieldName": "autocomplete",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "autoComplete"
+              "propName": "autocomplete"
             },
             {
               "name": "autofocus",
@@ -22922,12 +22914,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -22961,11 +22953,11 @@
                 "text": "'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send' | undefined"
               },
               "description": "Used to customize the label or icon of the Enter key on virtual keyboards.",
-              "fieldName": "enterKeyHint",
+              "fieldName": "enterkeyhint",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "enterKeyHint"
+              "propName": "enterkeyhint"
             },
             {
               "name": "error-message",
@@ -23013,11 +23005,11 @@
                 "text": "'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url' | undefined"
               },
               "description": "Hints at the type of data that might be entered by the user while editing the element or its contents.",
-              "fieldName": "inputMode",
+              "fieldName": "inputmode",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "inputMode"
+              "propName": "inputmode"
             },
             {
               "name": "invalid",
@@ -23077,11 +23069,11 @@
                 "text": "number | undefined"
               },
               "description": "The input's maxlength attribute.",
-              "fieldName": "maxLength",
+              "fieldName": "maxlength",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "maxLength"
+              "propName": "maxlength"
             },
             {
               "name": "min",
@@ -23101,11 +23093,11 @@
                 "text": "number | undefined"
               },
               "description": "The input's minlength attribute.",
-              "fieldName": "minLength",
+              "fieldName": "minlength",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "minLength"
+              "propName": "minlength"
             },
             {
               "name": "name",
@@ -23150,12 +23142,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -23178,11 +23170,11 @@
               },
               "default": "false",
               "description": "Enables spell checking on the input.",
-              "fieldName": "spellCheck",
+              "fieldName": "spellcheck",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "spellCheck"
+              "propName": "spellcheck"
             },
             {
               "name": "step",
@@ -23473,6 +23465,23 @@
               }
             }
           ],
+          "events": [
+            {
+              "type": {
+                "text": "CustomEvent<{ selectedItem: CuiMenuItem }>"
+              },
+              "description": "Emitted when a menu item is selected in a group.",
+              "name": "menu-group-select"
+            },
+            {
+              "description": "Emitted when the component is ready.",
+              "name": "ready",
+              "inheritedFrom": {
+                "name": "CharmElement",
+                "module": "src/base/charm-element/charm-element.ts"
+              }
+            }
+          ],
           "superclass": {
             "name": "FluentMenuGroup",
             "package": "@charm-ux/fui"
@@ -23598,23 +23607,6 @@
                 "name": "CoreMenuGroup"
               },
               "propName": "select"
-            }
-          ],
-          "events": [
-            {
-              "description": "Emitted when a menu item is selected within the group.",
-              "name": "menu-group-select",
-              "inheritedFrom": {
-                "name": "FluentMenuGroup"
-              }
-            },
-            {
-              "description": "Emitted when the component is ready.",
-              "name": "ready",
-              "inheritedFrom": {
-                "name": "CharmElement",
-                "module": "src/base/charm-element/charm-element.ts"
-              }
             }
           ],
           "slots": [
@@ -24279,8 +24271,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "fieldName": "ignoreKeydowns",
-              "propName": "ignoreKeydowns"
+              "fieldName": "ignoreKeydowns"
             },
             {
               "name": "checked",
@@ -27973,16 +27964,14 @@
                 "text": "boolean"
               },
               "default": "false",
-              "fieldName": "ignoreKeydowns",
-              "propName": "ignoreKeydowns"
+              "fieldName": "ignoreKeydowns"
             },
             {
               "name": "overflow-menu-placement",
               "type": {
                 "text": "string | undefined"
               },
-              "fieldName": "overflowMenuPlacement",
-              "propName": "overflowMenuPlacement"
+              "fieldName": "overflowMenuPlacement"
             },
             {
               "name": "dir",
@@ -28741,8 +28730,7 @@
               },
               "default": "15",
               "description": "Options for the \"Items per page\" dropdown",
-              "fieldName": "currentItemsPerPage",
-              "propName": "currentItemsPerPage"
+              "fieldName": "currentItemsPerPage"
             },
             {
               "name": "current-page",
@@ -28751,8 +28739,7 @@
               },
               "default": "1",
               "description": "Current page number",
-              "fieldName": "currentPage",
-              "propName": "currentPage"
+              "fieldName": "currentPage"
             },
             {
               "name": "hide-items-per-page",
@@ -28761,8 +28748,7 @@
               },
               "default": "false",
               "description": "Hides the \"Items per page\" label and dropdown",
-              "fieldName": "hideItemsPerPage",
-              "propName": "hideItemsPerPage"
+              "fieldName": "hideItemsPerPage"
             },
             {
               "name": "hide-overflow-combobox",
@@ -28771,8 +28757,7 @@
               },
               "default": "false",
               "description": "Disallows manual entry for pages in overflow",
-              "fieldName": "hideOverflowCombobox",
-              "propName": "hideOverflowCombobox"
+              "fieldName": "hideOverflowCombobox"
             },
             {
               "name": "items-per-page-options",
@@ -28781,8 +28766,7 @@
               },
               "default": "[5, 10, 15, 20]",
               "description": "Options for the \"Items per page\" dropdown",
-              "fieldName": "itemsPerPageOptions",
-              "propName": "itemsPerPageOptions"
+              "fieldName": "itemsPerPageOptions"
             },
             {
               "name": "items-per-page-text",
@@ -28791,8 +28775,7 @@
               },
               "default": "'Items per page'",
               "description": "\"Items per page\" label",
-              "fieldName": "itemsPerPageText",
-              "propName": "itemsPerPageText"
+              "fieldName": "itemsPerPageText"
             },
             {
               "name": "landmark-label",
@@ -28801,8 +28784,7 @@
               },
               "default": "'pagination'",
               "description": "Landmark label",
-              "fieldName": "landmarkLabel",
-              "propName": "landmarkLabel"
+              "fieldName": "landmarkLabel"
             },
             {
               "name": "next-button-title",
@@ -28811,8 +28793,7 @@
               },
               "default": "'Next page'",
               "description": "Next button title",
-              "fieldName": "nextButtonTitle",
-              "propName": "nextButtonTitle"
+              "fieldName": "nextButtonTitle"
             },
             {
               "name": "overflow-input-aria-label",
@@ -28821,8 +28802,7 @@
               },
               "default": "'Desired page'",
               "description": "Message to display if the overflow combox input is invalid",
-              "fieldName": "overflowInputAriaLabel",
-              "propName": "overflowInputAriaLabel"
+              "fieldName": "overflowInputAriaLabel"
             },
             {
               "name": "overflow-input-error-text",
@@ -28831,8 +28811,7 @@
               },
               "default": "'No results'",
               "description": "Message to display if the overflow combox input is invalid",
-              "fieldName": "overflowInputErrorText",
-              "propName": "overflowInputErrorText"
+              "fieldName": "overflowInputErrorText"
             },
             {
               "name": "overflow-trigger-button-title",
@@ -28841,8 +28820,7 @@
               },
               "default": "'More pages'",
               "description": "Overflow trigger button title",
-              "fieldName": "overflowTriggerButtonTitle",
-              "propName": "overflowTriggerButtonTitle"
+              "fieldName": "overflowTriggerButtonTitle"
             },
             {
               "name": "page-number-title-template",
@@ -28851,8 +28829,7 @@
               },
               "default": "'Page {n}'",
               "description": "Page number button title template",
-              "fieldName": "pageNumberTitleTemplate",
-              "propName": "pageNumberTitleTemplate"
+              "fieldName": "pageNumberTitleTemplate"
             },
             {
               "name": "previous-button-title",
@@ -28861,8 +28838,7 @@
               },
               "default": "'Previous page'",
               "description": "Previous button title",
-              "fieldName": "previousButtonTitle",
-              "propName": "previousButtonTitle"
+              "fieldName": "previousButtonTitle"
             },
             {
               "name": "total-pages",
@@ -28871,8 +28847,7 @@
               },
               "default": "5",
               "description": "Total number of pages",
-              "fieldName": "totalPages",
-              "propName": "totalPages"
+              "fieldName": "totalPages"
             }
           ],
           "superclass": {
@@ -33966,12 +33941,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -34110,12 +34085,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -34713,11 +34688,11 @@
               },
               "default": "false",
               "description": "Focus on the radio on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CoreRadio"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "checked",
@@ -34786,11 +34761,11 @@
                 "text": "boolean | undefined"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CoreRadio"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "value",
@@ -37198,8 +37173,7 @@
               },
               "default": "false",
               "description": "Determines whether editor should grow vertically to accomodate contents.",
-              "fieldName": "autoGrow",
-              "propName": "autoGrow"
+              "fieldName": "autoGrow"
             },
             {
               "name": "built-in-alignment-center-name",
@@ -37208,8 +37182,7 @@
               },
               "default": "'Center align'",
               "description": "Name for the built-in alignment tool's \"Center align\" item.",
-              "fieldName": "builtInAlignmentCenterName",
-              "propName": "builtInAlignmentCenterName"
+              "fieldName": "builtInAlignmentCenterName"
             },
             {
               "name": "built-in-alignment-label",
@@ -37218,8 +37191,7 @@
               },
               "default": "'Alignment'",
               "description": "Label for the built-in alignment tool.",
-              "fieldName": "builtInAlignmentLabel",
-              "propName": "builtInAlignmentLabel"
+              "fieldName": "builtInAlignmentLabel"
             },
             {
               "name": "built-in-alignment-left-name",
@@ -37228,8 +37200,7 @@
               },
               "default": "'Left align'",
               "description": "Name for the built-in alignment tool's \"Left align\" item.",
-              "fieldName": "builtInAlignmentLeftName",
-              "propName": "builtInAlignmentLeftName"
+              "fieldName": "builtInAlignmentLeftName"
             },
             {
               "name": "built-in-alignment-right-name",
@@ -37238,8 +37209,7 @@
               },
               "default": "'Right align'",
               "description": "Name for the built-in alignment tool's \"Right align\" item.",
-              "fieldName": "builtInAlignmentRightName",
-              "propName": "builtInAlignmentRightName"
+              "fieldName": "builtInAlignmentRightName"
             },
             {
               "name": "built-in-bold-label",
@@ -37248,8 +37218,7 @@
               },
               "default": "'Bold'",
               "description": "Label for the built-in bold tool.",
-              "fieldName": "builtInBoldLabel",
-              "propName": "builtInBoldLabel"
+              "fieldName": "builtInBoldLabel"
             },
             {
               "name": "built-in-clear-formatting-label",
@@ -37258,8 +37227,7 @@
               },
               "default": "'Clear Formatting'",
               "description": "Label for the built-in clear formatting tool.",
-              "fieldName": "builtInClearFormattingLabel",
-              "propName": "builtInClearFormattingLabel"
+              "fieldName": "builtInClearFormattingLabel"
             },
             {
               "name": "built-in-code-label",
@@ -37268,8 +37236,7 @@
               },
               "default": "'Code'",
               "description": "Label for the built-in code tool.",
-              "fieldName": "builtInCodeLabel",
-              "propName": "builtInCodeLabel"
+              "fieldName": "builtInCodeLabel"
             },
             {
               "name": "built-in-font-color-label",
@@ -37278,8 +37245,7 @@
               },
               "default": "'Font Color'",
               "description": "Label for the built-in font color tool.",
-              "fieldName": "builtInFontColorLabel",
-              "propName": "builtInFontColorLabel"
+              "fieldName": "builtInFontColorLabel"
             },
             {
               "name": "built-in-font-color-standard-name",
@@ -37288,8 +37254,7 @@
               },
               "default": "'Standard colors'",
               "description": "Name for the built-in font color tool's \"Standard colors\" palette header.",
-              "fieldName": "builtInFontColorStandardName",
-              "propName": "builtInFontColorStandardName"
+              "fieldName": "builtInFontColorStandardName"
             },
             {
               "name": "built-in-font-color-theme-name",
@@ -37298,8 +37263,7 @@
               },
               "default": "'Theme colors'",
               "description": "Name for the built-in font color tool's \"Theme colors\" palette header.",
-              "fieldName": "builtInFontColorThemeName",
-              "propName": "builtInFontColorThemeName"
+              "fieldName": "builtInFontColorThemeName"
             },
             {
               "name": "built-in-font-name-label",
@@ -37308,8 +37272,7 @@
               },
               "default": "'Font Name'",
               "description": "Label for the built-in font name tool.",
-              "fieldName": "builtInFontNameLabel",
-              "propName": "builtInFontNameLabel"
+              "fieldName": "builtInFontNameLabel"
             },
             {
               "name": "built-in-font-size-label",
@@ -37318,8 +37281,7 @@
               },
               "default": "'Font Size'",
               "description": "Label for the built-in font size tool.",
-              "fieldName": "builtInFontSizeLabel",
-              "propName": "builtInFontSizeLabel"
+              "fieldName": "builtInFontSizeLabel"
             },
             {
               "name": "built-in-header-header-prefix",
@@ -37328,8 +37290,7 @@
               },
               "default": "'Header'",
               "description": "Name for the built-in header tool's \"Header\" prefix.",
-              "fieldName": "builtInHeaderHeaderPrefix",
-              "propName": "builtInHeaderHeaderPrefix"
+              "fieldName": "builtInHeaderHeaderPrefix"
             },
             {
               "name": "built-in-header-label",
@@ -37338,8 +37299,7 @@
               },
               "default": "'Header'",
               "description": "Label for the built-in header tool.",
-              "fieldName": "builtInHeaderLabel",
-              "propName": "builtInHeaderLabel"
+              "fieldName": "builtInHeaderLabel"
             },
             {
               "name": "built-in-header-normal-text-name",
@@ -37348,8 +37308,7 @@
               },
               "default": "'Normal Text'",
               "description": "Name for the built-in header tool's \"Normal Text\" item.",
-              "fieldName": "builtInHeaderNormalTextName",
-              "propName": "builtInHeaderNormalTextName"
+              "fieldName": "builtInHeaderNormalTextName"
             },
             {
               "name": "built-in-highlight-label",
@@ -37358,8 +37317,7 @@
               },
               "default": "'Highlight'",
               "description": "Label for the built-in highlight tool.",
-              "fieldName": "builtInHighlightLabel",
-              "propName": "builtInHighlightLabel"
+              "fieldName": "builtInHighlightLabel"
             },
             {
               "name": "built-in-indent-label",
@@ -37368,8 +37326,7 @@
               },
               "default": "'Indent'",
               "description": "Label for the built-in indent tool.",
-              "fieldName": "builtInIndentLabel",
-              "propName": "builtInIndentLabel"
+              "fieldName": "builtInIndentLabel"
             },
             {
               "name": "built-in-italic-label",
@@ -37378,8 +37335,7 @@
               },
               "default": "'Italic'",
               "description": "Label for the built-in italic tool.",
-              "fieldName": "builtInItalicLabel",
-              "propName": "builtInItalicLabel"
+              "fieldName": "builtInItalicLabel"
             },
             {
               "name": "built-in-link-apply-btn-text",
@@ -37388,8 +37344,7 @@
               },
               "default": "'Apply'",
               "description": "Text for the built-in link tool's \"Apply\" button.",
-              "fieldName": "builtInLinkApplyBtnText",
-              "propName": "builtInLinkApplyBtnText"
+              "fieldName": "builtInLinkApplyBtnText"
             },
             {
               "name": "built-in-link-cancel-btn-text",
@@ -37398,8 +37353,7 @@
               },
               "default": "'Cancel'",
               "description": "Text for the built-in link tool's \"Cancel\" button.",
-              "fieldName": "builtInLinkCancelBtnText",
-              "propName": "builtInLinkCancelBtnText"
+              "fieldName": "builtInLinkCancelBtnText"
             },
             {
               "name": "built-in-link-display-text-field-label",
@@ -37408,8 +37362,7 @@
               },
               "default": "'Display text'",
               "description": "Label for the built-in link tool's \"Display text\" field.",
-              "fieldName": "builtInLinkDisplayTextFieldLabel",
-              "propName": "builtInLinkDisplayTextFieldLabel"
+              "fieldName": "builtInLinkDisplayTextFieldLabel"
             },
             {
               "name": "built-in-link-display-text-field-placeholder",
@@ -37418,8 +37371,7 @@
               },
               "default": "'Enter display text'",
               "description": "Placeholder for the built-in link tool's \"Display text\" field.",
-              "fieldName": "builtInLinkDisplayTextFieldPlaceholder",
-              "propName": "builtInLinkDisplayTextFieldPlaceholder"
+              "fieldName": "builtInLinkDisplayTextFieldPlaceholder"
             },
             {
               "name": "built-in-link-edit-label",
@@ -37428,8 +37380,7 @@
               },
               "default": "'Edit Link'",
               "description": "Label for the built-in link tool (existing link).",
-              "fieldName": "builtInLinkEditLabel",
-              "propName": "builtInLinkEditLabel"
+              "fieldName": "builtInLinkEditLabel"
             },
             {
               "name": "built-in-link-label",
@@ -37438,8 +37389,7 @@
               },
               "default": "'Insert Link'",
               "description": "Label for the built-in link tool (new link).",
-              "fieldName": "builtInLinkLabel",
-              "propName": "builtInLinkLabel"
+              "fieldName": "builtInLinkLabel"
             },
             {
               "name": "built-in-link-new-tab-label",
@@ -37448,8 +37398,7 @@
               },
               "default": "'Open link in new tab'",
               "description": "Label for the built-in link tool's new tab checkbox.",
-              "fieldName": "builtInLinkNewTabLabel",
-              "propName": "builtInLinkNewTabLabel"
+              "fieldName": "builtInLinkNewTabLabel"
             },
             {
               "name": "built-in-link-remove-btn-text",
@@ -37458,8 +37407,7 @@
               },
               "default": "'Remove'",
               "description": "Text for the built-in link tool's \"Remove\" button.",
-              "fieldName": "builtInLinkRemoveBtnText",
-              "propName": "builtInLinkRemoveBtnText"
+              "fieldName": "builtInLinkRemoveBtnText"
             },
             {
               "name": "built-in-link-url-field-label",
@@ -37468,8 +37416,7 @@
               },
               "default": "'URL'",
               "description": "Label for the built-in link tool's URL field.",
-              "fieldName": "builtInLinkUrlFieldLabel",
-              "propName": "builtInLinkUrlFieldLabel"
+              "fieldName": "builtInLinkUrlFieldLabel"
             },
             {
               "name": "built-in-link-url-field-placeholder",
@@ -37478,8 +37425,7 @@
               },
               "default": "'Enter full web address'",
               "description": "Placeholder for the built-in link tool's URL field.",
-              "fieldName": "builtInLinkUrlFieldPlaceholder",
-              "propName": "builtInLinkUrlFieldPlaceholder"
+              "fieldName": "builtInLinkUrlFieldPlaceholder"
             },
             {
               "name": "built-in-ordered-list-label",
@@ -37488,8 +37434,7 @@
               },
               "default": "'Numbered List'",
               "description": "Label for the built-in ordered list tool.",
-              "fieldName": "builtInOrderedListLabel",
-              "propName": "builtInOrderedListLabel"
+              "fieldName": "builtInOrderedListLabel"
             },
             {
               "name": "built-in-outdent-label",
@@ -37498,8 +37443,7 @@
               },
               "default": "'Outdent'",
               "description": "Label for the built-in outdent tool.",
-              "fieldName": "builtInOutdentLabel",
-              "propName": "builtInOutdentLabel"
+              "fieldName": "builtInOutdentLabel"
             },
             {
               "name": "built-in-quote-label",
@@ -37508,8 +37452,7 @@
               },
               "default": "'Quote'",
               "description": "Label for the built-in quote tool.",
-              "fieldName": "builtInQuoteLabel",
-              "propName": "builtInQuoteLabel"
+              "fieldName": "builtInQuoteLabel"
             },
             {
               "name": "built-in-redo-label",
@@ -37518,8 +37461,7 @@
               },
               "default": "'Redo'",
               "description": "Label for the built-in redo tool.",
-              "fieldName": "builtInRedoLabel",
-              "propName": "builtInRedoLabel"
+              "fieldName": "builtInRedoLabel"
             },
             {
               "name": "built-in-strikethrough-label",
@@ -37528,8 +37470,7 @@
               },
               "default": "'Strikethrough'",
               "description": "Label for the built-in strikethrough tool.",
-              "fieldName": "builtInStrikethroughLabel",
-              "propName": "builtInStrikethroughLabel"
+              "fieldName": "builtInStrikethroughLabel"
             },
             {
               "name": "built-in-subscript-label",
@@ -37538,8 +37479,7 @@
               },
               "default": "'Subscript'",
               "description": "Label for the built-in subscript tool.",
-              "fieldName": "builtInSubscriptLabel",
-              "propName": "builtInSubscriptLabel"
+              "fieldName": "builtInSubscriptLabel"
             },
             {
               "name": "built-in-superscript-label",
@@ -37548,8 +37488,7 @@
               },
               "default": "'Superscript'",
               "description": "Label for the built-in superscript tool.",
-              "fieldName": "builtInSuperscriptLabel",
-              "propName": "builtInSuperscriptLabel"
+              "fieldName": "builtInSuperscriptLabel"
             },
             {
               "name": "built-in-underline-label",
@@ -37558,8 +37497,7 @@
               },
               "default": "'Underline'",
               "description": "Label for the built-in underline tool.",
-              "fieldName": "builtInUnderlineLabel",
-              "propName": "builtInUnderlineLabel"
+              "fieldName": "builtInUnderlineLabel"
             },
             {
               "name": "built-in-undo-label",
@@ -37568,8 +37506,7 @@
               },
               "default": "'Undo'",
               "description": "Label for the built-in undo tool.",
-              "fieldName": "builtInUndoLabel",
-              "propName": "builtInUndoLabel"
+              "fieldName": "builtInUndoLabel"
             },
             {
               "name": "built-in-unordered-list-label",
@@ -37578,8 +37515,7 @@
               },
               "default": "'Bulleted List'",
               "description": "Label for the built-in unordered list tool.",
-              "fieldName": "builtInUnorderedListLabel",
-              "propName": "builtInUnorderedListLabel"
+              "fieldName": "builtInUnorderedListLabel"
             },
             {
               "name": "editor",
@@ -37587,8 +37523,7 @@
                 "text": "Editor | undefined"
               },
               "description": "The tiptap editor instance.",
-              "fieldName": "editor",
-              "propName": "editor"
+              "fieldName": "editor"
             },
             {
               "name": "exclude-all-built-ins",
@@ -37597,8 +37532,7 @@
               },
               "default": "false",
               "description": "Excludes all built-in tools.",
-              "fieldName": "excludeAllBuiltIns",
-              "propName": "excludeAllBuiltIns"
+              "fieldName": "excludeAllBuiltIns"
             },
             {
               "name": "exclude-built-in-alignment",
@@ -37607,8 +37541,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in alignment tool.",
-              "fieldName": "excludeBuiltInAlignment",
-              "propName": "excludeBuiltInAlignment"
+              "fieldName": "excludeBuiltInAlignment"
             },
             {
               "name": "exclude-built-in-bold",
@@ -37617,8 +37550,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in bold tool.",
-              "fieldName": "excludeBuiltInBold",
-              "propName": "excludeBuiltInBold"
+              "fieldName": "excludeBuiltInBold"
             },
             {
               "name": "exclude-built-in-clear-formatting",
@@ -37627,8 +37559,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in clear formatting tool.",
-              "fieldName": "excludeBuiltInClearFormatting",
-              "propName": "excludeBuiltInClearFormatting"
+              "fieldName": "excludeBuiltInClearFormatting"
             },
             {
               "name": "exclude-built-in-code",
@@ -37637,8 +37568,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in code tool.",
-              "fieldName": "excludeBuiltInCode",
-              "propName": "excludeBuiltInCode"
+              "fieldName": "excludeBuiltInCode"
             },
             {
               "name": "exclude-built-in-font-color",
@@ -37647,8 +37577,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in font color tool.",
-              "fieldName": "excludeBuiltInFontColor",
-              "propName": "excludeBuiltInFontColor"
+              "fieldName": "excludeBuiltInFontColor"
             },
             {
               "name": "exclude-built-in-font-name",
@@ -37657,8 +37586,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in font name tool.",
-              "fieldName": "excludeBuiltInFontName",
-              "propName": "excludeBuiltInFontName"
+              "fieldName": "excludeBuiltInFontName"
             },
             {
               "name": "exclude-built-in-font-size",
@@ -37667,8 +37595,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in font size tool.",
-              "fieldName": "excludeBuiltInFontSize",
-              "propName": "excludeBuiltInFontSize"
+              "fieldName": "excludeBuiltInFontSize"
             },
             {
               "name": "exclude-built-in-header",
@@ -37677,8 +37604,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in header tool.",
-              "fieldName": "excludeBuiltInHeader",
-              "propName": "excludeBuiltInHeader"
+              "fieldName": "excludeBuiltInHeader"
             },
             {
               "name": "exclude-built-in-highlight",
@@ -37687,8 +37613,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in highlight tool.",
-              "fieldName": "excludeBuiltInHighlight",
-              "propName": "excludeBuiltInHighlight"
+              "fieldName": "excludeBuiltInHighlight"
             },
             {
               "name": "exclude-built-in-indent",
@@ -37697,8 +37622,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in indent tool.",
-              "fieldName": "excludeBuiltInIndent",
-              "propName": "excludeBuiltInIndent"
+              "fieldName": "excludeBuiltInIndent"
             },
             {
               "name": "exclude-built-in-italic",
@@ -37707,8 +37631,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in italic tool.",
-              "fieldName": "excludeBuiltInItalic",
-              "propName": "excludeBuiltInItalic"
+              "fieldName": "excludeBuiltInItalic"
             },
             {
               "name": "exclude-built-in-link",
@@ -37717,8 +37640,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in link tool.",
-              "fieldName": "excludeBuiltInLink",
-              "propName": "excludeBuiltInLink"
+              "fieldName": "excludeBuiltInLink"
             },
             {
               "name": "exclude-built-in-ordered-list",
@@ -37727,8 +37649,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in ordered list tool.",
-              "fieldName": "excludeBuiltInOrderedList",
-              "propName": "excludeBuiltInOrderedList"
+              "fieldName": "excludeBuiltInOrderedList"
             },
             {
               "name": "exclude-built-in-outdent",
@@ -37737,8 +37658,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in outdent tool.",
-              "fieldName": "excludeBuiltInOutdent",
-              "propName": "excludeBuiltInOutdent"
+              "fieldName": "excludeBuiltInOutdent"
             },
             {
               "name": "exclude-built-in-quote",
@@ -37747,8 +37667,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in quote tool.",
-              "fieldName": "excludeBuiltInQuote",
-              "propName": "excludeBuiltInQuote"
+              "fieldName": "excludeBuiltInQuote"
             },
             {
               "name": "exclude-built-in-redo",
@@ -37757,8 +37676,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in redo tool.",
-              "fieldName": "excludeBuiltInRedo",
-              "propName": "excludeBuiltInRedo"
+              "fieldName": "excludeBuiltInRedo"
             },
             {
               "name": "exclude-built-in-strikethrough",
@@ -37767,8 +37685,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in strikethrough tool.",
-              "fieldName": "excludeBuiltInStrikethrough",
-              "propName": "excludeBuiltInStrikethrough"
+              "fieldName": "excludeBuiltInStrikethrough"
             },
             {
               "name": "exclude-built-in-subscript",
@@ -37777,8 +37694,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in subscript tool.",
-              "fieldName": "excludeBuiltInSubscript",
-              "propName": "excludeBuiltInSubscript"
+              "fieldName": "excludeBuiltInSubscript"
             },
             {
               "name": "exclude-built-in-superscript",
@@ -37787,8 +37703,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in superscript tool.",
-              "fieldName": "excludeBuiltInSuperscript",
-              "propName": "excludeBuiltInSuperscript"
+              "fieldName": "excludeBuiltInSuperscript"
             },
             {
               "name": "exclude-built-in-underline",
@@ -37797,8 +37712,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in underline tool.",
-              "fieldName": "excludeBuiltInUnderline",
-              "propName": "excludeBuiltInUnderline"
+              "fieldName": "excludeBuiltInUnderline"
             },
             {
               "name": "exclude-built-in-undo",
@@ -37807,8 +37721,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in undo tool.",
-              "fieldName": "excludeBuiltInUndo",
-              "propName": "excludeBuiltInUndo"
+              "fieldName": "excludeBuiltInUndo"
             },
             {
               "name": "exclude-built-in-unordered-list",
@@ -37817,8 +37730,7 @@
               },
               "default": "false",
               "description": "Excludes the built-in unordered list tool.",
-              "fieldName": "excludeBuiltInUnorderedList",
-              "propName": "excludeBuiltInUnorderedList"
+              "fieldName": "excludeBuiltInUnorderedList"
             },
             {
               "name": "fontNames",
@@ -37827,8 +37739,7 @@
               },
               "default": "[\n    'Arial',\n    'Calibri',\n    'Consolas',\n    'Courier New',\n    'Georgia',\n    'Segoe UI',\n    'Tahoma',\n    'Times New Roman',\n    'Trebuchet MS',\n    'Verdana',\n  ]",
               "description": "Set of available fonts in the built-in font name tool menu.",
-              "fieldName": "fontNames",
-              "propName": "fontnames"
+              "fieldName": "fontNames"
             },
             {
               "name": "highlightColors",
@@ -37837,8 +37748,7 @@
               },
               "default": "[\n    { name: 'Yellow', hex: '#FFFF00' },\n    { name: 'Bright Green', hex: '#00FF00' },\n    { name: 'Cyan', hex: '#00FFFF' },\n    { name: 'Magenta', hex: '#FF00FF' },\n    { name: 'Blue', hex: '#0000FF' },\n    { name: 'Red', hex: '#FF0000' },\n    { name: 'Dark Blue', hex: '#000080' },\n    { name: 'Teal', hex: '#008080' },\n    { name: 'Green', hex: '#008000' },\n    { name: 'Purple', hex: '#800080' },\n    { name: 'Dark Red', hex: '#800000' },\n    { name: 'Olive', hex: '#808000' },\n    { name: 'Gray', hex: '#808080' },\n    { name: 'Light Gray', hex: '#D3D3D3' },\n    { name: 'Black', hex: '#000000' },\n  ]",
               "description": "Set of available colors in the built-in highlight tool menu.",
-              "fieldName": "highlightColors",
-              "propName": "highlightcolors"
+              "fieldName": "highlightColors"
             },
             {
               "name": "shortcut-cmd-text",
@@ -37847,8 +37757,7 @@
               },
               "default": "'Cmd'",
               "description": "String to use instead of \"Cmd\" when displaying MacOS keyboard shortcuts.",
-              "fieldName": "shortcutCmdString",
-              "propName": "shortcutCmdText"
+              "fieldName": "shortcutCmdString"
             },
             {
               "name": "shortcut-ctrl-text",
@@ -37857,8 +37766,7 @@
               },
               "default": "'Ctrl'",
               "description": "String to use instead of \"Ctrl\" when displaying Windows keyboard shortcuts.",
-              "fieldName": "shortcutCtrlString",
-              "propName": "shortcutCtrlText"
+              "fieldName": "shortcutCtrlString"
             },
             {
               "name": "shortcut-shift-text",
@@ -37867,8 +37775,7 @@
               },
               "default": "'Shift'",
               "description": "String to use instead of \"Shift\" when displaying keyboard shortcuts.",
-              "fieldName": "shortcutShiftString",
-              "propName": "shortcutShiftText"
+              "fieldName": "shortcutShiftString"
             },
             {
               "name": "shortcut-tab-text",
@@ -37877,8 +37784,7 @@
               },
               "default": "'Tab'",
               "description": "String to use instead of \"Tab\" when displaying keyboard shortcuts.",
-              "fieldName": "shortcutTabString",
-              "propName": "shortcutTabText"
+              "fieldName": "shortcutTabString"
             },
             {
               "name": "standardColors",
@@ -37887,8 +37793,7 @@
               },
               "default": "[\n    { name: 'Red', hex: '#FF0000' },\n    { name: 'Orange', hex: '#ED7D31' },\n    { name: 'Yellow', hex: '#FFFF00' },\n    { name: 'Green', hex: '#00B050' },\n    { name: 'Light Blue', hex: '#00B0F0' },\n    { name: 'Dark Blue', hex: '#002060' },\n    { name: 'Purple', hex: '#7030A0' },\n    { name: 'Black', hex: '#000000' },\n  ]",
               "description": "Set of available standard colors in the built-in font color tool menu.",
-              "fieldName": "standardColors",
-              "propName": "standardcolors"
+              "fieldName": "standardColors"
             },
             {
               "name": "themeColors",
@@ -37897,14 +37802,12 @@
               },
               "default": "[\n    { name: 'White', hex: '#FFFFFF' },\n    { name: 'Very Light Blue-Gray', hex: '#EDEDED' },\n    { name: 'Very Light Blue', hex: '#DEEBF7' },\n    { name: 'Very Light Orange', hex: '#FBE5D6' },\n    { name: 'Very Light Yellow', hex: '#FFF2CC' },\n    { name: 'Very Light Green', hex: '#E2F0D9' },\n    { name: 'Very Light Purple', hex: '#EADCF8' },\n    { name: 'Pale', hex: '#D6E5F6' },\n    { name: 'Light Gray', hex: '#F2F2F2' },\n    { name: 'Light Blue-Gray', hex: '#D0CECE' },\n    { name: 'Light Blue', hex: '#BDD7EE' },\n    { name: 'Light Orange', hex: '#F8CBAD' },\n    { name: 'Light Yellow', hex: '#FFE699' },\n    { name: 'Light Green', hex: '#C6E0B4' },\n    { name: 'Light Purple', hex: '#D5B4F1' },\n    { name: 'Aqua', hex: '#9EC5EA' },\n    { name: 'Gray', hex: '#D9D9D9' },\n    { name: 'Blue-Gray', hex: '#A6A6A6' },\n    { name: 'Medium Blue', hex: '#5B9BD5' },\n    { name: 'Orange', hex: '#ED7D31' },\n    { name: 'Yellow', hex: '#FFC000' },\n    { name: 'Green', hex: '#70AD47' },\n    { name: 'Purple', hex: '#A64DFF' },\n    { name: 'Cobalt', hex: '#0563C1' },\n    { name: 'Medium Gray', hex: '#7F7F7F' },\n    { name: 'Dark Gray-Blue', hex: '#595959' },\n    { name: 'Dark Blue', hex: '#2E75B6' },\n    { name: 'Dark Orange', hex: '#C65911' },\n    { name: 'Dark Yellow', hex: '#BF8F00' },\n    { name: 'Dark Green', hex: '#548235' },\n    { name: 'Dark Purple', hex: '#7030A0' },\n    { name: 'Teal', hex: '#024A93' },\n    { name: 'Black', hex: '#323130' },\n    { name: 'Very Dark Gray-Blue', hex: '#1F1F1F' },\n    { name: 'Very Dark Blue', hex: '#1F4E79' },\n    { name: 'Vary Dark Orange-Brown', hex: '#833C0C' },\n    { name: 'Very Dark Brown-Yellow', hex: '#7F6000' },\n    { name: 'Very Dark Green', hex: '#375623' },\n    { name: 'Indigo', hex: '#3F1F63' },\n    { name: 'Very Dark Navy', hex: '#01315F' },\n  ]",
               "description": "Set of available theme colors in the built-in font color tool menu.",
-              "fieldName": "themeColors",
-              "propName": "themecolors"
+              "fieldName": "themeColors"
             },
             {
               "name": "value",
               "description": "Replaces editor content with the provided HTML.",
-              "fieldName": "value",
-              "propName": "value"
+              "fieldName": "value"
             },
             {
               "name": "appearance",
@@ -37938,11 +37841,11 @@
               },
               "default": "'none'",
               "description": "Controls whether and how text input is automatically capitalized as it is entered/edited by the user.",
-              "fieldName": "autoCapitalize",
+              "fieldName": "autocapitalize",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "autoCapitalize"
+              "propName": "autocapitalize"
             },
             {
               "name": "autocomplete",
@@ -37950,11 +37853,11 @@
                 "text": "'off' | 'on' | undefined"
               },
               "description": "This attribute specifies whether the browser can automatically fill in the control's value.",
-              "fieldName": "autoComplete",
+              "fieldName": "autocomplete",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "autoComplete"
+              "propName": "autocomplete"
             },
             {
               "name": "autofocus",
@@ -37963,12 +37866,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -38002,11 +37905,11 @@
                 "text": "'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send' | undefined"
               },
               "description": "Used to customize the label or icon of the Enter key on virtual keyboards.",
-              "fieldName": "enterKeyHint",
+              "fieldName": "enterkeyhint",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "enterKeyHint"
+              "propName": "enterkeyhint"
             },
             {
               "name": "error-message",
@@ -38054,11 +37957,11 @@
                 "text": "'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url' | undefined"
               },
               "description": "Hints at the type of data that might be entered by the user while editing the element or its contents.",
-              "fieldName": "inputMode",
+              "fieldName": "inputmode",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "inputMode"
+              "propName": "inputmode"
             },
             {
               "name": "invalid",
@@ -38106,11 +38009,11 @@
                 "text": "number | undefined"
               },
               "description": "The maximum length of input that will be considered valid.",
-              "fieldName": "maxLength",
+              "fieldName": "maxlength",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "maxLength"
+              "propName": "maxlength"
             },
             {
               "name": "minlength",
@@ -38118,11 +38021,11 @@
                 "text": "number | undefined"
               },
               "description": "The minimum length of input that will be considered valid.",
-              "fieldName": "minLength",
+              "fieldName": "minlength",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "minLength"
+              "propName": "minlength"
             },
             {
               "name": "name",
@@ -38155,12 +38058,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -40176,11 +40079,11 @@
               },
               "default": "'off'",
               "description": "Controls whether and how text input is automatically capitalized as it is entered/edited by the user.",
-              "fieldName": "autoCapitalize",
+              "fieldName": "autocapitalize",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "autoCapitalize"
+              "propName": "autocapitalize"
             },
             {
               "name": "autocomplete",
@@ -40188,11 +40091,11 @@
                 "text": "string | undefined"
               },
               "description": "Permission the user agent has to provide automated assistance in filling out form field values and the type of\ninformation expected in the field.",
-              "fieldName": "autoComplete",
+              "fieldName": "autocomplete",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "autoComplete"
+              "propName": "autocomplete"
             },
             {
               "name": "autofocus",
@@ -40201,12 +40104,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -40240,11 +40143,11 @@
                 "text": "'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send' | undefined"
               },
               "description": "Used to customize the label or icon of the Enter key on virtual keyboards.",
-              "fieldName": "enterKeyHint",
+              "fieldName": "enterkeyhint",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "enterKeyHint"
+              "propName": "enterkeyhint"
             },
             {
               "name": "error-message",
@@ -40292,11 +40195,11 @@
                 "text": "'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url' | undefined"
               },
               "description": "Hints at the type of data that might be entered by the user while editing the element or its contents.",
-              "fieldName": "inputMode",
+              "fieldName": "inputmode",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "inputMode"
+              "propName": "inputmode"
             },
             {
               "name": "invalid",
@@ -40356,11 +40259,11 @@
                 "text": "number | undefined"
               },
               "description": "The input's maxlength attribute.",
-              "fieldName": "maxLength",
+              "fieldName": "maxlength",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "maxLength"
+              "propName": "maxlength"
             },
             {
               "name": "min",
@@ -40380,11 +40283,11 @@
                 "text": "number | undefined"
               },
               "description": "The input's minlength attribute.",
-              "fieldName": "minLength",
+              "fieldName": "minlength",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "minLength"
+              "propName": "minlength"
             },
             {
               "name": "name",
@@ -40429,12 +40332,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -40457,11 +40360,11 @@
               },
               "default": "false",
               "description": "Enables spell checking on the input.",
-              "fieldName": "spellCheck",
+              "fieldName": "spellcheck",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "spellCheck"
+              "propName": "spellcheck"
             },
             {
               "name": "step",
@@ -41947,12 +41850,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -42092,12 +41995,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -44788,11 +44691,11 @@
               },
               "default": "'off'",
               "description": "Controls whether and how text input is automatically capitalized as it is entered/edited by the user.",
-              "fieldName": "autoCapitalize",
+              "fieldName": "autocapitalize",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "autoCapitalize"
+              "propName": "autocapitalize"
             },
             {
               "name": "autocomplete",
@@ -44800,11 +44703,11 @@
                 "text": "string | undefined"
               },
               "description": "Permission the user agent has to provide automated assistance in filling out form field values and the type of\ninformation expected in the field.",
-              "fieldName": "autoComplete",
+              "fieldName": "autocomplete",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "autoComplete"
+              "propName": "autocomplete"
             },
             {
               "name": "autofocus",
@@ -44813,12 +44716,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -44852,11 +44755,11 @@
                 "text": "'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send' | undefined"
               },
               "description": "Used to customize the label or icon of the Enter key on virtual keyboards.",
-              "fieldName": "enterKeyHint",
+              "fieldName": "enterkeyhint",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "enterKeyHint"
+              "propName": "enterkeyhint"
             },
             {
               "name": "error-message",
@@ -44904,11 +44807,11 @@
                 "text": "'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url' | undefined"
               },
               "description": "Hints at the type of data that might be entered by the user while editing the element or its contents.",
-              "fieldName": "inputMode",
+              "fieldName": "inputmode",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "inputMode"
+              "propName": "inputmode"
             },
             {
               "name": "invalid",
@@ -44956,11 +44859,11 @@
                 "text": "number | undefined"
               },
               "description": "The input's maxlength attribute.",
-              "fieldName": "maxLength",
+              "fieldName": "maxlength",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "maxLength"
+              "propName": "maxlength"
             },
             {
               "name": "minlength",
@@ -44968,11 +44871,11 @@
                 "text": "number | undefined"
               },
               "description": "The input's minlength attribute.",
-              "fieldName": "minLength",
+              "fieldName": "minlength",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "minLength"
+              "propName": "minlength"
             },
             {
               "name": "name",
@@ -45017,12 +44920,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -45045,11 +44948,11 @@
               },
               "default": "false",
               "description": "Enables spell checking on the input.",
-              "fieldName": "spellCheck",
+              "fieldName": "spellcheck",
               "inheritedFrom": {
                 "name": "CoreInput"
               },
-              "propName": "spellCheck"
+              "propName": "spellcheck"
             },
             {
               "name": "value",
@@ -46934,12 +46837,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "checked",
@@ -47078,12 +46981,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",
@@ -49238,11 +49141,11 @@
               },
               "default": "false",
               "description": "Auto focuses the component on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -52777,11 +52680,11 @@
               },
               "default": "'none'",
               "description": "Controls whether and how text input is automatically capitalized as it is entered/edited by the user.",
-              "fieldName": "autoCapitalize",
+              "fieldName": "autocapitalize",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "autoCapitalize"
+              "propName": "autocapitalize"
             },
             {
               "name": "autocomplete",
@@ -52789,11 +52692,11 @@
                 "text": "'off' | 'on' | undefined"
               },
               "description": "This attribute specifies whether the browser can automatically fill in the control's value.",
-              "fieldName": "autoComplete",
+              "fieldName": "autocomplete",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "autoComplete"
+              "propName": "autocomplete"
             },
             {
               "name": "autofocus",
@@ -52802,12 +52705,12 @@
               },
               "default": "false",
               "description": "Focus on the input on page load.",
-              "fieldName": "autoFocus",
+              "fieldName": "autofocus",
               "inheritedFrom": {
                 "name": "CharmFocusableElement",
                 "module": "src/base/focusable-element/charm-focusable-element.ts"
               },
-              "propName": "autoFocus"
+              "propName": "autofocus"
             },
             {
               "name": "dir",
@@ -52841,11 +52744,11 @@
                 "text": "'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send' | undefined"
               },
               "description": "Used to customize the label or icon of the Enter key on virtual keyboards.",
-              "fieldName": "enterKeyHint",
+              "fieldName": "enterkeyhint",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "enterKeyHint"
+              "propName": "enterkeyhint"
             },
             {
               "name": "error-message",
@@ -52893,11 +52796,11 @@
                 "text": "'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url' | undefined"
               },
               "description": "Hints at the type of data that might be entered by the user while editing the element or its contents.",
-              "fieldName": "inputMode",
+              "fieldName": "inputmode",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "inputMode"
+              "propName": "inputmode"
             },
             {
               "name": "invalid",
@@ -52945,11 +52848,11 @@
                 "text": "number | undefined"
               },
               "description": "The maximum length of input that will be considered valid.",
-              "fieldName": "maxLength",
+              "fieldName": "maxlength",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "maxLength"
+              "propName": "maxlength"
             },
             {
               "name": "minlength",
@@ -52957,11 +52860,11 @@
                 "text": "number | undefined"
               },
               "description": "The minimum length of input that will be considered valid.",
-              "fieldName": "minLength",
+              "fieldName": "minlength",
               "inheritedFrom": {
                 "name": "CoreTextArea"
               },
-              "propName": "minLength"
+              "propName": "minlength"
             },
             {
               "name": "name",
@@ -52994,12 +52897,12 @@
                 "text": "boolean"
               },
               "description": "Makes the input readonly.",
-              "fieldName": "readOnly",
+              "fieldName": "readonly",
               "inheritedFrom": {
                 "name": "CharmFormControlElement",
                 "module": "src/base/form-control-element/charm-form-control-element.ts"
               },
-              "propName": "readOnly"
+              "propName": "readonly"
             },
             {
               "name": "required",

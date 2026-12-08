@@ -11,6 +11,8 @@ import styles from './menu-group.styles.js';
  * @tag cui-menu-group
  * @since 1.0.0
  * @status early-release
+ *
+ * @event {CustomEvent<{ selectedItem: CuiMenuItem }>} menu-group-select - Emitted when a menu item is selected in a group.
  **/
 export class CuiMenuGroup extends FluentMenuGroup {
   public static override styles = [...super.styles, styles];

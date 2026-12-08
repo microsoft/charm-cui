@@ -153,7 +153,7 @@
     "@wc-toolkit/jsdoc-tags": "^1.1.0",
     "@wc-toolkit/jsx-types": "^1.5.2",
     "@wc-toolkit/lazy-loader": "^1.0.1",
-    "@wc-toolkit/react-wrappers": "^1.2.1",
+    "@wc-toolkit/react-wrappers": "1.2.7",
     "@wc-toolkit/storybook-helpers": "^10.0.0",
     "@wc-toolkit/type-parser": "^1.2.0",
     "@web/dev-server-esbuild": "1.0.4",

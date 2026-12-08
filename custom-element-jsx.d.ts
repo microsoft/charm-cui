@@ -341,9 +341,7 @@ export type CuiAiChatProps = {
   /** The maximum number of responses in the conversation. */
   maxResponseCount?: CuiAiChat["maxResponseCount"];
   /** The maximum number of characters allowed for the input. */
-  maxlength?: CuiAiChat["maxLength"];
-  /** The maximum number of characters allowed for the input. */
-  maxLength?: CuiAiChat["maxLength"];
+  maxlength?: CuiAiChat["maxlength"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
   "message-label"?: CuiAiChat["messageLabel"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
@@ -439,9 +437,7 @@ export type CuiAiChatSolidJsProps = {
   /** The maximum number of responses in the conversation. */
   "prop:maxResponseCount"?: CuiAiChat["maxResponseCount"];
   /** The maximum number of characters allowed for the input. */
-  "attr:maxlength"?: CuiAiChat["maxLength"];
-  /** The maximum number of characters allowed for the input. */
-  "prop:maxLength"?: CuiAiChat["maxLength"];
+  "prop:maxlength"?: CuiAiChat["maxlength"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
   "attr:message-label"?: CuiAiChat["messageLabel"];
   /** The label for the AI Chat messages for assistive technologies before reading the content of the message. */
@@ -656,9 +652,7 @@ export type CuiBreadcrumbItemProps = {
   /** The size of the breadcrumb. */
   size?: CuiBreadcrumbItem["size"];
   /** Auto focuses the component on page load. */
-  autofocus?: CuiBreadcrumbItem["autoFocus"];
-  /** Auto focuses the component on page load. */
-  autoFocus?: CuiBreadcrumbItem["autoFocus"];
+  autofocus?: CuiBreadcrumbItem["autofocus"];
   /** Sets `aria-current` on the div. */
   current?: CuiBreadcrumbItem["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -687,9 +681,7 @@ export type CuiBreadcrumbItemSolidJsProps = {
   /** The size of the breadcrumb. */
   "prop:size"?: CuiBreadcrumbItem["size"];
   /** Auto focuses the component on page load. */
-  "bool:autofocus"?: CuiBreadcrumbItem["autoFocus"];
-  /** Auto focuses the component on page load. */
-  "prop:autoFocus"?: CuiBreadcrumbItem["autoFocus"];
+  "prop:autofocus"?: CuiBreadcrumbItem["autofocus"];
   /** Sets `aria-current` on the div. */
   "prop:current"?: CuiBreadcrumbItem["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -878,9 +870,7 @@ export type CuiButtonProps = {
   /** An optional toggle that allows text to wrap. Helper for longer text scenarios. */
   allowWrap?: CuiButton["allowWrap"];
   /** Auto focuses the component on page load. */
-  autofocus?: CuiButton["autoFocus"];
-  /** Auto focuses the component on page load. */
-  autoFocus?: CuiButton["autoFocus"];
+  autofocus?: CuiButton["autofocus"];
   /** Sets "aria-current" on the internal button or link. */
   current?: CuiButton["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -953,9 +943,7 @@ export type CuiButtonSolidJsProps = {
   /** An optional toggle that allows text to wrap. Helper for longer text scenarios. */
   "prop:allowWrap"?: CuiButton["allowWrap"];
   /** Auto focuses the component on page load. */
-  "bool:autofocus"?: CuiButton["autoFocus"];
-  /** Auto focuses the component on page load. */
-  "prop:autoFocus"?: CuiButton["autoFocus"];
+  "prop:autofocus"?: CuiButton["autofocus"];
   /** Sets "aria-current" on the internal button or link. */
   "prop:current"?: CuiButton["current"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -1385,9 +1373,7 @@ export type CuiCheckboxProps = {
   /** The size of the checkbox. */
   size?: CuiCheckbox["size"];
   /** Focus on the input on page load. */
-  autofocus?: CuiCheckbox["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiCheckbox["autoFocus"];
+  autofocus?: CuiCheckbox["autofocus"];
   /** Draws the checkbox in a checked state. */
   checked?: CuiCheckbox["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -1419,9 +1405,7 @@ export type CuiCheckboxProps = {
   /** The input's name attribute. */
   name?: CuiCheckbox["name"];
   /** Makes the input readonly. */
-  readonly?: CuiCheckbox["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiCheckbox["readOnly"];
+  readonly?: CuiCheckbox["readonly"];
   /** Makes the input a required field. */
   required?: CuiCheckbox["required"];
   /** The input's value attribute. */
@@ -1445,9 +1429,7 @@ export type CuiCheckboxSolidJsProps = {
   /** The size of the checkbox. */
   "prop:size"?: CuiCheckbox["size"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiCheckbox["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiCheckbox["autoFocus"];
+  "prop:autofocus"?: CuiCheckbox["autofocus"];
   /** Draws the checkbox in a checked state. */
   "prop:checked"?: CuiCheckbox["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -1479,9 +1461,7 @@ export type CuiCheckboxSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiCheckbox["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiCheckbox["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiCheckbox["readOnly"];
+  "prop:readonly"?: CuiCheckbox["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiCheckbox["required"];
   /** The input's value attribute. */
@@ -2411,27 +2391,18 @@ export type CuiInputProps = {
   /** Controls the size of the input. */
   size?: CuiInput["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiInput["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiInput["autoCapitalize"];
+  autocapitalize?: CuiInput["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  autocomplete?: CuiInput["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  autoComplete?: CuiInput["autoComplete"];
+  autocomplete?: CuiInput["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiInput["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiInput["autoFocus"];
+  autofocus?: CuiInput["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiInput["dir"];
   /** Disables the input. */
   disabled?: CuiInput["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiInput["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiInput["enterKeyHint"];
+  enterkeyhint?: CuiInput["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiInput["errorMessage"];
   /** The input's error message. */
@@ -2445,9 +2416,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   hideLabel?: CuiInput["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiInput["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiInput["inputMode"];
+  inputmode?: CuiInput["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiInput["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -2459,15 +2428,11 @@ information expected in the field. */
   /** The input's max attribute. */
   max?: CuiInput["max"];
   /** The input's maxlength attribute. */
-  maxlength?: CuiInput["maxLength"];
-  /** The input's maxlength attribute. */
-  maxLength?: CuiInput["maxLength"];
+  maxlength?: CuiInput["maxlength"];
   /** The input's min attribute. */
   min?: CuiInput["min"];
   /** The input's minlength attribute. */
-  minlength?: CuiInput["minLength"];
-  /** The input's minlength attribute. */
-  minLength?: CuiInput["minLength"];
+  minlength?: CuiInput["minlength"];
   /** The input's name attribute. */
   name?: CuiInput["name"];
   /** A pattern to validate input against. */
@@ -2475,15 +2440,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   placeholder?: CuiInput["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiInput["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiInput["readOnly"];
+  readonly?: CuiInput["readonly"];
   /** Makes the input a required field. */
   required?: CuiInput["required"];
   /** Enables spell checking on the input. */
-  spellcheck?: CuiInput["spellCheck"];
-  /** Enables spell checking on the input. */
-  spellCheck?: CuiInput["spellCheck"];
+  spellcheck?: CuiInput["spellcheck"];
   /** The input's step attribute. */
   step?: CuiInput["step"];
   /**  */
@@ -2509,27 +2470,18 @@ export type CuiInputSolidJsProps = {
   /** Controls the size of the input. */
   "prop:size"?: CuiInput["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiInput["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiInput["autoCapitalize"];
+  "prop:autocapitalize"?: CuiInput["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  "attr:autocomplete"?: CuiInput["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  "prop:autoComplete"?: CuiInput["autoComplete"];
+  "prop:autocomplete"?: CuiInput["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiInput["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiInput["autoFocus"];
+  "prop:autofocus"?: CuiInput["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiInput["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiInput["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiInput["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiInput["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiInput["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiInput["errorMessage"];
   /** The input's error message. */
@@ -2543,9 +2495,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiInput["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiInput["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiInput["inputMode"];
+  "prop:inputmode"?: CuiInput["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiInput["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -2557,15 +2507,11 @@ information expected in the field. */
   /** The input's max attribute. */
   "prop:max"?: CuiInput["max"];
   /** The input's maxlength attribute. */
-  "attr:maxlength"?: CuiInput["maxLength"];
-  /** The input's maxlength attribute. */
-  "prop:maxLength"?: CuiInput["maxLength"];
+  "prop:maxlength"?: CuiInput["maxlength"];
   /** The input's min attribute. */
   "prop:min"?: CuiInput["min"];
   /** The input's minlength attribute. */
-  "attr:minlength"?: CuiInput["minLength"];
-  /** The input's minlength attribute. */
-  "prop:minLength"?: CuiInput["minLength"];
+  "prop:minlength"?: CuiInput["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiInput["name"];
   /** A pattern to validate input against. */
@@ -2573,15 +2519,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   "prop:placeholder"?: CuiInput["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiInput["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiInput["readOnly"];
+  "prop:readonly"?: CuiInput["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiInput["required"];
   /** Enables spell checking on the input. */
-  "bool:spellcheck"?: CuiInput["spellCheck"];
-  /** Enables spell checking on the input. */
-  "prop:spellCheck"?: CuiInput["spellCheck"];
+  "prop:spellcheck"?: CuiInput["spellcheck"];
   /** The input's step attribute. */
   "prop:step"?: CuiInput["step"];
   /**  */
@@ -2607,6 +2549,10 @@ information expected in the field. */
 
 /** `CuiMenuGroup` component event */
 export type CuiMenuGroupElementEvent<E = Event> = TypedEvent<CuiMenuGroup, E>;
+/** `menu-group-select` event type */
+export type CuiMenuGroupMenuGroupSelectElementEvent = CuiMenuGroupElementEvent<
+  CustomEvent<{ selectedItem: CuiMenuItem }>
+>;
 
 export type CuiMenuGroupProps = {
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -2616,8 +2562,8 @@ export type CuiMenuGroupProps = {
   /** Determines if the elements inside the group are selectable as "single" (only one selected at a time) or "multiple" (checkbox behavior). */
   select?: CuiMenuGroup["select"];
 
-  /** Emitted when a menu item is selected within the group. */
-  "onmenu-group-select"?: (e: CuiMenuGroupElementEvent) => void;
+  /** Emitted when a menu item is selected in a group. */
+  "onmenu-group-select"?: (e: CuiMenuGroupMenuGroupSelectElementEvent) => void;
   /** Emitted when the component is ready. */
   onready?: (e: CuiMenuGroupElementEvent) => void;
 };
@@ -2629,8 +2575,8 @@ export type CuiMenuGroupSolidJsProps = {
   "prop:heading"?: CuiMenuGroup["heading"];
   /** Determines if the elements inside the group are selectable as "single" (only one selected at a time) or "multiple" (checkbox behavior). */
   "prop:select"?: CuiMenuGroup["select"];
-  /** Emitted when a menu item is selected within the group. */
-  "on:menu-group-select"?: (e: CuiMenuGroupElementEvent) => void;
+  /** Emitted when a menu item is selected in a group. */
+  "on:menu-group-select"?: (e: CuiMenuGroupMenuGroupSelectElementEvent) => void;
   /** Emitted when the component is ready. */
   "on:ready"?: (e: CuiMenuGroupElementEvent) => void;
 
@@ -3715,9 +3661,7 @@ export type CuiRadioGroupElementEvent<E = Event> = TypedEvent<CuiRadioGroup, E>;
 
 export type CuiRadioGroupProps = {
   /** Focus on the input on page load. */
-  autofocus?: CuiRadioGroup["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiRadioGroup["autoFocus"];
+  autofocus?: CuiRadioGroup["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiRadioGroup["dir"];
   /** Disables the input. */
@@ -3747,9 +3691,7 @@ export type CuiRadioGroupProps = {
   /** The input's name attribute. */
   name?: CuiRadioGroup["name"];
   /** Makes the input readonly. */
-  readonly?: CuiRadioGroup["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiRadioGroup["readOnly"];
+  readonly?: CuiRadioGroup["readonly"];
   /** Makes the input a required field. */
   required?: CuiRadioGroup["required"];
   /** The input's value attribute. */
@@ -3769,9 +3711,7 @@ export type CuiRadioGroupProps = {
 
 export type CuiRadioGroupSolidJsProps = {
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiRadioGroup["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiRadioGroup["autoFocus"];
+  "prop:autofocus"?: CuiRadioGroup["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiRadioGroup["dir"];
   /** Disables the input. */
@@ -3801,9 +3741,7 @@ export type CuiRadioGroupSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiRadioGroup["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiRadioGroup["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiRadioGroup["readOnly"];
+  "prop:readonly"?: CuiRadioGroup["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiRadioGroup["required"];
   /** The input's value attribute. */
@@ -3830,9 +3768,7 @@ export type CuiRadioElementEvent<E = Event> = TypedEvent<CuiRadio, E>;
 
 export type CuiRadioProps = {
   /** Focus on the radio on page load. */
-  autofocus?: CuiRadio["autoFocus"];
-  /** Focus on the radio on page load. */
-  autoFocus?: CuiRadio["autoFocus"];
+  autofocus?: CuiRadio["autofocus"];
   /** This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value. */
   checked?: CuiRadio["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -3846,9 +3782,7 @@ export type CuiRadioProps = {
   /** The input's label. Alternatively, you can use the default slot. */
   label?: CuiRadio["label"];
   /** Makes the input readonly. */
-  readonly?: CuiRadio["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiRadio["readOnly"];
+  readonly?: CuiRadio["readonly"];
   /** The radio's value attribute. */
   value?: CuiRadio["value"];
   /** The layout direction of the radio. */
@@ -3866,9 +3800,7 @@ export type CuiRadioProps = {
 
 export type CuiRadioSolidJsProps = {
   /** Focus on the radio on page load. */
-  "bool:autofocus"?: CuiRadio["autoFocus"];
-  /** Focus on the radio on page load. */
-  "prop:autoFocus"?: CuiRadio["autoFocus"];
+  "prop:autofocus"?: CuiRadio["autofocus"];
   /** This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value. */
   "prop:checked"?: CuiRadio["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -3882,9 +3814,7 @@ export type CuiRadioSolidJsProps = {
   /** The input's label. Alternatively, you can use the default slot. */
   "prop:label"?: CuiRadio["label"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiRadio["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiRadio["readOnly"];
+  "prop:readonly"?: CuiRadio["readonly"];
   /** The radio's value attribute. */
   "prop:value"?: CuiRadio["value"];
   /** The layout direction of the radio. */
@@ -4192,25 +4122,17 @@ export type CuiRichTextEditorProps = {
   /** Controls the size of the text area. */
   size?: CuiRichTextEditor["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiRichTextEditor["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiRichTextEditor["autoCapitalize"];
+  autocapitalize?: CuiRichTextEditor["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autocomplete?: CuiRichTextEditor["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autoComplete?: CuiRichTextEditor["autoComplete"];
+  autocomplete?: CuiRichTextEditor["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiRichTextEditor["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiRichTextEditor["autoFocus"];
+  autofocus?: CuiRichTextEditor["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiRichTextEditor["dir"];
   /** Disables the input. */
   disabled?: CuiRichTextEditor["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiRichTextEditor["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiRichTextEditor["enterKeyHint"];
+  enterkeyhint?: CuiRichTextEditor["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiRichTextEditor["errorMessage"];
   /** The input's error message. */
@@ -4224,9 +4146,7 @@ export type CuiRichTextEditorProps = {
   /** Hides the input label and help text. */
   hideLabel?: CuiRichTextEditor["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiRichTextEditor["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiRichTextEditor["inputMode"];
+  inputmode?: CuiRichTextEditor["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiRichTextEditor["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4236,21 +4156,15 @@ export type CuiRichTextEditorProps = {
   /** The position of the label */
   labelPosition?: CuiRichTextEditor["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  maxlength?: CuiRichTextEditor["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  maxLength?: CuiRichTextEditor["maxLength"];
+  maxlength?: CuiRichTextEditor["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  minlength?: CuiRichTextEditor["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  minLength?: CuiRichTextEditor["minLength"];
+  minlength?: CuiRichTextEditor["minlength"];
   /** The input's name attribute. */
   name?: CuiRichTextEditor["name"];
   /** The textarea's placeholder text. */
   placeholder?: CuiRichTextEditor["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiRichTextEditor["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiRichTextEditor["readOnly"];
+  readonly?: CuiRichTextEditor["readonly"];
   /** Makes the input a required field. */
   required?: CuiRichTextEditor["required"];
   /** Controls how the textarea can be resized. */
@@ -4556,25 +4470,17 @@ export type CuiRichTextEditorSolidJsProps = {
   /** Controls the size of the text area. */
   "prop:size"?: CuiRichTextEditor["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiRichTextEditor["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiRichTextEditor["autoCapitalize"];
+  "prop:autocapitalize"?: CuiRichTextEditor["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "attr:autocomplete"?: CuiRichTextEditor["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "prop:autoComplete"?: CuiRichTextEditor["autoComplete"];
+  "prop:autocomplete"?: CuiRichTextEditor["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiRichTextEditor["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiRichTextEditor["autoFocus"];
+  "prop:autofocus"?: CuiRichTextEditor["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiRichTextEditor["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiRichTextEditor["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiRichTextEditor["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiRichTextEditor["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiRichTextEditor["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiRichTextEditor["errorMessage"];
   /** The input's error message. */
@@ -4588,9 +4494,7 @@ export type CuiRichTextEditorSolidJsProps = {
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiRichTextEditor["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiRichTextEditor["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiRichTextEditor["inputMode"];
+  "prop:inputmode"?: CuiRichTextEditor["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiRichTextEditor["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4600,21 +4504,15 @@ export type CuiRichTextEditorSolidJsProps = {
   /** The position of the label */
   "prop:labelPosition"?: CuiRichTextEditor["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  "attr:maxlength"?: CuiRichTextEditor["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  "prop:maxLength"?: CuiRichTextEditor["maxLength"];
+  "prop:maxlength"?: CuiRichTextEditor["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  "attr:minlength"?: CuiRichTextEditor["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  "prop:minLength"?: CuiRichTextEditor["minLength"];
+  "prop:minlength"?: CuiRichTextEditor["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiRichTextEditor["name"];
   /** The textarea's placeholder text. */
   "prop:placeholder"?: CuiRichTextEditor["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiRichTextEditor["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiRichTextEditor["readOnly"];
+  "prop:readonly"?: CuiRichTextEditor["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiRichTextEditor["required"];
   /** Controls how the textarea can be resized. */
@@ -4651,27 +4549,18 @@ export type CuiSearchBoxProps = {
   /** Controls the size of the input. */
   size?: CuiSearchBox["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiSearchBox["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiSearchBox["autoCapitalize"];
+  autocapitalize?: CuiSearchBox["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  autocomplete?: CuiSearchBox["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  autoComplete?: CuiSearchBox["autoComplete"];
+  autocomplete?: CuiSearchBox["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiSearchBox["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSearchBox["autoFocus"];
+  autofocus?: CuiSearchBox["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSearchBox["dir"];
   /** Disables the input. */
   disabled?: CuiSearchBox["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiSearchBox["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiSearchBox["enterKeyHint"];
+  enterkeyhint?: CuiSearchBox["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiSearchBox["errorMessage"];
   /** The input's error message. */
@@ -4685,9 +4574,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   hideLabel?: CuiSearchBox["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiSearchBox["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiSearchBox["inputMode"];
+  inputmode?: CuiSearchBox["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiSearchBox["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4699,15 +4586,11 @@ information expected in the field. */
   /** The input's max attribute. */
   max?: CuiSearchBox["max"];
   /** The input's maxlength attribute. */
-  maxlength?: CuiSearchBox["maxLength"];
-  /** The input's maxlength attribute. */
-  maxLength?: CuiSearchBox["maxLength"];
+  maxlength?: CuiSearchBox["maxlength"];
   /** The input's min attribute. */
   min?: CuiSearchBox["min"];
   /** The input's minlength attribute. */
-  minlength?: CuiSearchBox["minLength"];
-  /** The input's minlength attribute. */
-  minLength?: CuiSearchBox["minLength"];
+  minlength?: CuiSearchBox["minlength"];
   /** The input's name attribute. */
   name?: CuiSearchBox["name"];
   /** A pattern to validate input against. */
@@ -4715,15 +4598,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   placeholder?: CuiSearchBox["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiSearchBox["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSearchBox["readOnly"];
+  readonly?: CuiSearchBox["readonly"];
   /** Makes the input a required field. */
   required?: CuiSearchBox["required"];
   /** Enables spell checking on the input. */
-  spellcheck?: CuiSearchBox["spellCheck"];
-  /** Enables spell checking on the input. */
-  spellCheck?: CuiSearchBox["spellCheck"];
+  spellcheck?: CuiSearchBox["spellcheck"];
   /** The input's step attribute. */
   step?: CuiSearchBox["step"];
   /**  */
@@ -4753,27 +4632,18 @@ export type CuiSearchBoxSolidJsProps = {
   /** Controls the size of the input. */
   "prop:size"?: CuiSearchBox["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiSearchBox["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiSearchBox["autoCapitalize"];
+  "prop:autocapitalize"?: CuiSearchBox["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  "attr:autocomplete"?: CuiSearchBox["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  "prop:autoComplete"?: CuiSearchBox["autoComplete"];
+  "prop:autocomplete"?: CuiSearchBox["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSearchBox["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSearchBox["autoFocus"];
+  "prop:autofocus"?: CuiSearchBox["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSearchBox["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiSearchBox["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiSearchBox["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiSearchBox["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiSearchBox["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiSearchBox["errorMessage"];
   /** The input's error message. */
@@ -4787,9 +4657,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiSearchBox["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiSearchBox["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiSearchBox["inputMode"];
+  "prop:inputmode"?: CuiSearchBox["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiSearchBox["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -4801,15 +4669,11 @@ information expected in the field. */
   /** The input's max attribute. */
   "prop:max"?: CuiSearchBox["max"];
   /** The input's maxlength attribute. */
-  "attr:maxlength"?: CuiSearchBox["maxLength"];
-  /** The input's maxlength attribute. */
-  "prop:maxLength"?: CuiSearchBox["maxLength"];
+  "prop:maxlength"?: CuiSearchBox["maxlength"];
   /** The input's min attribute. */
   "prop:min"?: CuiSearchBox["min"];
   /** The input's minlength attribute. */
-  "attr:minlength"?: CuiSearchBox["minLength"];
-  /** The input's minlength attribute. */
-  "prop:minLength"?: CuiSearchBox["minLength"];
+  "prop:minlength"?: CuiSearchBox["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiSearchBox["name"];
   /** A pattern to validate input against. */
@@ -4817,15 +4681,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   "prop:placeholder"?: CuiSearchBox["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSearchBox["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSearchBox["readOnly"];
+  "prop:readonly"?: CuiSearchBox["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSearchBox["required"];
   /** Enables spell checking on the input. */
-  "bool:spellcheck"?: CuiSearchBox["spellCheck"];
-  /** Enables spell checking on the input. */
-  "prop:spellCheck"?: CuiSearchBox["spellCheck"];
+  "prop:spellcheck"?: CuiSearchBox["spellcheck"];
   /** The input's step attribute. */
   "prop:step"?: CuiSearchBox["step"];
   /**  */
@@ -4866,9 +4726,7 @@ export type CuiSelectProps = {
   /** Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute. */
   selectSize?: CuiSelect["selectSize"];
   /** Focus on the input on page load. */
-  autofocus?: CuiSelect["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSelect["autoFocus"];
+  autofocus?: CuiSelect["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSelect["dir"];
   /** Disables the input. */
@@ -4898,9 +4756,7 @@ export type CuiSelectProps = {
   /** The input's name attribute. */
   name?: CuiSelect["name"];
   /** Makes the input readonly. */
-  readonly?: CuiSelect["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSelect["readOnly"];
+  readonly?: CuiSelect["readonly"];
   /** Makes the input a required field. */
   required?: CuiSelect["required"];
   /** This attribute represents the number of rows in the list that should be visible at one time * */
@@ -4926,9 +4782,7 @@ export type CuiSelectSolidJsProps = {
   /** Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute. */
   "prop:selectSize"?: CuiSelect["selectSize"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSelect["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSelect["autoFocus"];
+  "prop:autofocus"?: CuiSelect["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSelect["dir"];
   /** Disables the input. */
@@ -4958,9 +4812,7 @@ export type CuiSelectSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiSelect["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSelect["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSelect["readOnly"];
+  "prop:readonly"?: CuiSelect["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSelect["required"];
   /** This attribute represents the number of rows in the list that should be visible at one time * */
@@ -5080,27 +4932,18 @@ export type CuiSliderProps = {
   /**  */
   type?: CuiSlider["type"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiSlider["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiSlider["autoCapitalize"];
+  autocapitalize?: CuiSlider["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  autocomplete?: CuiSlider["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  autoComplete?: CuiSlider["autoComplete"];
+  autocomplete?: CuiSlider["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiSlider["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSlider["autoFocus"];
+  autofocus?: CuiSlider["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiSlider["dir"];
   /** Disables the input. */
   disabled?: CuiSlider["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiSlider["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiSlider["enterKeyHint"];
+  enterkeyhint?: CuiSlider["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiSlider["errorMessage"];
   /** The input's error message. */
@@ -5114,9 +4957,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   hideLabel?: CuiSlider["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiSlider["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiSlider["inputMode"];
+  inputmode?: CuiSlider["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiSlider["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -5126,13 +4967,9 @@ information expected in the field. */
   /** The position of the label */
   labelPosition?: CuiSlider["labelPosition"];
   /** The input's maxlength attribute. */
-  maxlength?: CuiSlider["maxLength"];
-  /** The input's maxlength attribute. */
-  maxLength?: CuiSlider["maxLength"];
+  maxlength?: CuiSlider["maxlength"];
   /** The input's minlength attribute. */
-  minlength?: CuiSlider["minLength"];
-  /** The input's minlength attribute. */
-  minLength?: CuiSlider["minLength"];
+  minlength?: CuiSlider["minlength"];
   /** The input's name attribute. */
   name?: CuiSlider["name"];
   /** A pattern to validate input against. */
@@ -5140,15 +4977,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   placeholder?: CuiSlider["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiSlider["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSlider["readOnly"];
+  readonly?: CuiSlider["readonly"];
   /** Makes the input a required field. */
   required?: CuiSlider["required"];
   /** Enables spell checking on the input. */
-  spellcheck?: CuiSlider["spellCheck"];
-  /** Enables spell checking on the input. */
-  spellCheck?: CuiSlider["spellCheck"];
+  spellcheck?: CuiSlider["spellcheck"];
   /** The input's value attribute. */
   value?: CuiSlider["value"];
   /** Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. */
@@ -5178,27 +5011,18 @@ export type CuiSliderSolidJsProps = {
   /**  */
   "prop:type"?: CuiSlider["type"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiSlider["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiSlider["autoCapitalize"];
+  "prop:autocapitalize"?: CuiSlider["autocapitalize"];
   /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
 information expected in the field. */
-  "attr:autocomplete"?: CuiSlider["autoComplete"];
-  /** Permission the user agent has to provide automated assistance in filling out form field values and the type of
-information expected in the field. */
-  "prop:autoComplete"?: CuiSlider["autoComplete"];
+  "prop:autocomplete"?: CuiSlider["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSlider["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSlider["autoFocus"];
+  "prop:autofocus"?: CuiSlider["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiSlider["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiSlider["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiSlider["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiSlider["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiSlider["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiSlider["errorMessage"];
   /** The input's error message. */
@@ -5212,9 +5036,7 @@ information expected in the field. */
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiSlider["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiSlider["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiSlider["inputMode"];
+  "prop:inputmode"?: CuiSlider["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiSlider["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -5224,13 +5046,9 @@ information expected in the field. */
   /** The position of the label */
   "prop:labelPosition"?: CuiSlider["labelPosition"];
   /** The input's maxlength attribute. */
-  "attr:maxlength"?: CuiSlider["maxLength"];
-  /** The input's maxlength attribute. */
-  "prop:maxLength"?: CuiSlider["maxLength"];
+  "prop:maxlength"?: CuiSlider["maxlength"];
   /** The input's minlength attribute. */
-  "attr:minlength"?: CuiSlider["minLength"];
-  /** The input's minlength attribute. */
-  "prop:minLength"?: CuiSlider["minLength"];
+  "prop:minlength"?: CuiSlider["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiSlider["name"];
   /** A pattern to validate input against. */
@@ -5238,15 +5056,11 @@ information expected in the field. */
   /** The input's placeholder text. */
   "prop:placeholder"?: CuiSlider["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSlider["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSlider["readOnly"];
+  "prop:readonly"?: CuiSlider["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSlider["required"];
   /** Enables spell checking on the input. */
-  "bool:spellcheck"?: CuiSlider["spellCheck"];
-  /** Enables spell checking on the input. */
-  "prop:spellCheck"?: CuiSlider["spellCheck"];
+  "prop:spellcheck"?: CuiSlider["spellcheck"];
   /** The input's value attribute. */
   "prop:value"?: CuiSlider["value"];
   /** Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. */
@@ -5314,9 +5128,7 @@ export type CuiSwitchElementEvent<E = Event> = TypedEvent<CuiSwitch, E>;
 
 export type CuiSwitchProps = {
   /** Focus on the input on page load. */
-  autofocus?: CuiSwitch["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiSwitch["autoFocus"];
+  autofocus?: CuiSwitch["autofocus"];
   /** Draws the switch in a checked state. */
   checked?: CuiSwitch["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -5346,9 +5158,7 @@ export type CuiSwitchProps = {
   /** The input's name attribute. */
   name?: CuiSwitch["name"];
   /** Makes the input readonly. */
-  readonly?: CuiSwitch["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiSwitch["readOnly"];
+  readonly?: CuiSwitch["readonly"];
   /** Makes the input a required field. */
   required?: CuiSwitch["required"];
   /** The input's value attribute. */
@@ -5368,9 +5178,7 @@ export type CuiSwitchProps = {
 
 export type CuiSwitchSolidJsProps = {
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiSwitch["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiSwitch["autoFocus"];
+  "prop:autofocus"?: CuiSwitch["autofocus"];
   /** Draws the switch in a checked state. */
   "prop:checked"?: CuiSwitch["checked"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
@@ -5400,9 +5208,7 @@ export type CuiSwitchSolidJsProps = {
   /** The input's name attribute. */
   "prop:name"?: CuiSwitch["name"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiSwitch["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiSwitch["readOnly"];
+  "prop:readonly"?: CuiSwitch["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiSwitch["required"];
   /** The input's value attribute. */
@@ -5587,9 +5393,7 @@ export type CuiTagProps = {
   /** A Tag has three sizes */
   size?: CuiTag["size"];
   /** Auto focuses the component on page load. */
-  autofocus?: CuiTag["autoFocus"];
-  /** Auto focuses the component on page load. */
-  autoFocus?: CuiTag["autoFocus"];
+  autofocus?: CuiTag["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiTag["dir"];
 
@@ -5619,9 +5423,7 @@ export type CuiTagSolidJsProps = {
   /** A Tag has three sizes */
   "prop:size"?: CuiTag["size"];
   /** Auto focuses the component on page load. */
-  "bool:autofocus"?: CuiTag["autoFocus"];
-  /** Auto focuses the component on page load. */
-  "prop:autoFocus"?: CuiTag["autoFocus"];
+  "prop:autofocus"?: CuiTag["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiTag["dir"];
   /** custom event that indicates when the dismiss icon has been clicked */
@@ -5931,25 +5733,17 @@ export type CuiTextAreaProps = {
   /** Controls the size of the text area. */
   size?: CuiTextArea["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autocapitalize?: CuiTextArea["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  autoCapitalize?: CuiTextArea["autoCapitalize"];
+  autocapitalize?: CuiTextArea["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autocomplete?: CuiTextArea["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  autoComplete?: CuiTextArea["autoComplete"];
+  autocomplete?: CuiTextArea["autocomplete"];
   /** Focus on the input on page load. */
-  autofocus?: CuiTextArea["autoFocus"];
-  /** Focus on the input on page load. */
-  autoFocus?: CuiTextArea["autoFocus"];
+  autofocus?: CuiTextArea["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   dir?: CuiTextArea["dir"];
   /** Disables the input. */
   disabled?: CuiTextArea["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterkeyhint?: CuiTextArea["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  enterKeyHint?: CuiTextArea["enterKeyHint"];
+  enterkeyhint?: CuiTextArea["enterkeyhint"];
   /** The input's error message. */
   "error-message"?: CuiTextArea["errorMessage"];
   /** The input's error message. */
@@ -5963,9 +5757,7 @@ export type CuiTextAreaProps = {
   /** Hides the input label and help text. */
   hideLabel?: CuiTextArea["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputmode?: CuiTextArea["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  inputMode?: CuiTextArea["inputMode"];
+  inputmode?: CuiTextArea["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   invalid?: CuiTextArea["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -5975,21 +5767,15 @@ export type CuiTextAreaProps = {
   /** The position of the label */
   labelPosition?: CuiTextArea["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  maxlength?: CuiTextArea["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  maxLength?: CuiTextArea["maxLength"];
+  maxlength?: CuiTextArea["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  minlength?: CuiTextArea["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  minLength?: CuiTextArea["minLength"];
+  minlength?: CuiTextArea["minlength"];
   /** The input's name attribute. */
   name?: CuiTextArea["name"];
   /** The textarea's placeholder text. */
   placeholder?: CuiTextArea["placeholder"];
   /** Makes the input readonly. */
-  readonly?: CuiTextArea["readOnly"];
-  /** Makes the input readonly. */
-  readOnly?: CuiTextArea["readOnly"];
+  readonly?: CuiTextArea["readonly"];
   /** Makes the input a required field. */
   required?: CuiTextArea["required"];
   /** Controls how the textarea can be resized. */
@@ -6019,25 +5805,17 @@ export type CuiTextAreaSolidJsProps = {
   /** Controls the size of the text area. */
   "prop:size"?: CuiTextArea["size"];
   /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "attr:autocapitalize"?: CuiTextArea["autoCapitalize"];
-  /** Controls whether and how text input is automatically capitalized as it is entered/edited by the user. */
-  "prop:autoCapitalize"?: CuiTextArea["autoCapitalize"];
+  "prop:autocapitalize"?: CuiTextArea["autocapitalize"];
   /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "attr:autocomplete"?: CuiTextArea["autoComplete"];
-  /** This attribute specifies whether the browser can automatically fill in the control's value. */
-  "prop:autoComplete"?: CuiTextArea["autoComplete"];
+  "prop:autocomplete"?: CuiTextArea["autocomplete"];
   /** Focus on the input on page load. */
-  "bool:autofocus"?: CuiTextArea["autoFocus"];
-  /** Focus on the input on page load. */
-  "prop:autoFocus"?: CuiTextArea["autoFocus"];
+  "prop:autofocus"?: CuiTextArea["autofocus"];
   /** The dir global attribute is an enumerated attribute that indicates the directionality of the element's text. */
   "prop:dir"?: CuiTextArea["dir"];
   /** Disables the input. */
   "prop:disabled"?: CuiTextArea["disabled"];
   /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "attr:enterkeyhint"?: CuiTextArea["enterKeyHint"];
-  /** Used to customize the label or icon of the Enter key on virtual keyboards. */
-  "prop:enterKeyHint"?: CuiTextArea["enterKeyHint"];
+  "prop:enterkeyhint"?: CuiTextArea["enterkeyhint"];
   /** The input's error message. */
   "attr:error-message"?: CuiTextArea["errorMessage"];
   /** The input's error message. */
@@ -6051,9 +5829,7 @@ export type CuiTextAreaSolidJsProps = {
   /** Hides the input label and help text. */
   "prop:hideLabel"?: CuiTextArea["hideLabel"];
   /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "attr:inputmode"?: CuiTextArea["inputMode"];
-  /** Hints at the type of data that might be entered by the user while editing the element or its contents. */
-  "prop:inputMode"?: CuiTextArea["inputMode"];
+  "prop:inputmode"?: CuiTextArea["inputmode"];
   /** This will be true when the control is in an invalid state. Validity is determined by the `required` prop. */
   "prop:invalid"?: CuiTextArea["invalid"];
   /** The input's label. If you need to display HTML, you can use the `label` slot instead. */
@@ -6063,21 +5839,15 @@ export type CuiTextAreaSolidJsProps = {
   /** The position of the label */
   "prop:labelPosition"?: CuiTextArea["labelPosition"];
   /** The maximum length of input that will be considered valid. */
-  "attr:maxlength"?: CuiTextArea["maxLength"];
-  /** The maximum length of input that will be considered valid. */
-  "prop:maxLength"?: CuiTextArea["maxLength"];
+  "prop:maxlength"?: CuiTextArea["maxlength"];
   /** The minimum length of input that will be considered valid. */
-  "attr:minlength"?: CuiTextArea["minLength"];
-  /** The minimum length of input that will be considered valid. */
-  "prop:minLength"?: CuiTextArea["minLength"];
+  "prop:minlength"?: CuiTextArea["minlength"];
   /** The input's name attribute. */
   "prop:name"?: CuiTextArea["name"];
   /** The textarea's placeholder text. */
   "prop:placeholder"?: CuiTextArea["placeholder"];
   /** Makes the input readonly. */
-  "bool:readonly"?: CuiTextArea["readOnly"];
-  /** Makes the input readonly. */
-  "prop:readOnly"?: CuiTextArea["readOnly"];
+  "prop:readonly"?: CuiTextArea["readonly"];
   /** Makes the input a required field. */
   "prop:required"?: CuiTextArea["required"];
   /** Controls how the textarea can be resized. */
@@ -6545,7 +6315,7 @@ export type CustomElements = {
    * - `loading-label`/`loadingLabel`: The default progress text in loading.
    * - `loading-stop-generation-button-label`/`stopGenerationButtonLabel`: The label of the stop generation button in the loading state.
    * - `max-response-count`/`maxResponseCount`: The maximum number of responses in the conversation.
-   * - `maxlength`/`maxLength`: The maximum number of characters allowed for the input.
+   * - `maxlength`: The maximum number of characters allowed for the input.
    * - `message-label`/`messageLabel`: The label for the AI Chat messages for assistive technologies before reading the content of the message.
    * - `placeholder`: The placeholder text for the input.
    * - `prompt-guide`/`promptGuide`: Show the prompt guide button. This will also hide the refresh button.
@@ -6555,7 +6325,6 @@ export type CustomElements = {
    * - `suggestions-label`/`suggestionsLabel`: The label for the suggestions for assistive technologies before reading the content of the suggestions.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `inputCount`: The number of user inputs that have occurred in this conversation. (property only) (readonly)
-   * - `maxlength`: The maximum number of characters allowed for the input. (property only)
    * - `responseCount`: The number of responses that have occurred in this conversation. (property only) (readonly)
    * - `suggestions`: The placeholder text for the input. (property only)
    * - `transcript`: A record of the conversation. (property only)
@@ -6751,7 +6520,7 @@ export type CustomElements = {
    *
    * - `active`: Defines active state of the breadcrumb.
    * - `size`: The size of the breadcrumb.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets `aria-current` on the div.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `href`: When set, the underlying button will be rendered as an `<a>` with this `href`
@@ -6760,7 +6529,6 @@ export type CustomElements = {
    * Only applies to links.
    * - `separator`: When true, will render the separator content.
    * - `target`: Tells the browser where to open the link. Only used when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -6979,7 +6747,7 @@ export type CustomElements = {
    * - `shape`: Shape of the button
    * - `size`: Size of the button
    * - `allow-wrap`/`allowWrap`: An optional toggle that allows text to wrap. Helper for longer text scenarios.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets "aria-current" on the internal button or link.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the component on page load.
@@ -7004,7 +6772,6 @@ export type CustomElements = {
    * The type of button. When the type is `submit`, the button will submit the surrounding form. Note that the default
    * value is `button` instead of `submit`, which is opposite of how native `<button>` elements behave.
    * - `value`: An optional value for the button. Ignored when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -7423,7 +7190,7 @@ export type CustomElements = {
    *
    * - `shape`: The shape of the checkbox.
    * - `size`: The size of the checkbox.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the checkbox in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -7435,11 +7202,9 @@ export type CustomElements = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -8199,43 +7964,33 @@ export type CustomElements = {
    *
    * - `appearance`: Controls the appearance of the input.
    * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -8344,7 +8099,7 @@ export type CustomElements = {
    *
    * Events that will be emitted by the component.
    *
-   * - `menu-group-select`: Emitted when a menu item is selected within the group.
+   * - `menu-group-select`: Emitted when a menu item is selected in a group.
    * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
@@ -9230,7 +8985,7 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -9241,11 +8996,9 @@ export type CustomElements = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `layout`: How the radio items are laid out in the group.
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -9335,17 +9088,15 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the radio on page load.
+   * - `autofocus`: Focus on the radio on page load.
    * - `checked`: This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the radio.
    * - `hide-label`/`hideLabel`: Hides the input label.
    * - `label`: The input's label. Alternatively, you can use the default slot.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `value`: The radio's value attribute.
    * - `vertical`: The layout direction of the radio.
-   * - `autofocus`: Focus on the radio on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    *
    * ## Events
    *
@@ -9477,36 +9228,28 @@ export type CustomElements = {
    * - `value`: Replaces editor content with the provided HTML.
    * - `appearance`: The `appearance` prop can change how the text area is filled
    * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `textValue`: Returns the text content in the editor. (property only) (readonly)
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -9618,43 +9361,33 @@ export type CustomElements = {
    *
    * - `appearance`: Controls the appearance of the input.
    * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -9767,7 +9500,7 @@ export type CustomElements = {
    * - `appearance`: Controls the appearance of the select.
    * - `placeholder`: Placeholder text displayed when no option is selected.
    * - `select-size`/`selectSize`: Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -9778,12 +9511,10 @@ export type CustomElements = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `multiple`: This Boolean attribute indicates that multiple options can be selected in the list. *
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `size`: This attribute represents the number of rows in the list that should be visible at one time *
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -9986,39 +9717,29 @@ export type CustomElements = {
    * - `size`: The size of the slider.
    * - `step`: Stepping interval to specify the level of granularity allowed for value.
    * - `type`: undefined
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -10177,7 +9898,7 @@ export type CustomElements = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the switch in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -10188,11 +9909,9 @@ export type CustomElements = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -10501,9 +10220,8 @@ export type CustomElements = {
    * - `secondary-text`/`secondaryText`: A tag can have secondary text
    * - `shape`: A Tag can have rounded or circular shape
    * - `size`: A Tag has three sizes
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -10714,36 +10432,28 @@ export type CustomElements = {
    *
    * - `appearance`: The `appearance` prop can change how the text area is filled
    * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -11281,7 +10991,7 @@ export type CustomElementsSolidJs = {
    * - `loading-label`/`loadingLabel`: The default progress text in loading.
    * - `loading-stop-generation-button-label`/`stopGenerationButtonLabel`: The label of the stop generation button in the loading state.
    * - `max-response-count`/`maxResponseCount`: The maximum number of responses in the conversation.
-   * - `maxlength`/`maxLength`: The maximum number of characters allowed for the input.
+   * - `maxlength`: The maximum number of characters allowed for the input.
    * - `message-label`/`messageLabel`: The label for the AI Chat messages for assistive technologies before reading the content of the message.
    * - `placeholder`: The placeholder text for the input.
    * - `prompt-guide`/`promptGuide`: Show the prompt guide button. This will also hide the refresh button.
@@ -11291,7 +11001,6 @@ export type CustomElementsSolidJs = {
    * - `suggestions-label`/`suggestionsLabel`: The label for the suggestions for assistive technologies before reading the content of the suggestions.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `inputCount`: The number of user inputs that have occurred in this conversation. (property only) (readonly)
-   * - `maxlength`: The maximum number of characters allowed for the input. (property only)
    * - `responseCount`: The number of responses that have occurred in this conversation. (property only) (readonly)
    * - `suggestions`: The placeholder text for the input. (property only)
    * - `transcript`: A record of the conversation. (property only)
@@ -11496,7 +11205,7 @@ export type CustomElementsSolidJs = {
    *
    * - `active`: Defines active state of the breadcrumb.
    * - `size`: The size of the breadcrumb.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets `aria-current` on the div.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `href`: When set, the underlying button will be rendered as an `<a>` with this `href`
@@ -11505,7 +11214,6 @@ export type CustomElementsSolidJs = {
    * Only applies to links.
    * - `separator`: When true, will render the separator content.
    * - `target`: Tells the browser where to open the link. Only used when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -11736,7 +11444,7 @@ export type CustomElementsSolidJs = {
    * - `shape`: Shape of the button
    * - `size`: Size of the button
    * - `allow-wrap`/`allowWrap`: An optional toggle that allows text to wrap. Helper for longer text scenarios.
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `current`: Sets "aria-current" on the internal button or link.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the component on page load.
@@ -11761,7 +11469,6 @@ export type CustomElementsSolidJs = {
    * The type of button. When the type is `submit`, the button will submit the surrounding form. Note that the default
    * value is `button` instead of `submit`, which is opposite of how native `<button>` elements behave.
    * - `value`: An optional value for the button. Ignored when `href` is set.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -12200,7 +11907,7 @@ export type CustomElementsSolidJs = {
    *
    * - `shape`: The shape of the checkbox.
    * - `size`: The size of the checkbox.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the checkbox in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -12212,11 +11919,9 @@ export type CustomElementsSolidJs = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -13010,43 +12715,33 @@ export type CustomElementsSolidJs = {
    *
    * - `appearance`: Controls the appearance of the input.
    * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -13157,7 +12852,7 @@ export type CustomElementsSolidJs = {
    *
    * Events that will be emitted by the component.
    *
-   * - `menu-group-select`: Emitted when a menu item is selected within the group.
+   * - `menu-group-select`: Emitted when a menu item is selected in a group.
    * - `ready`: Emitted when the component is ready.
    *
    * ## Slots
@@ -14084,7 +13779,7 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -14095,11 +13790,9 @@ export type CustomElementsSolidJs = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `layout`: How the radio items are laid out in the group.
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -14192,17 +13885,15 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the radio on page load.
+   * - `autofocus`: Focus on the radio on page load.
    * - `checked`: This toggles the selected status for the radio and is for use when a radio button is used outside of a radio group. When used within a radio group, this value be overridden by the radio group's value.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the radio.
    * - `hide-label`/`hideLabel`: Hides the input label.
    * - `label`: The input's label. Alternatively, you can use the default slot.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `value`: The radio's value attribute.
    * - `vertical`: The layout direction of the radio.
-   * - `autofocus`: Focus on the radio on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    *
    * ## Events
    *
@@ -14336,36 +14027,28 @@ export type CustomElementsSolidJs = {
    * - `value`: Replaces editor content with the provided HTML.
    * - `appearance`: The `appearance` prop can change how the text area is filled
    * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `textValue`: Returns the text content in the editor. (property only) (readonly)
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -14480,43 +14163,33 @@ export type CustomElementsSolidJs = {
    *
    * - `appearance`: Controls the appearance of the input.
    * - `size`: Controls the size of the input.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `max`: The input's max attribute.
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
    * - `min`: The input's min attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `step`: The input's step attribute.
    * - `type`: undefined
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -14632,7 +14305,7 @@ export type CustomElementsSolidJs = {
    * - `appearance`: Controls the appearance of the select.
    * - `placeholder`: Placeholder text displayed when no option is selected.
    * - `select-size`/`selectSize`: Controls the size of the select. Uses `select-size` attribute to avoid conflict with the native `size` attribute.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
    * - `error-message`/`errorMessage`: The input's error message.
@@ -14643,12 +14316,10 @@ export type CustomElementsSolidJs = {
    * - `label-position`/`labelPosition`: The position of the label
    * - `multiple`: This Boolean attribute indicates that multiple options can be selected in the list. *
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `size`: This attribute represents the number of rows in the list that should be visible at one time *
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -14863,39 +14534,29 @@ export type CustomElementsSolidJs = {
    * - `size`: The size of the slider.
    * - `step`: Stepping interval to specify the level of granularity allowed for value.
    * - `type`: undefined
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
    * information expected in the field.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The input's maxlength attribute.
-   * - `minlength`/`minLength`: The input's minlength attribute.
+   * - `maxlength`: The input's maxlength attribute.
+   * - `minlength`: The input's minlength attribute.
    * - `name`: The input's name attribute.
    * - `pattern`: A pattern to validate input against.
    * - `placeholder`: The input's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
-   * - `spellcheck`/`spellCheck`: Enables spell checking on the input.
+   * - `spellcheck`: Enables spell checking on the input.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: Permission the user agent has to provide automated assistance in filling out form field values and the type of
-   * information expected in the field. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The input's maxlength attribute. (property only)
-   * - `minlength`: The input's minlength attribute. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
-   * - `spellcheck`: Enables spell checking on the input. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    * - `valueAsDate`: Gets or sets the current value as a `Date` object. Only valid when `type` is `date`. (property only)
@@ -15061,7 +14722,7 @@ export type CustomElementsSolidJs = {
    *
    * Component attributes and properties that can be applied to the element or by using JavaScript.
    *
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autofocus`: Focus on the input on page load.
    * - `checked`: Draws the switch in a checked state.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
@@ -15072,11 +14733,9 @@ export type CustomElementsSolidJs = {
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
    * - `name`: The input's name attribute.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `value`: The input's value attribute.
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *
@@ -15394,9 +15053,8 @@ export type CustomElementsSolidJs = {
    * - `secondary-text`/`secondaryText`: A tag can have secondary text
    * - `shape`: A Tag can have rounded or circular shape
    * - `size`: A Tag has three sizes
-   * - `autofocus`/`autoFocus`: Auto focuses the component on page load.
+   * - `autofocus`: Auto focuses the component on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
-   * - `autofocus`: Auto focuses the component on page load. (property only)
    *
    * ## Events
    *
@@ -15612,36 +15270,28 @@ export type CustomElementsSolidJs = {
    *
    * - `appearance`: The `appearance` prop can change how the text area is filled
    * - `size`: Controls the size of the text area.
-   * - `autocapitalize`/`autoCapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
-   * - `autocomplete`/`autoComplete`: This attribute specifies whether the browser can automatically fill in the control's value.
-   * - `autofocus`/`autoFocus`: Focus on the input on page load.
+   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user.
+   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value.
+   * - `autofocus`: Focus on the input on page load.
    * - `dir`: The dir global attribute is an enumerated attribute that indicates the directionality of the element's text.
    * - `disabled`: Disables the input.
-   * - `enterkeyhint`/`enterKeyHint`: Used to customize the label or icon of the Enter key on virtual keyboards.
+   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards.
    * - `error-message`/`errorMessage`: The input's error message.
    * - `help-text`/`helpText`: The input's help text. Alternatively, you can use the help-text slot.
    * - `hide-label`/`hideLabel`: Hides the input label and help text.
-   * - `inputmode`/`inputMode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
+   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents.
    * - `invalid`: This will be true when the control is in an invalid state. Validity is determined by the `required` prop.
    * - `label`: The input's label. If you need to display HTML, you can use the `label` slot instead.
    * - `label-position`/`labelPosition`: The position of the label
-   * - `maxlength`/`maxLength`: The maximum length of input that will be considered valid.
-   * - `minlength`/`minLength`: The minimum length of input that will be considered valid.
+   * - `maxlength`: The maximum length of input that will be considered valid.
+   * - `minlength`: The minimum length of input that will be considered valid.
    * - `name`: The input's name attribute.
    * - `placeholder`: The textarea's placeholder text.
-   * - `readonly`/`readOnly`: Makes the input readonly.
+   * - `readonly`: Makes the input readonly.
    * - `required`: Makes the input a required field.
    * - `resize`: Controls how the textarea can be resized.
    * - `rows`: The number of rows to display by default.
    * - `value`: The input's value attribute.
-   * - `autocapitalize`: Controls whether and how text input is automatically capitalized as it is entered/edited by the user. (property only)
-   * - `autocomplete`: This attribute specifies whether the browser can automatically fill in the control's value. (property only)
-   * - `autofocus`: Focus on the input on page load. (property only)
-   * - `enterkeyhint`: Used to customize the label or icon of the Enter key on virtual keyboards. (property only)
-   * - `inputmode`: Hints at the type of data that might be entered by the user while editing the element or its contents. (property only)
-   * - `maxlength`: The maximum length of input that will be considered valid. (property only)
-   * - `minlength`: The minimum length of input that will be considered valid. (property only)
-   * - `readonly`: Makes the input readonly. (property only)
    * - `validationMessage`: Gets the current validation message, if one exists. (property only) (readonly)
    * - `validity`: Gets the validity of the input. (property only) (readonly)
    *

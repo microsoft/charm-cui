@@ -78,6 +78,10 @@ Git checks out text files with LF line endings, including on Windows with
 in `package.json` and used by CI. Run `corepack enable` to use the pinned pnpm
 version, or install it with `npm install -g pnpm@9.15.9`.
 
+The repository's `.npmrc` shortens pnpm virtual-store directory names so Node
+can resolve build dependencies within Windows path limits. No global setting
+or registry override is needed.
+
 ### Generated metadata
 
 Keep `custom-elements.json` and `custom-element-jsx.d.ts` committed; they ship

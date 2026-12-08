@@ -157,8 +157,8 @@ importers:
         specifier: ^1.0.1
         version: 1.0.1
       '@wc-toolkit/react-wrappers':
-        specifier: ^1.2.1
-        version: 1.2.5(prettier@3.8.3)
+        specifier: 1.2.7
+        version: 1.2.7(prettier@3.8.3)
       '@wc-toolkit/storybook-helpers':
         specifier: ^10.0.0
         version: 10.3.0(lit@3.3.2)(storybook@10.6.2(@types/react@19.2.14)(prettier@3.8.3)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
@@ -2589,8 +2589,8 @@ packages:
   '@wc-toolkit/lazy-loader@1.0.1':
     resolution: {integrity: sha512-j0WNOMFITLluJZAW4gIa98UbyU/uelGfC7SL+Q4ldhlC6XrW+g5UFaQ5iJdVarGWk/40nbZxEjZY2MveDRz7iQ==}
 
-  '@wc-toolkit/react-wrappers@1.2.5':
-    resolution: {integrity: sha512-0NW/n87d1X0ZDDwYbYpuGrABrd/A/KdEEEpD7pQ4I+F4CQeBf0k8+ZnprzK6vaRC6NUQu8SYSH9Vxa/29o0O6Q==}
+  '@wc-toolkit/react-wrappers@1.2.7':
+    resolution: {integrity: sha512-JpE66gbpNHhiU1y11vhrj9S8aA9BPczgGdaRMmHD069GFN0hLIUStWxLsb9E/ttY8CaiglCXFbqRbqHN7JSfZA==}
 
   '@wc-toolkit/storybook-helpers@10.3.0':
     resolution: {integrity: sha512-eMZfFVRFcgZREgt37/yQpHOEV7Vdoi2//akT65cdat0jk9yT4f2/AL8696BnRDkJvr3wup6irZSawarg+8bpXg==}
@@ -9195,7 +9195,7 @@ snapshots:
 
   '@wc-toolkit/lazy-loader@1.0.1': {}
 
-  '@wc-toolkit/react-wrappers@1.2.5(prettier@3.8.3)':
+  '@wc-toolkit/react-wrappers@1.2.7(prettier@3.8.3)':
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.8.3)
     transitivePeerDependencies:

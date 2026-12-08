@@ -1,10 +1,7 @@
 .DS_Store
 .cache
 .eslintcache
-# Never commit .npmrc — it may contain registry credentials.
-# Once @charm-ux/fui is published to the public npm registry, a public-registry
-# .npmrc can be added back and committed if needed.
-.npmrc
+# Keep registry credentials in user configuration, never in the repository's .npmrc.
 # We don't use yarn and want to ensure no one commits this if they happen to use it
 
 cdn
