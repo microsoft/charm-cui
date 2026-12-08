@@ -98,9 +98,6 @@ additional questions or comments.
 If you believe you have found a security vulnerability, please follow the
 disclosure guidance in [`SECURITY.md`](./SECURITY.md).
 
-Dependency remediation and unresolved release blockers are tracked in
-[`docs/dependency-security.md`](./docs/dependency-security.md).
-
 ## License
 
 See [LICENSE](./LICENSE).
