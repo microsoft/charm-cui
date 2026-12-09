@@ -118,7 +118,7 @@
     "@tiptap/extension-text-align": "^2.0.0",
     "@tiptap/extension-text-style": "^2.0.0",
     "@tiptap/extension-underline": "^2.0.0",
-    "@tiptap/starter-kit": "^2.0.0",
+    "@tiptap/starter-kit": "^3.35.1",
     "lit": "^3.1.2",
     "marked": "^14.1.2",
     "prosemirror-state": "^1.4.3",
