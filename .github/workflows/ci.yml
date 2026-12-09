@@ -49,6 +49,12 @@ jobs:
       - name: Build packages
         run: pnpm build
 
+      - name: Test manifest path handling
+        run: pnpm test:manifest
+
+      - name: Check generated metadata is up to date
+        run: git diff --exit-code -- custom-elements.json custom-element-jsx.d.ts
+
   lint:
     name: Lint
     runs-on: ubuntu-latest
