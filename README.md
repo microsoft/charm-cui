@@ -16,7 +16,7 @@ yarn add @charm-ux/cui
 
 ### Prerequisites
 
-- **Node.js** `20.19.5` (recommended; see [`.nvmrc`](./.nvmrc)) or `>= 22.12.0`
+- **Node.js 24 LTS**, selected in [`.nvmrc`](./.nvmrc) for development and CI.
 - **pnpm** `9.15.9`, pinned in `package.json` (`corepack enable` or `npm install -g pnpm@9.15.9`)
 
 ### Local development
