@@ -2,6 +2,8 @@
 // Licensed under the MIT License.
 
 import { FluentComboboxOptionGroupTests } from '@charm-ux/fui/dist/components/combobox-option-group/combobox-option-group.test-harness.js';
+import { elementUpdated } from '@open-wc/testing';
+import type { ComponentTest } from '@charm-ux/core/dist/base/charm-element/charm-element.test-harness.js';
 import type { CuiComboboxOptionGroup } from './index.js';
 
 export class CuiComboboxOptionGroupTests<T extends CuiComboboxOptionGroup> extends FluentComboboxOptionGroupTests<T> {
@@ -43,5 +45,16 @@ export class CuiComboboxOptionGroupTests<T extends CuiComboboxOptionGroup> exten
         },
       },
     });
+  }
+
+  protected override async loadComponent(test: ComponentTest): Promise<void> {
+    await super.loadComponent(test);
+    // Keep the group as the test target while giving its options their required listbox context.
+    const combobox = document.createElement('cui-combobox');
+    combobox.setAttribute('label', 'Options');
+    this.component.before(combobox);
+    combobox.append(this.component);
+    await elementUpdated(combobox);
+    await elementUpdated(this.component);
   }
 }

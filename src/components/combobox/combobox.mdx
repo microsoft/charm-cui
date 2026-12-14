@@ -32,6 +32,24 @@ export default () => {
 
 </code-bubble>
 
+### Keyboard and assistive-technology validation
+
+Use the **Default** (flat options) and **Grouped** stories in both HTML (`pnpm storybook:dev`) and React (`pnpm storybook:react`) Storybook. Run `pnpm build` first to generate the React wrappers. The Grouped story uses two fruit groups so navigation and selection can be checked across group boundaries without extra option content.
+
+Focus the text input before using Up/Down Arrow to navigate options, Enter to select, or Escape to close the dropdown. Options should not add stops to the Tab order.
+
+When validating changes to combobox accessibility on Windows:
+
+- In standalone Edge, open the dropdown and use Voice Access **Show numbers**. In single-select mode, choosing an option by its number should commit the value and close the dropdown. Down Arrow should then reopen it without another click.
+- With Narrator, verify that interactive arrow navigation announces each highlighted option once. Confirm that Narrator audibly says **Scan off** rather than blindly toggling once: focusing an edit field may already turn scan mode off, and scan-mode arrow keys can navigate page content instead of reaching the combobox. See [Microsoft's scan-mode guidance](https://support.microsoft.com/en-us/accessibility/windows/narrator/chapter-3-using-scan-mode).
+- Check Windows UI Automation focus as highlighting changes, and confirm ordinary mouse and keyboard selection still work. Record the Windows, Edge, and assistive-technology versions used.
+
+The Narrator key is Caps Lock or Insert by default; hold it while pressing the other keys. **Narrator+Space** toggles scan mode.
+
+Where available, open Narrator's Speech recap with **Narrator+Alt+X** to capture speech history and live transcription, then return focus to the combobox input before testing. This records actual announcements that DOM event logs cannot capture. See [Microsoft's Narrator keyboard commands](https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-b-narrator-keyboard-commands-and-touch-gestures).
+
+Browser tests of DOM focus and ARIA relationships do not establish Voice Access numbering eligibility or Narrator announcement behavior. Those checks require Windows assistive-technology validation.
+
 ### Appearance
 
 A Combobox can have different appearances. The colors adjacent to the Combobox should have a sufficient contrast. Particularly, the color of Combobox with filled darker and lighter styles needs to provide greater than 3 to 1 contrast ratio against the immediate surrounding color to pass accessibility requirements.

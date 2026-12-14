@@ -56,6 +56,26 @@ export const Default: Story = {
   ),
 };
 
+export const Grouped: Story = {
+  render: args => (
+    <>
+      <style>{commonStyles}</style>
+      <div className="container">
+        <CuiCombobox {...args} open={undefined} label="Grouped fruit" placeholder="Choose a fruit">
+          <CuiComboboxOptionGroup label="Everyday fruit">
+            <CuiComboboxOption>Apple</CuiComboboxOption>
+            <CuiComboboxOption>Banana</CuiComboboxOption>
+          </CuiComboboxOptionGroup>
+          <CuiComboboxOptionGroup label="Other fruit">
+            <CuiComboboxOption>Orange</CuiComboboxOption>
+            <CuiComboboxOption>Strawberry</CuiComboboxOption>
+          </CuiComboboxOptionGroup>
+        </CuiCombobox>
+      </div>
+    </>
+  ),
+};
+
 export const Appearance: Story = {
   render: args => {
     const bgStyles = `

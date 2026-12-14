@@ -3,6 +3,8 @@
 
 import { html } from '@open-wc/testing';
 import './index.js';
+import '../combobox/index.js';
+import '../combobox-option/index.js';
 import { CuiComboboxOptionGroupTests } from './combobox-option-group.test-harness.js';
 
 new CuiComboboxOptionGroupTests().runTests(
