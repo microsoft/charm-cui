@@ -74,8 +74,9 @@ and system dependencies explicitly with `playwright install --with-deps`.
 ### Line endings
 
 Git checks out text files with LF line endings, including on Windows with
-`core.autocrlf=true`, to match Prettier. Use Node 20 and pnpm 9.15.9, as pinned
-in `package.json` and used by CI. Run `corepack enable` to use the pinned pnpm
+`core.autocrlf=true`, to match Prettier. Use Node 24 LTS and pnpm 9.15.9, as pinned
+in `.nvmrc` and `package.json`, respectively, and used by CI. Run `nvm use` to
+select the pinned Node version. Run `corepack enable` to use the pinned pnpm
 version, or install it with `npm install -g pnpm@9.15.9`.
 
 The repository's `.npmrc` shortens pnpm virtual-store directory names so Node
@@ -112,3 +113,12 @@ Pin actions to full commit SHAs with readable version comments. When updating a
 pin, verify the commit in the action's upstream repository and check any nested
 action references. The Pages uploader must also pin its nested artifact action;
 review archive behavior changes when upgrading it.
+
+Release installs must use `pnpm install --frozen-lockfile`. Keep packed-package
+checks in the CI build job, alongside manifest and generated-metadata checks.
+
+Scope workflow tokens to the permissions required by each job. Release needs
+`contents: write` to push the release branch and `id-token: write` for npm trusted
+publishing; release pull requests are opened manually. Storybook builds use
+`contents: read` and `pages: read`; only the Pages deployment job receives
+`pages: write` and `id-token: write`.
